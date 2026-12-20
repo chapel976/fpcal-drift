@@ -1,0 +1,85 @@
+
+=== factory  ->  tuned ===
+  tables changed: 15  (scalars 4, tables 11)
+
+  Scalar changes
+    VTEC rpm window                                        6000 -> 4600
+    Rev limiter                                            7300 -> 7600
+    Rev limiter recover                                    6800 -> 7500
+    Use second coolant temperature sensor for fan control  1 -> 0
+
+  Table changes (cells changed / total, max delta, mean delta)
+    Cam angle index low        index        3/5      max        +10  mean   +8.33333
+    Cam angle index high       index        3/5      max        +10  mean   +8.33333
+    VTEC rpm window index      index        3/5      max      +1500  mean   +1183.33
+    Ignition high              table3d    910/2000   max         -6  mean   -3.23077
+        AXIS SHIFTED: Cam angle index high (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 910/2000 points differ, max -6, mean -3.23077
+    Fuel low                   table3d   1479/2000   max      +5785  mean   +1081.56
+        AXIS SHIFTED: Cam angle index low (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 1479/2000 points differ, max +5785, mean +1081.56
+    Fuel high                  table3d   1999/2000   max      +7465  mean   +854.165
+        AXIS SHIFTED: Cam angle index high (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 1999/2000 points differ, max +7465, mean +854.165
+    WOT lambda adjustment low  table2d     12/400    max   -0.02903  mean   -0.02903
+    Cam angle low              table2d    260/400    max        +21  mean   +8.30692
+    Cam angle high             table2d    260/400    max        +25  mean   +15.7481
+    VTEC window pressure       table1d      5/5      max  +0.781579  mean  +0.701579
+        AXIS SHIFTED: VTEC rpm window index (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 5/5 points differ, max +0.781579, mean +0.701579
+    Overrun fuel cut delay     table1d      5/5      max       -100  mean        -96
+
+  NOTE: axis tables changed (Cam angle index low, Cam angle index high, VTEC rpm window index). Cell coordinates in tables that use them may
+        now map to different RPM/load/cam values, so compare those tables with care.
+
+=== tuned  ->  45tune ===
+  tables changed: 15  (scalars 2, tables 13)
+
+  Scalar changes
+    VTEC rpm window      4600 -> 4000
+    Speed limiter speed  228 -> 483
+
+  Table changes (cells changed / total, max delta, mean delta)
+    VTEC rpm window index                   index        3/5      max      +2950  mean   +1483.33
+    Ignition high                           table3d    210/2000   max         +2  mean   +1.33333
+    Fuel low                                table3d   1998/2000   max      +3180  mean   +614.959
+    Fuel high                               table3d   2000/2000   max      +4490  mean   +892.534
+    Knock ignition limit high               table3d    826/2000   max         +7  mean   +3.14709
+    Knock retard high                       table2d    156/400    max         -3  mean   -2.60256
+    Cam angle low                           table2d    260/400    max        +17  mean   -2.07615
+    Cam angle high                          table2d    260/400    max        +20  mean    +13.575
+    VTEC window pressure                    table1d      1/5      max      +0.05  mean      +0.05
+        AXIS SHIFTED: VTEC rpm window index (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 2/5 points differ, max +0.1, mean +0.075
+    Overrun injector restart rpm (cut)      table1d      2/5      max       -200  mean       -200
+    Overrun injector restart rpm (recover)  table1d      2/5      max       -200  mean       -200
+    Overrun cutoff MAP low cam (cut)        table1d      4/4      max      -0.05  mean      -0.05
+    Overrun cutoff MAP low cam (recover)    table1d      4/4      max      -0.05  mean      -0.05
+
+  NOTE: axis tables changed (VTEC rpm window index). Cell coordinates in tables that use them may
+        now map to different RPM/load/cam values, so compare those tables with care.
+
+=== Drift vs baseline (cells changed relative to factory) ===
+                                                                      tuned        45tune
+  Cam angle high                                                        260           260
+  Cam angle index high                                                    3             3
+  Cam angle index low                                                     3             3
+  Cam angle low                                                         260           248
+  Fuel high                                                            1999          2000
+  Fuel low                                                             1479          1999
+  Ignition high                                                         910           910
+  Knock ignition limit high                                               0           826
+  Knock retard high                                                       0           156
+  Overrun cutoff MAP low cam (cut)                                        0             4
+  Overrun cutoff MAP low cam (recover)                                    0             4
+  Overrun fuel cut delay                                                  5             5
+  Overrun injector restart rpm (cut)                                      0             2
+  Overrun injector restart rpm (recover)                                  0             2
+  Rev limiter                                                             1             1
+  Rev limiter recover                                                     1             1
+  Speed limiter speed                                                     0             1
+  Use second coolant temperature sensor for fan control                   1             1
+  VTEC rpm window                                                         1             1
+  VTEC rpm window index                                                   3             4
+  VTEC window pressure                                                    5             5
+  WOT lambda adjustment low                                              12            12

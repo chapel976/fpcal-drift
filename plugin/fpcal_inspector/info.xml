@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin>
+  <id>fpcal_inspector</id>
+  <name>FPCal Inspector</name>
+  <version>3.0.0</version>
+  <description>Read-only exporter: writes every table of the loaded calibration to diff-ready text.</description>
+  <license>MIT</license>
+</plugin>

@@ -1,0 +1,29 @@
+{
+  "note": "Counts read from FlashPro File > Compare Calibration. Compare names the VTEC rpm window index table 'VTEC window pressure Load Index'. Compare does not list the two cam angle index tables, so they are listed under known_extra.",
+  "name_map": {"VTEC window pressure Load Index": "VTEC rpm window index"},
+  "factory_vs_tuned": {
+    "base": "factory", "new": "tuned",
+    "counts": {
+      "VTEC rpm window": 1, "Rev limiter": 1, "Rev limiter recover": 1,
+      "Use second coolant temperature sensor for fan control": 1,
+      "Ignition high": 910, "Fuel low": 1479, "Fuel high": 1999,
+      "WOT lambda adjustment low": 12, "Cam angle low": 260, "Cam angle high": 260,
+      "VTEC window pressure": 5, "VTEC window pressure Load Index": 3,
+      "Overrun fuel cut delay": 5
+    },
+    "known_extra": ["Cam angle index low", "Cam angle index high"]
+  },
+  "tuned_vs_45tune": {
+    "base": "tuned", "new": "45tune",
+    "counts": {
+      "VTEC rpm window": 1, "Speed limiter speed": 1,
+      "Ignition high": 210, "Fuel low": 1998, "Fuel high": 2000,
+      "Knock ignition limit high": 826, "Knock retard high": 156,
+      "Cam angle low": 260, "Cam angle high": 260,
+      "VTEC window pressure": 1, "VTEC window pressure Load Index": 3,
+      "Overrun injector restart rpm (cut)": 2, "Overrun injector restart rpm (recover)": 2,
+      "Overrun cutoff MAP low cam (cut)": 4, "Overrun cutoff MAP low cam (recover)": 4
+    },
+    "known_extra": []
+  }
+}

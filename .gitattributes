@@ -1,0 +1,5 @@
+*.fpcal binary
+*.full_export.txt text eol=lf
+*.lua text eol=lf
+*.py text eol=lf
+*.md text eol=lf
