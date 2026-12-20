@@ -1,51 +1,93 @@
 # fpcal-drift
 
-Track how Hondata FlashPro calibration variables change from one tune to the next.
-`.fpcal` files are opaque binary, so a Lua plugin exports every table to text and
-`tools/fpdiff.py` diffs and drift-checks the exports. Built for a 2008 Acura TSX 6MT (K24A2),
-FlashProManager 4.7.7.0.
+Export proprietary Hondata FlashPro `.fpcal` calibrations into deterministic, diff-ready plain text, pair Lua exports with FlashProManager's built-in **Compare Calibration** tool, and review tune revisions cleanly on GitHub.
 
-## Layout
-- `plugin/fpcal_inspector/` FlashPro plugin (`main.lua`, `info.xml`, `desc.rtf`). Read-only.
-- `tools/fpdiff.py` diff and drift tool (Python 3, standard library only).
-- `exports/` one `<name>.full_export.txt` per tune (about 1,500 lines, 125 KB each).
-- `reports/` saved diff and drift reports.
-- `tests/` acceptance test: the diff must reproduce FlashPro's Compare Calibration counts.
-- `TUNES.md` tune log: what changed in each tune, and why.
-- `.github/workflows/test.yml` runs the tests on every push.
-- `docs/api-findings.md` what this FlashPro build's Lua API does and does not do.
+Tested on **2004–2008 Acura TSX (K24A2 / CL9)** with **Hondata FlashProManager v4.7.7.0**.
 
-## Export a tune
-1. FlashPro: Options > Settings > General > enable "Enable scripting and plugins".
-2. Copy `plugin/fpcal_inspector` to `C:\Users\<you>\AppData\Local\Hondata\FlashPro\Plugins\`.
-3. Create `C:\temp`. Restart FlashPro after changing `main.lua`; it caches the old version.
-4. Open a calibration, then Plugin > FPCal Inspector. Output: `C:\temp\<name>.full_export.txt`.
-5. Last line must read `EXPORT COMPLETE | tables=187 | ... | errors=0 | warnings=0`.
-   Copy the file into `exports/`.
+---
 
-## Compare tunes
-    python3 tools/fpdiff.py exports/factory.full_export.txt exports/tuned.full_export.txt --cells 3
-    python3 tools/fpdiff.py exports/factory.full_export.txt exports/tuned.full_export.txt exports/45tune.full_export.txt --out reports/drift.txt
+## Why This Exists
 
-Three or more files add a drift matrix against the first file. Cells are labeled with their
-axis values (load, rpm, cam). When an axis table moved, the report says `AXIS SHIFTED` and adds
-a PHYSICAL compare (base resampled onto the new axes); read that line, not the raw cell count.
+Hondata `.fpcal` files are binary and cannot be diffed line-by-line in Git. This workflow solves that with two complementary tools:
 
-## Test
-    python3 -m unittest discover -s tests -v
+1. **Automated Lua Plugin (`main.lua`)** — Dumps every scalar parameter, axis, 1D/2D table, and 3D map (187 tables, 16,777 cells on the 2004–2008 TSX) into a deterministic `.full_export.txt` file (~1,500 lines / ~125 KB) with no timestamps or absolute paths, so repeated exports of the same tune are byte-identical.
+2. **Native Compare Calibration** — FlashProManager's `File -> Compare Calibration` gives a quick high-level summary of modified scalars and table cell-diff counts for fast sanity checks.
 
-`tests/compare_counts.json` holds counts read from FlashPro's Compare window. Compare names the
-VTEC rpm window index table "VTEC window pressure Load Index" and does not list the cam angle
-index tables, so those are listed as known extras.
+---
 
-## Workflow per iteration
-1. Export the new tune into `exports/`.
-2. Write the diff against the previous tune to `reports/`.
-3. Add the Compare counts to `tests/compare_counts.json` and run the tests.
-4. Add an entry to `TUNES.md`.
-5. Commit the export, report, test data and log entry together. Put the Compare counts in the message.
+## Repository Setup (Git)
 
-## Notes
-- Exports are deterministic (no timestamp), so re-exporting the same tune is byte-identical.
-- `exports/factory.full_export.txt` comes from Hondata's stock calibration. Keep this repo private.
-- Mock tests of the plugin used a stand-in for the FlashPro API, not the real application.
+Add a `.gitattributes` file so Git treats `.fpcal` files as binary and normalizes export line endings for clean diffs:
+
+```gitattributes
+*.fpcal binary
+*.full_export.txt text eol=lf
+```
+
+---
+
+## Quick Start
+
+1. **Create the output directory**
+   Ensure `C:\temp\` exists (the plugin cannot create folders automatically; you can change `OUT_DIR` at the top of `main.lua`).
+
+2. **Install the plugin**
+   In FlashProManager, go to `Plugins -> Manage Plugins` and note the plugins path near the bottom of the dialog (typically `C:\Users\<USER>\AppData\Local\Hondata\FlashPro\Plugins\`).
+   Create a subfolder named `fpcal_inspector` and place `main.lua`, `Info.xml`, and `Desc.rtf` inside it.
+
+3. **Reload & verify**
+   In `Plugins -> Manage Plugins`, select **FPCal Inspector** and click **Reload** (if an edited `main.lua` behaves like the previous version, fully exit and restart FlashProManager). Confirm zero initialization errors in **Plugin Output**.
+
+4. **Export a calibration**
+   Close all modal plugin dialogs (**Plugin Output** and **Manage Plugins**), open your `.fpcal` file via `File -> Open Calibration`, and run **FPCal Inspector** from the **Plugin** menu.
+   Verify the final line of `C:\temp\<calibration>.full_export.txt` reads:
+   ```text
+   === EXPORT COMPLETE | tables=187 | cells=16777 | errors=0 | warnings=0 ===
+   ```
+
+5. **Run FlashPro's native Compare check**
+   With your baseline (`factory.fpcal`) open, run `File -> Compare Calibration` against your revised tune (`tuned.fpcal`) and note scalar changes and modified cell counts.
+
+6. **Diff & commit**
+   ```bash
+   git diff --no-index factory.full_export.txt tuned.full_export.txt
+   ```
+   Or use `fpdiff.py` for axis-aware cell diffs and multi-revision drift tracking:
+   ```bash
+   python3 fpdiff.py base.txt tuned.txt --cells 3
+   ```
+
+---
+
+## Known Quirks & Workarounds (FlashProManager 4.7.7.0)
+
+| Issue | Cause / Detail | Fix / Workaround |
+| --- | --- | --- |
+| `OnCalibrationOpen` blocked / `cal is nil` | **Plugin Output** and **Manage Plugins** are blocking modal dialogs and suppress lifecycle hooks. | Close both dialogs completely; invoke **FPCal Inspector** manually from the **Plugin** menu. |
+| Inflated 119,000-line exports (5.87 MB) | `value()` silently ignores extra indexes, so probing every table with 3 indexes wrote 1D/2D/axis tables as phantom 64×16 grids. | Use exact index counts per table kind (fixed in v2; ~1,500 lines / ~125 KB). |
+| Missing Lua API methods | `os.getenv`, `dimensions()`, and `GetValue()` are `nil` in this build. | Use `io.open`, `os.date`, `kind()`, `length()`, `index()`, and `value()`. |
+| `length()` on 3D tables | Returns the cell count of **one layer** (e.g., `400` for a 20×20×5 map), not the full table. | Compute total expected cells as `len * d3`. |
+| Compare cell-count confusion | Lines like `Ignition high | 910 | differences` show modified **cell counts**, not degrees or % fuel. | Read scalar rows as values and table rows as cell counts. |
+| Old script still runs after edit | FlashProManager caches loaded Lua chunks. | Fully exit and restart FlashProManager if **Reload** doesn't pick up changes. |
+
+---
+
+## Reference Table Structure (04–08 TSX / K24A2)
+
+- **Tables `[001]`–`[058]`**: Scalar parameters (`kind=0`)
+- **Tables `[059]`–`[121]`**: Axis/index tables (`kind=1`), starting with `[059] Rpm index low`
+- **Tables `[122]`–`[127]`**: Six 3D maps (`kind=4`)
+- **Remaining tables**: 1D (`kind=2`) and 2D (`kind=3`) lookup tables
+
+Every table header includes a rolling hash so changed tables can be identified by diffing header lines alone.
+
+---
+
+## AI Agent Review Guidelines
+
+When feeding exports to an LLM or automated reviewer:
+
+- **Prefer diffs over full dumps**: Send `git diff --no-index` patches, `fpdiff.py` output, FlashPro Compare summaries, or 20–40 targeted tables.
+- **Check truncation**: Confirm the tail reaches index `[187]` and the `EXPORT COMPLETE` line reports `errors=0 | warnings=0`.
+- **GUI change markers**: No dot = factory default; **yellow dot** = changed in a prior saved session; **red dot** = uncommitted change in the current session.
+- **Safety checks**: Verify knock tables (`K.Control`, knock retard, knock sensitivity) before approving timing advances, flag aggressive rev-limiter hysteresis (<200 RPM between cut and recover), and check VTEC crossover coherence between low-cam and high-cam ignition/VTC maps.
