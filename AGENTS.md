@@ -21,6 +21,46 @@ Whenever a task involves reviewing a datalog (`.csv` / `.fpdl` export), comparin
 If your agent environment supports local skill files, place a copy of `SKILL.md` at `.agents/skills/flashpro-tegiwa-tune/SKILL.md` (or `.claude/skills/flashpro-tegiwa-tune/SKILL.md`) so it loads automatically.
 
 ---
+## 1.5 First-Principles Engine Physics (VE, Speed-Density & Target Lambda)
+
+Use these principles to reason about **why** a table change works—not just which cell moved:
+
+### 1. Speed-Density & Volumetric Efficiency (VE)
+Honda K-series ECUs on FlashPro primarily calculate airflow using **Speed-Density** (MAP sensor + RPM + IAT + ECT), not just raw airflow volume:
+- **Air Mass Formula:** `Air Mass ∝ (Displacement × MAP × VE) / IAT`
+  - **MAP (Manifold Absolute Pressure):** Measures air density/pressure inside the intake plenum (load axis).
+  - **IAT (Intake Air Temperature):** Hotter air is less dense (fewer oxygen molecules per liter). The ECU applies IAT compensation; heat-soaked pulls distort comparisons.
+  - **VE (Volumetric Efficiency):** How effectively the cylinder fills with air compared to its geometric displacement at a given RPM, cam lobe, and VTC angle.
+- **In FlashPro, the Fuel Tables (`Fuel low` / `Fuel high`) ARE your VE map.**
+  - When you bolt on a better intake/header/exhaust, shift VTEC crossover, or advance VTC cam angle, you **physically increase VE**—the engine pumps more air at the same MAP and RPM.
+  - Because more air enters the cylinder while the fuel table stays the same, **the mixture leans out**. That is why Phase 1 (Fuel) must always be re-verified after any hardware change or ≥5° VTC cam shift.
+
+### 2. VTC Cam Angle, Overlap & VE Shape
+- Advancing the intake cam (`Cam angle low` / `high`) changes **valve overlap** and **intake valve closing (IVC)** timing:
+  - **Below VTEC (low cam):** High advance does not always equal higher VE; excessive overlap or early IVC can hurt low-RPM scavenging and midrange torque.
+  - **Just after VTEC crossover:** Maximum intake advance typically fills cylinders best as intake runner velocity builds.
+  - **High RPM (6,500–7,600 RPM):** Retarding the intake cam back toward ~25° prevents excessive reversion/late filling losses so VE holds up to redline.
+
+### 3. Target Lambda & AFR Physics (Stoichiometric vs. Power)
+Always reason in **Lambda (λ)** first (fuel-independent), and convert to gasoline AFR (`AFR = λ × 14.7`) only when helpful:
+
+| Operating Region | Target Lambda (λ) | Gasoline AFR | Physics / Why |
+| :--- | :--- | :--- | :--- |
+| **Idle / Cruise (Closed-Loop)** | **1.00** | 14.7:1 | Ideal stoichiometric burn for fuel economy and 3-way catalytic converter efficiency (`S.TRIM` + `L.TRIM` ≈ 0%). |
+| **Light-to-Mid Load Transition** | **0.95 – 1.00** | 14.0 – 14.7:1 | Smooth tip-in without hesitation; transitions seamlessly toward open-loop enrichment. |
+| **WOT Naturally Aspirated (Peak Torque/Power)** | **0.85 – 0.88** | 12.5 – 12.9:1 | **Lean Best Torque (LBT)** zone for pump gas NA K-series—burns fastest for peak cylinder pressure without overheating exhaust valves or inducing knock. |
+| **High-RPM / High-Heat Safety Margin** | **0.83 – 0.85** | 12.2 – 12.5:1 | Slight extra fuel cools the combustion chamber via latent heat of vaporization, widening knock margin at redline. |
+
+- **Why Fuel Error Correction Works:** `New Fuel Value = Old Fuel Value × (Measured λ / Target λ)`. If the engine reads λ 0.92 when targeting λ 0.86, it needs `0.92 / 0.86 = 1.07` (**+7% fuel**).
+- **Sensor Reality:** Never chase target lambda below 0.88 using an *uncorrected* stock K-series primary O2 sensor—use **`AF.Corr`** or a calibrated aftermarket wideband.
+
+### 4. Ignition Timing & MBT (Minimum Timing for Best Torque)
+- Combustion takes a finite time (milliseconds) to reach peak cylinder pressure (ideal peak pressure is roughly **12°–15° ATDC**).
+- As **RPM rises**, the crank rotates more degrees in those same milliseconds → generally requires *more* ignition advance.
+- As **VE/load rises** (higher cylinder density + richer mixture near λ 0.86), flame speed *increases* → generally requires *less* ignition advance than light-load cruise.
+- **MBT vs. Knock Limit:** On pump gas, stop advancing when acceleration gains drop into noise (≤ 0.5%) **or** when knock appears—adding timing past MBT only raises peak pressure/heat and triggers knock without making more torque.
+
+---
 
 ## 2. Repository Conventions & File Map
 
