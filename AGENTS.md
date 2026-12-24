@@ -60,6 +60,14 @@ Always reason in **Lambda (λ)** first (fuel-independent), and convert to gasoli
 - As **VE/load rises** (higher cylinder density + richer mixture near λ 0.86), flame speed *increases* → generally requires *less* ignition advance than light-load cruise.
 - **MBT vs. Knock Limit:** On pump gas, stop advancing when acceleration gains drop into noise (≤ 0.5%) **or** when knock appears—adding timing past MBT only raises peak pressure/heat and triggers knock without making more torque.
 
+### 5. FlashPro Sensor & ECU Logic Rules
+- **`Fuel Status` Filtering:** Only evaluate `S.TRIM`/`L.TRIM` when `Fuel Status == 2` (closed loop). Use `AF.Corr` or wideband only when `Fuel Status == 4` (open loop, driving conditions). Discard `1` (warm-up) and **STOP** on `8` (error).
+- **Hidden Ignition Compensations:** Base `Ignition low/high` values are modified by IAT (normally applied to the knock ignition limit table), ECT (cold/overheat), EGR (12–25% part throttle), and throttle tip-in retard.
+- **Knock Limit vs. MBT:** The ECU only retards timing when the dynamic **Knock Ignition Limit** is *below* the base (MBT) ignition value. After a fresh flash, expect `K.Control` to start elevated and gradually decrease during steady cruising.
+- **False Knock & `K.Count`:** `K.Count` increments per cylinder whenever knock-like noise is detected and is **not** affected by changing knock sensitivity tables. Account for exhaust header/mechanical noise before blaming combustion knock.
+- **Shared Indexes:** Fuel, ignition, and knock tables share Load/RPM indexes (cam angle tables have their own). Load indexes are shared across low/high cams; RPM indexes are not. Never propose re-indexing mid-tune unless necessary.
+
+
 ---
 
 ## 2. Repository Conventions & File Map
