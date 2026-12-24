@@ -1,6 +1,6 @@
 # AGENTS.md — Acura TSX (CL9 / K24A2) FlashPro Tuning Repository
 
-This repository tracks Hondata FlashPro calibration exports (`.fpcal` text dumps), Lua exporter scripts (`main.lua`), Python diff/log parsers (`fpdiff.py`, `fplog.py`), and datalog reviews for a **2008 Acura TSX 6MT (CL9, K24A2)**[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
+This repository tracks Hondata FlashPro calibration exports (`.fpcal` text dumps), Lua exporter scripts (`main.lua`), Python diff/log parsers (`fpdiff.py`, `fplog.py`), and datalog reviews for a **2008 Acura TSX 6MT (CL9, K24A2)**.
 
 ## 1. Core Skill & Workflow Integration
 
