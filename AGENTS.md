@@ -72,6 +72,15 @@ Always reason in **Lambda (λ)** first (fuel-independent), and convert to gasoli
 - **Knock Table Directionality:** Higher values in `Knock sensitivity` *reduce* sensitivity (quieting noisy headers/cams); lower values *increase* sensitivity. Lower load columns (6 and below) in `Knock retard` have little effect when `Knock ignition limit` sits well above MBT timing. Always adjust main ignition tables if raising `Knock ignition limit`.
 - **Pre-Flash Hardware Gate:** Remind the human to verify stable battery voltage (>12.5V) and solid OBD2 connection before flashing. A rapidly blinking Power LED signals a power drop or boot-loop—do not attempt to flash or recover on a weak battery.
 
+### 7. Additional Hondata Manual Guardrails
+- **Low-Cam RPM Limit:** When raising the VTEC point to tune low-cam tables, **never rev above 7,000 RPM** on the low cam (risk of lost motion assembly float and spring retainer damage); 6,500 RPM is sufficient.
+- **VTC Tuning Shortcut:** Start VTC sweeps at the **30° cam angle** table (typically peak power), then copy those fuel/ignition tables to adjacent cam angles as a baseline. Prefer **row-level fuel edits** so part-throttle stays aligned with WOT.
+- **Live Tuning RAM Behavior:** On VTC engines, Live Tuning only fits 2–3 major tables in ECU RAM. Cycling the ignition reverts RAM to the last uploaded flash unless Live Tuning is connected. Always disable Live Tuning and re-upload before normal street driving.
+- **Idle Ignition Range:** Expect `IGN` to swing between **-10° and +15° at idle**—the ECU uses timing to stabilize idle speed. Do not flag this as knock retard or fail-safe.
+- **Flashing Window:** Flashing takes ~90 seconds. Never interrupt USB/OBD2 power; an interrupted flash leaves the ECU in Recovery Mode (no-start until re-flashed).
+- **CARB vs. Race Hardware:** Note whether the FlashPro is `CARB` (rejects non-CARB calibrations) or `Race`.
+
+
 ---
 
 ## 2. Repository Conventions & File Map
