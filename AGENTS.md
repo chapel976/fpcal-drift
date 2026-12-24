@@ -67,6 +67,10 @@ Always reason in **Lambda (λ)** first (fuel-independent), and convert to gasoli
 - **False Knock & `K.Count`:** `K.Count` increments per cylinder whenever knock-like noise is detected and is **not** affected by changing knock sensitivity tables. Account for exhaust header/mechanical noise before blaming combustion knock.
 - **Shared Indexes:** Fuel, ignition, and knock tables share Load/RPM indexes (cam angle tables have their own). Load indexes are shared across low/high cams; RPM indexes are not. Never propose re-indexing mid-tune unless necessary.
 
+### 6. Extra FlashPro Hardware & Calibration Rules
+- **VTC High-Cam Shape (NA):** Better breathing (intake/header/exhaust) generally wants more advance just after VTEC engagement until ~6,500–7,000 RPM, then retarding back toward ~25° at redline. Never suggest locking the intake cam to a single angle.
+- **Knock Table Directionality:** Higher values in `Knock sensitivity` *reduce* sensitivity (quieting noisy headers/cams); lower values *increase* sensitivity. Lower load columns (6 and below) in `Knock retard` have little effect when `Knock ignition limit` sits well above MBT timing. Always adjust main ignition tables if raising `Knock ignition limit`.
+- **Pre-Flash Hardware Gate:** Remind the human to verify stable battery voltage (>12.5V) and solid OBD2 connection before flashing. A rapidly blinking Power LED signals a power drop or boot-loop—do not attempt to flash or recover on a weak battery.
 
 ---
 
