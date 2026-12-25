@@ -82,7 +82,10 @@ Always reason in **Lambda (λ)** first (fuel-independent), and convert to gasoli
 
 ### 8. K24A2 Mechanical & Hardware Limits (Humble Performance Guide)
 - **Oil Pump / Rev Limit Ceiling:** Stock K24A2 engines use a balance-shaft oil pump prone to failure at high RPM. **Never propose raising the rev limiter above 7,800 RPM** unless the user confirms a K20A2 oil pump swap has been installed. (Your current `7,600 RPM` cut sits just under this safe ceiling.)
-- **Stock 25° VTC Gear Limit:** Factory K24A2 VTC gears are mechanically limited to **25°** (unlike 50° gears found in 06–11 Civic Si / 02–06 RSX-S). Do not propose `Cam angle` commands above 25° unless a 50° VTC gear swap is confirmed.
+- **VTC Gear Hardware Status & Limit:**
+  - **Currently installed:** stock **25°** VTC gear.
+  - **On hand (NOT yet installed):** **50°** VTC gear **pinned to 40° max** (to prevent high-RPM piston-to-valve interference on K24A2).
+  - **Rule:** **Do NOT flash `45tune`** on the stock 25° gear (it commands up to 45°), and even after installing the pinned gear, **never command above 40°** in `Cam angle low` / `Cam angle high`.
 - **06–08 K24A2 Spec:** 2006–2008 K24A2 engines have the more desirable factory camshaft design and dual-cam VTEC (`RBB` head), with strong bolt-on + E85 NA potential (240+ HP).
 - **Bottom-End Torque Limit (Future FI):** Stock K24A2 internals can support **500–600 HP**, but keep **WTQ under 500 lb-ft** to protect the factory connecting rods.
 
