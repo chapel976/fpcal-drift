@@ -3,6 +3,11 @@
 One entry per tune, newest last. The diff shows what moved; fill in why and how the car responded.
 Counts are cells changed against the previous tune, as FlashPro Compare reports them.
 
+## VTC Hardware Status
+- **Currently installed:** stock **25°** VTC gear.
+- **On hand (NOT yet installed):** **50°** VTC gear pinned to **40° max** (to prevent high-RPM PTV interference on K24A2).
+- **Rule:** Do **NOT** flash `45tune` on the stock 25° gear, and even after installing the pinned gear, do **NOT** command >40° in `Cam angle low` / `Cam angle high`.
+
 ## factory
 - Source: Hondata stock calibration shipped with the software.
 - Export: `exports/factory.full_export.txt`
