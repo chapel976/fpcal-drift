@@ -1,6 +1,6 @@
 # Vehicle Spec Sheet — 2008 Acura TSX 6MT (CL9)
 
-Tracks current hardware, baseline mileage, known mechanical limits, and future mod iterations so every calibration in [TUNES.md](../TUNES.md) maps to an exact physical setup.
+Tracks current hardware, baseline mileage, known mechanical limits, and future mod iterations so every calibration in [TUNES.md](../../TUNES.md) maps to an exact physical setup.
 
 ---
 

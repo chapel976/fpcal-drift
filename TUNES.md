@@ -2,7 +2,7 @@
 
 One entry per tune, newest last. The diff shows what moved; fill in why and how the car responded.
 Counts are cells changed against the previous tune, as FlashPro Compare reports them.
-Current hardware setup and mod history live in [vehicle/spec.md](vehicle/spec.md).
+Current hardware setup and mod history live in [vehicle/Acura TSX Honda Accord CL9 06-08/spec.md](<vehicle/Acura TSX Honda Accord CL9 06-08/spec.md>).
 
 ## VTC Hardware Status
 - **Currently installed:** stock **25°** VTC gear.
