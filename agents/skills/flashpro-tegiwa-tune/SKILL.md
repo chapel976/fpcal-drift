@@ -89,6 +89,19 @@ Always reason in **Lambda (λ)** first (fuel-independent), and convert to gasoli
 - **06–08 K24A2 Spec:** 2006–2008 K24A2 engines have the more desirable factory camshaft design and dual-cam VTEC (`RBB` head), with strong bolt-on + E85 NA potential (240+ HP).
 - **Bottom-End Torque Limit (Future FI):** Stock K24A2 internals can support **500–600 HP**, but keep **WTQ under 500 lb-ft** to protect the factory connecting rods.
 
+### 9. Daily Drivability & Street Calibration Guardrails
+
+- **Smooth Traffic & Part-Throttle Behavior (No Twitchy Tip-In):**
+  - Keep `Target throttle plate` (lower pedal rows) and `Throttle tip in retard` close to stock so creeping and shifting in 1st/2nd gear in traffic remain linear and predictable.
+  - Keep `VTEC window pressure` properly load-gated (e.g., ~65–75+ kPa) even when lowering `VTEC rpm window` (~4,500–4,800 RPM), so VTEC never engages during light-load cruising or mild traffic acceleration.
+  - Keep `Cam angle low` moderate at idle/cruise and `Ignition low` conservative for smooth, surge-free part-throttle drivability.
+- **Strict No "Pops and Bangs" Rule:**
+  - Never add overrun crackle/pop-and-bang modifications (no negative/retarded overrun ignition timing cells and no extended overrun fuel delays intended to ignite fuel in the exhaust). Preserve clean catalytic converter operation and crisp fuel cut on deceleration.
+- **Rev-Hang Reduction (Approved Drivability Enhancement):**
+  - Removing rev hang is an explicit goal for clean 6MT shifts:
+    - Disable `Overrun throttle opening enabled` (or set `Minimum throttle opening compensation` to `-100%`) in `Parameters -> Throttle` so the throttle blade shuts promptly on lift-off.
+    - Set `Overrun fuel cut delay` (`Parameters -> Fuel`, by gear) to **20–50 ms**—fast enough to eliminate rev hang cleanly without causing light-throttle on/off bucking.
+    - Ensure Phase 1 closed-loop fuel trims (`S.TRIM` + `L.TRIM`) stay within **±3–5%**, as excessive trims mimic rev hang.
 
 ---
 
