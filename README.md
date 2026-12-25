@@ -10,7 +10,7 @@ Tested on **2004–2008 Acura TSX (K24A2 / CL9)** with **Hondata FlashProManager
 
 Hondata `.fpcal` files are binary and cannot be diffed line-by-line in Git. This workflow solves that with two complementary tools:
 
-1. **Automated Lua Plugin (`main.lua`)** — Dumps every scalar parameter, axis, 1D/2D table, and 3D map (187 tables, 16,777 cells on the 2004–2008 TSX) into a deterministic `.full_export.txt` file (~1,500 lines / ~125 KB) with no timestamps or absolute paths, so repeated exports of the same tune are byte-identical.
+1. **Automated Lua Plugin (`plugin/fpcal_inspector/main.lua`)** — Dumps every scalar parameter, axis, 1D/2D table, and 3D map (187 tables, 16,777 cells on the 2004–2008 TSX) into a deterministic `.full_export.txt` file (~1,586 lines / ~125 KB) with no timestamps or absolute paths, so repeated exports of the same tune are byte-identical.
 2. **Native Compare Calibration** — FlashProManager's `File -> Compare Calibration` gives a quick high-level summary of modified scalars and table cell-diff counts for fast sanity checks.
 
 ---
@@ -29,11 +29,11 @@ Add a `.gitattributes` file so Git treats `.fpcal` files as binary and normalize
 ## Quick Start
 
 1. **Create the output directory**
-   Ensure `C:\temp\` exists (the plugin cannot create folders automatically; you can change `OUT_DIR` at the top of `main.lua`).
+   Ensure `C:\temp\` exists (the plugin cannot create folders automatically; you can change `OUT_DIR` at the top of `plugin/fpcal_inspector/main.lua`).
 
 2. **Install the plugin**
    In FlashProManager, go to `Plugins -> Manage Plugins` and note the plugins path near the bottom of the dialog (typically `C:\Users\<USER>\AppData\Local\Hondata\FlashPro\Plugins\`).
-   Create a subfolder named `fpcal_inspector` and place `main.lua`, `Info.xml`, and `Desc.rtf` inside it.
+   Create a subfolder named `fpcal_inspector` and place `main.lua`, `info.xml`, and `desc.rtf` from `plugin/fpcal_inspector/` inside it.
 
 3. **Reload & verify**
    In `Plugins -> Manage Plugins`, select **FPCal Inspector** and click **Reload** (if an edited `main.lua` behaves like the previous version, fully exit and restart FlashProManager). Confirm zero initialization errors in **Plugin Output**.
@@ -52,9 +52,9 @@ Add a `.gitattributes` file so Git treats `.fpcal` files as binary and normalize
    ```bash
    git diff --no-index factory.full_export.txt tuned.full_export.txt
    ```
-   Or use `fpdiff.py` for axis-aware cell diffs and multi-revision drift tracking:
+   Or use `tools/fpdiff.py` for axis-aware cell diffs and multi-revision drift tracking:
    ```bash
-   python3 fpdiff.py base.txt tuned.txt --cells 3
+   python3 tools/fpdiff.py base.txt tuned.txt --cells 3
    ```
 
 ---
@@ -64,7 +64,7 @@ Add a `.gitattributes` file so Git treats `.fpcal` files as binary and normalize
 | Issue | Cause / Detail | Fix / Workaround |
 | --- | --- | --- |
 | `OnCalibrationOpen` blocked / `cal is nil` | **Plugin Output** and **Manage Plugins** are blocking modal dialogs and suppress lifecycle hooks. | Close both dialogs completely; invoke **FPCal Inspector** manually from the **Plugin** menu. |
-| Inflated 119,000-line exports (5.87 MB) | `value()` silently ignores extra indexes, so probing every table with 3 indexes wrote 1D/2D/axis tables as phantom 64×16 grids. | Use exact index counts per table kind (fixed in v2; ~1,500 lines / ~125 KB). |
+| Inflated 119,000-line exports (5.87 MB) | `value()` silently ignores extra indexes, so probing every table with 3 indexes wrote 1D/2D/axis tables as phantom 64×16 grids. | Use exact index counts per table kind (fixed in v2; ~1,586 lines / ~125 KB). |
 | Missing Lua API methods | `os.getenv`, `dimensions()`, and `GetValue()` are `nil` in this build. | Use `io.open`, `os.date`, `kind()`, `length()`, `index()`, and `value()`. |
 | `length()` on 3D tables | Returns the cell count of **one layer** (e.g., `400` for a 20×20×5 map), not the full table. | Compute total expected cells as `len * d3`. |
 | Compare cell-count confusion | Lines like `Ignition high | 910 | differences` show modified **cell counts**, not degrees or % fuel. | Read scalar rows as values and table rows as cell counts. |

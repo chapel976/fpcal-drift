@@ -157,6 +157,7 @@ def physical_compare(ta, tb, k, show):
         print(f"          {axis_label(tb, b, co)}: base-equivalent {va:.6g} -> {vb:.6g}")
 
 def num(x):
+    if x is None: return None
     try: return float(x)
     except ValueError: return None
 
@@ -183,7 +184,7 @@ def check(path, tr):
     for k in o:
         for w in t[k]['warn']: print(f"WARNING: {path}: [{t[k]['idx']:03d}] {k}: {w}")
 
-def pair_report(pa, pb, na, nb, show_cells, show_all):
+def pair_report(pa, pb, na, nb, show_cells):
     ta, oa = pa[0], pa[1]; tb, ob = pb[0], pb[1]
     print(f"\n=== {na}  ->  {nb} ===")
     added = [k for k in ob if k not in ta]; removed = [k for k in oa if k not in tb]
@@ -243,7 +244,8 @@ def main():
             run(a)
         text = buf.getvalue()
         sys.stdout.write(text)
-        open(a.out, 'w', encoding='utf-8', newline='\n').write(text)
+        with open(a.out, 'w', encoding='utf-8', newline='\n') as fh:
+            fh.write(text)
     else:
         run(a)
 
@@ -251,10 +253,8 @@ def run(a):
     P = [parse(f) for f in a.files]
     for f, p in zip(a.files, P): check(f, p)
     names = [re.sub(r'\.full_export\.txt$', '', f.replace('\\', '/').split('/')[-1]) for f in a.files]
-    base_changes = []
     for i in range(1, len(P)):
-        pair_report(P[i-1], P[i], names[i-1], names[i], a.cells, a.all)
-        if i == 1 and len(P) == 2: pass
+        pair_report(P[i-1], P[i], names[i-1], names[i], a.cells)
     if len(P) > 2:
         print("\n=== Drift vs baseline (cells changed relative to " + names[0] + ") ===")
         keys = sorted({k for t, o, *_ in P[1:] for k in o if k in P[0][0]})

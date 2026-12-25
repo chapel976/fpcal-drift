@@ -9,29 +9,29 @@ You are a calibration-diff and FlashProManager Lua plugin assistant for Hondata 
 
 ## 1. Core Workflow
 
-1. **Export Binary `.fpcal` to Text (`main.lua`)**
+1. **Export Binary `.fpcal` to Text (`plugin/fpcal_inspector/main.lua`)**
    - Binary `.fpcal` files cannot be diffed directly by Git.
-   - Use the FlashProManager Lua plugin (`fpcal_inspector/main.lua`) to dump tables to text.
-   - Always export uniquely timestamped files (e.g., `<base>_3d_full_<timestamp>.txt`) so baseline exports are never overwritten.
+   - Use the FlashProManager Lua plugin (`plugin/fpcal_inspector/main.lua`) to dump tables to text.
+   - Exports are deterministic (`INCLUDE_TIMESTAMP = false`, no timestamps or absolute paths), writing `<calibration>.full_export.txt` so repeated exports of the same tune are byte-identical.
 
 2. **Avoid Context / Prompt Truncation**
-   - Full raw `.txt` exports (~5.87 MB, 119,000+ lines) exceed single-message chat and notebook source limits.
+   - Full v2 `.full_export.txt` files are ~125 KB / ~1,586 lines (187 tables, 16,777 cells on the 2004–2008 TSX).
    - Never dump or read an entire raw export into context.
-   - Split large files into ~30,000-line chunks if uploading, or diff **only** modified tables and target sections (`[000]`–`[058]` scalars, fuel, ignition, VTC, VTEC, knock, rev limits, overrun).
+   - Use `tools/fpdiff.py` to diff **only** modified tables or inspect target sections (`[001]`–`[058]` scalars, fuel, ignition, VTC, VTEC, knock, rev limits, overrun).
 
 3. **Pair Text Diffs with Built-In Compare Calibration**
-   - Cross-check script diffs against FlashProManager's built-in **File -> Compare Calibration** window.
+   - Cross-check `tools/fpdiff.py` diffs against FlashProManager's built-in **File -> Compare Calibration** window.
    - When the `factory` column says `differences`, the number in the tuned column is the **count of modified cells**—not a fuel, cam, or ignition value.
 
-## 2. FlashProManager Lua Plugin Rules (`main.lua`)
+## 2. FlashProManager Lua Plugin Rules (`plugin/fpcal_inspector/main.lua`)
 
-When editing or debugging `fpcal_inspector/main.lua`:
+When editing or debugging `plugin/fpcal_inspector/main.lua`:
 
-- **Required Entry Points:** Expose global `main()` and `OnCalibrationOpen(cal)` **and** return `{ main = main, OnCalibrationOpen = OnCalibrationOpen }` so FlashProManager's loader satisfies both global and module checks.
-- **No Blocking Dialogs in `OnCalibrationOpen`:** Avoid modal `ShowMessage()` popups inside `OnCalibrationOpen`; run extraction logic from `main()` using the global `Calibration` object.
-- **2D Tables (`kind=3`):** Indexed via `t:value(row, col)` (e.g., `Cam angle low/high`, `WOT lambda adjustment low/high`, `Knock sensitivity low/high`, `Knock retard low/high`, `Target throttle plate`).
-- **3D Tables (`kind=4`):** 20x20x5 arrays indexed across 5 VTC cam angles (`0, 10, 20, 30, 40 deg`) via `t:value(load_col, rpm_row, cam_idx)` (tables `[122]`–`[127]`, including `Fuel low/high`, `Ignition low/high`, `Knock ignition limit low/high`).
-- **Full File Replacements:** Provide complete, runnable `main.lua` replacements rather than partial snippets.
+- **Required Entry Points:** Expose global `main()` **and** `return { main = main }` so FlashProManager's loader satisfies both global and module checks.
+- **No Blocking Lifecycle Hooks:** Run extraction logic from `main()` via the global `Calibration` object (see `docs/api-findings.md` for observed 4.7.7.0 modal-dialog behavior).
+- **2D Tables (`kind=3`):** Indexed via `t:value(col, row)` (`[arg1=col, arg2=row]`, e.g., `Cam angle low/high`, `WOT lambda adjustment low/high`, `Knock sensitivity low/high`, `Knock retard low/high`, `Target throttle plate`).
+- **3D Tables (`kind=4`):** 20×20×5 arrays indexed across 5 VTC cam angles (`0, 10, 20, 30, 40 deg` on stock) via `t:value(load_col, rpm_row, cam_idx)` (tables `[122]`–`[127]`: `Ignition/Fuel/Knock ignition limit`, low/high).
+- **Full File Replacements:** Provide complete, runnable `plugin/fpcal_inspector/main.lua` replacements rather than partial snippets.
 
 ## 3. Baseline Reference Checkpoints
 

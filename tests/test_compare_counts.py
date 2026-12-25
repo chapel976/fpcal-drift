@@ -7,7 +7,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import fpdiff  # noqa: E402
 
-EXPECTED = json.load(open(os.path.join(ROOT, 'tests', 'compare_counts.json')))
+with open(os.path.join(ROOT, 'tests', 'compare_counts.json'), encoding='utf-8') as _f:
+    EXPECTED = json.load(_f)
 
 
 def load(name):
