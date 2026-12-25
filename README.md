@@ -28,6 +28,7 @@ Hondata `.fpcal` files are binary and cannot be diffed line-by-line in Git. This
 | `reports/` | Generated diff and drift reports from `tools/fpdiff.py`. |
 | `tests/` | Unit tests for Compare Calibration count parity and `fplog.py` safety gates (`fixtures/` holds synthetic CSVs). |
 | `TUNES.md` | Revision log (what/why/results) and confirmed hardware limits. |
+| `vehicle/spec.md` | Vehicle spec sheet, installed mods, parts on hand, and mod/maintenance log. |
 | `docs/api-findings.md` | Observed vs. documented FlashProManager 4.7.7.0 Lua API behavior. |
 | `AGENTS.md` & `agents/skills/` | Human-in-the-loop tuning rules, engine physics guardrails, and AI review skills. |
 
