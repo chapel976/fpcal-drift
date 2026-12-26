@@ -7,14 +7,15 @@ This repository tracks Hondata FlashPro calibration exports (`.fpcal` text dumps
 Whenever a task involves reviewing a datalog (`.csv` / `.fpdl` export), comparing calibration revisions (`.fpcal` text exports), checking knock sensor health, or proposing tune edits, **always follow the `flashpro-tegiwa-tune` skill rules**:
 
 1. **Human-in-the-loop only.** Never claim to flash the ECU or generate binary `.fpcal` files directly. Every proposed change must be reviewed, applied, and flashed by the human inside Hondata FlashProManager.
+1.5. **Pre-Flight Contract (Phase -1).** Per `docs/research/SAFETY_AND_LIMITS_CONTRACT.md`, this tool **cannot** hear detonation, verify mechanical timing/chain stretch, confirm true fuel octane, validate physical injector flow, or detect exhaust/vacuum leaks. Readback/Compare matches prove *what changed*—never that a calibration is safe to run. Before Phase 0, confirm the hardware profile matches `docs/platforms/k24a2-cl9.md` (if installed VTC gear limit or injector spec is unconfirmed, output **`STOP — HARDWARE UNCONFIRMED`**).
 2. **Hard Safety Gate first (Phase 0).** Before recommending *any* fuel, cam, or ignition edit, verify:
    - No active/pending **DTC P0325**.
-   - `K.Control` is floating normally (**0.50–0.65** on pump gas), not pinned at **1.00 / 100%**
-   - `IGN` advances dynamically under moderate load (**28°–32°+** climbing through 3,000–4,700 RPM), not stuck in fail-safe
+   - `K.Control` is floating normally (**0.50–0.65** on pump gas), not pinned at **1.00 / 100%**.
+   - `IGN` advances dynamically under moderate load (**28°–32°+** climbing through 3,000–4,700 RPM), not stuck in fail-safe.
    - Engine is up to temp (`ECT > 158°F / 70°C`) and `IAT` is within **±15°F** of the baseline pull.
    - If any check fails, output **STOP** and do not propose timing or cam changes.
 3. **Strict Tegiwa Step Order (never skip ahead):**
-   - **Phase 1 — Fueling & Lambda:** Dial `Fuel low`, `Fuel high`, and `WOT lambda adjustment low` within **±3%** of target using `S.TRIM`/`L.TRIM` (closed-loop) and **`AF.Corr`** or a calibrated wideband (open-loop WOT)
+   - **Phase 1 — Fueling & Lambda:** Dial `Fuel low`, `Fuel high`, and `WOT lambda adjustment low` within **±3%** of target using `S.TRIM`/`L.TRIM` (closed-loop) and **`AF.Corr`** or a calibrated wideband (open-loop WOT).
    - **Phase 2 — VTC & VTEC Crossover:** Sweep/bracket `Cam angle low`, `Cam angle high`, `VTEC rpm window`, and `VTEC window pressure` in **±5°** coarse / **±2°** fine steps. Re-verify Phase 1 fueling after any hardware change or ≥5° cam shift.
    - **Phase 3 — Ignition Timing:** Step `Ignition high` / `Ignition low` by **≤ +1.0°** per street revision. Abort and retard **-1° to -2°** anywhere `K.Count` increments or `K.Retard > 0°`. Stop advancing when gains fall within noise (≤ 0.5%).
 
@@ -114,6 +115,9 @@ Always reason in **Lambda (λ)** first (fuel-independent), and convert to gasoli
 | `logs/*.csv` | Exported datalogs from FlashProManager (`File -> Export Datalog`) or Car Scanner Pro. | Filter for steady `ECT`, matched `IAT`, and `TPedal >= 95%` when evaluating WOT pulls. |
 | `tools/fpdiff.py` | Compares two calibration text exports (`factory` vs. revision) or tracks multi-revision drift. | Use this for cell-level diffs instead of pasting full tables. |
 | `scripts/fplog.py` | Parses FlashPro CSV datalogs and prints Safety Gate metrics + bin averages. | Run before analyzing a new log. |
+| `docs/research/` | Curated community research, safety contract (`SAFETY_AND_LIMITS_CONTRACT.md`), evidence tiers (`EVIDENCE_TIERS.md`), and verified FlashPro/K-series traps (`REAL_WORLD_TRAPS.md`). | Read and cite these paths in PRs, `TUNES.md`, and log reviews. |
+| `docs/platforms/k24a2-cl9.md` | Vehicle-specific hardware status and mechanical limits (kept separate from universal tuning physics). | Update when hardware changes (e.g., installing the pinned 40° VTC gear). |
+| `docs/protocols/DRIVING_GUIDE_TEMPLATE.md` | Repeatable logging protocol (`baseline`, `cruise`, `wot`, `compare`). | Reference when requesting follow-up pulls for `UNPROVEN / NEEDS DATA` cells. |
 
 ---
 
@@ -126,6 +130,7 @@ Agents working in this repo must account for these platform quirks:
 - **Lua Plugin Modal Dialogs:** Never trigger blocking `ShowMessage()` popups inside `OnCalibrationOpen`; keep extraction logic runnable from `main()` via the global `Calibration` object.
 - **Stock O2 Sensor Accuracy:** Never tune WOT fueling solely from the uncorrected stock O2 sensor reading richer than lambda 0.88 (13.0:1); stock K-series sensors read over 1.0 AF point rich under heavy load. Always use `AF.Corr` or an aftermarket wideband.
 - **Honda Knock Control Behavior:** Factory knock tables act as long-term octane/retard adjustments rather than real-time protection against an over-advanced map. Never rely on the knock sensor to save aggressive timing.
+- **Injector Base Calibrations (Dead-Time Only):** Per `docs/research/REAL_WORLD_TRAPS.md`, some Hondata base injector calibrations modify **injector dead-time / latency** tables without changing the `Injector size` scalar. Always inspect both `Injector size` and latency/dead-time tables when diffing injector calibrations.
 
 ---
 
@@ -135,5 +140,5 @@ Every analysis or PR review touching a calibration revision must include these 4
 
 1. **Safety & Data Quality Verdict:** `PASS` / `CAUTION` / `STOP` with exact values for `ECT`, `IAT delta`, `K.Control`, `K.Count`, and `K.Retard`.
 2. **Current Phase:** **Phase 1 (Fuel)**, **Phase 2 (VTC/VTEC)**, or **Phase 3 (Ignition)**.
-3. **Isolated Proposal (1 variable at a time):** Exact FlashPro table name(s), RPM/MAP cell range, proposed delta, and plain-English rationale tied to the log trace.
+3. **Isolated Proposal (1 variable at a time) + Evidence Tier:** Tag each finding strictly as **`MEASURED`**, **`DERIVED`**, or **`UNPROVEN / NEEDS DATA`** (per `docs/research/EVIDENCE_TIERS.md`). Give exact FlashPro table name(s), RPM/MAP cell range, proposed delta, and plain-English rationale tied to the log trace. Do **not** propose edits for `UNPROVEN / NEEDS DATA` cells—request the specific pull from `docs/protocols/DRIVING_GUIDE_TEMPLATE.md` instead.
 4. **Verification Test Plan:** Gear, RPM window, target ECT/IAT range, and pass/fail criteria for the next pull.
