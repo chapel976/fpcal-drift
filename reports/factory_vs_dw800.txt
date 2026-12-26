@@ -1,0 +1,81 @@
+
+=== factory  ->  dw800 ===
+  tables changed: 15  (scalars 3, tables 12)
+
+  Scalar changes
+    VTEC rpm window      6000 -> 4600
+    Rev limiter          7300 -> 7600
+    Rev limiter recover  6800 -> 7500
+
+  Table changes (cells changed / total, max delta, mean delta)
+    Cam angle index low        index        3/5      max        +10  mean   +8.33333
+        (3,): 20 -> 25
+        (4,): 30 -> 40
+        (5,): 40 -> 50
+    Cam angle index high       index        3/5      max        +10  mean   +8.33333
+        (3,): 20 -> 25
+        (4,): 30 -> 40
+        (5,): 40 -> 50
+    VTEC rpm window index      index        3/5      max      +1500  mean   +1183.33
+        (2,): 2450 -> 3000
+        (3,): 2500 -> 4000
+        (4,): 3500 -> 5000
+    Ignition high              table3d    910/2000   max         -6  mean   -3.23077
+        AXIS SHIFTED: Cam angle index high (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 910/2000 points differ, max -6, mean -3.23077
+          Load index expanded[7]=0.743421, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 27 -> 24
+          Load index expanded[8]=0.855263, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 26 -> 23
+          Load index expanded[9]=0.967105, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 25 -> 22
+        Load index expanded[7]=0.743421, Rpm index high[1]=500, Cam angle index high[1]=0: 27 -> 24
+        Load index expanded[8]=0.855263, Rpm index high[1]=500, Cam angle index high[1]=0: 26 -> 23
+        Load index expanded[9]=0.967105, Rpm index high[1]=500, Cam angle index high[1]=0: 25 -> 22
+    Fuel low                   table3d   1479/2000   max      +5785  mean   +1081.56
+        AXIS SHIFTED: Cam angle index low (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 1479/2000 points differ, max +5785, mean +1081.56
+          Load index expanded[11]=1.148947, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 4382 -> 4442
+          Load index expanded[12]=1.285, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 4900 -> 5174
+          Load index expanded[13]=1.420921, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 5419 -> 5794
+        Load index expanded[11]=1.148947, Rpm index low[1]=550, Cam angle index low[1]=0: 4382 -> 4442
+        Load index expanded[12]=1.285, Rpm index low[1]=550, Cam angle index low[1]=0: 4900 -> 5174
+        Load index expanded[13]=1.420921, Rpm index low[1]=550, Cam angle index low[1]=0: 5419 -> 5794
+    Fuel high                  table3d   1999/2000   max      +7465  mean   +854.165
+        AXIS SHIFTED: Cam angle index high (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 1999/2000 points differ, max +7465, mean +854.165
+          Load index expanded[1]=0.118421, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 367 -> 234
+          Load index expanded[2]=0.203947, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 698 -> 568
+          Load index expanded[3]=0.289474, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 1012 -> 934
+        Load index expanded[1]=0.118421, Rpm index high[1]=500, Cam angle index high[1]=0: 367 -> 234
+        Load index expanded[2]=0.203947, Rpm index high[1]=500, Cam angle index high[1]=0: 698 -> 568
+        Load index expanded[3]=0.289474, Rpm index high[1]=500, Cam angle index high[1]=0: 1012 -> 934
+    WOT lambda adjustment low  table2d     12/400    max   -0.02903  mean   -0.02903
+        Load index expanded[8]=0.855263, Rpm index low[17]=6000: 0.876712 -> 0.847682
+        Load index expanded[9]=0.967105, Rpm index low[17]=6000: 0.876712 -> 0.847682
+        Load index expanded[10]=1.026316, Rpm index low[17]=6000: 0.876712 -> 0.847682
+    Cam angle low              table2d    260/400    max        +21  mean   +8.30692
+        Cam angle load index[8]=0.855263, Cam angle low rpm index[1]=550: 15 -> 23
+        Cam angle load index[9]=0.967105, Cam angle low rpm index[1]=550: 20 -> 25
+        Cam angle load index[10]=1.026316, Cam angle low rpm index[1]=550: 20 -> 25
+    Cam angle high             table2d    260/400    max        +25  mean   +15.7481
+        Cam angle load index[8]=0.855263, Cam angle high rpm index[1]=1250: 0 -> 25
+        Cam angle load index[9]=0.967105, Cam angle high rpm index[1]=1250: 0 -> 25
+        Cam angle load index[10]=1.026316, Cam angle high rpm index[1]=1250: 0 -> 25
+    VTEC window pressure       table1d      5/5      max  +0.781579  mean  +0.701579
+        AXIS SHIFTED: VTEC rpm window index (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 5/5 points differ, max +0.781579, mean +0.701579
+          VTEC rpm window index[1]=50: base-equivalent 0.118421 -> 0.9
+          VTEC rpm window index[2]=3000: base-equivalent 0.118421 -> 0.9
+          VTEC rpm window index[3]=4000: base-equivalent 0.118421 -> 0.9
+        VTEC rpm window index[1]=50: 0.118421 -> 0.9
+        VTEC rpm window index[2]=3000: 0.118421 -> 0.9   (base axes: VTEC rpm window index[2]=2450)
+        VTEC rpm window index[3]=4000: 0.118421 -> 0.9   (base axes: VTEC rpm window index[3]=2500)
+    Overrun fuel cut delay     table1d      5/5      max       -100  mean        -96
+        Fuel cut delay gear index[1]=1: 120 -> 20
+        Fuel cut delay gear index[2]=2: 120 -> 20
+        Fuel cut delay gear index[3]=3: 120 -> 20
+    Injector opening time      table1d      5/5      max       +380  mean       +380
+        Injector opening time voltage index[1]=6: 3262 -> 3642
+        Injector opening time voltage index[2]=8: 2080 -> 2460
+        Injector opening time voltage index[3]=10: 1442 -> 1822
+
+  NOTE: axis tables changed (Cam angle index low, Cam angle index high, VTEC rpm window index). Cell coordinates in tables that use them may
+        now map to different RPM/load/cam values, so compare those tables with care.

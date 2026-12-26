@@ -1,0 +1,42 @@
+
+=== 45tune  ->  45tune-rbc ===
+  tables changed: 8  (scalars 1, tables 7)
+
+  Scalar changes
+    VTEC rpm window  4000 -> 3600
+
+  Table changes (cells changed / total, max delta, mean delta)
+    VTEC rpm window index   index        1/5      max       +600  mean       +600
+        (1,): 3000 -> 3600
+    Fuel low                table3d   1730/2000   max      +2868  mean   +172.246
+        Load index expanded[1]=0.118421, Rpm index low[1]=550, Cam angle index low[1]=0: 105 -> 108
+        Load index expanded[2]=0.203947, Rpm index low[1]=550, Cam angle index low[1]=0: 364 -> 376
+        Load index expanded[3]=0.289474, Rpm index low[1]=550, Cam angle index low[1]=0: 682 -> 703
+    Fuel high               table3d   1969/2000   max      -1588  mean   -50.6247
+        Load index expanded[1]=0.118421, Rpm index high[1]=500, Cam angle index high[1]=0: 222 -> 208
+        Load index expanded[2]=0.203947, Rpm index high[1]=500, Cam angle index high[1]=0: 527 -> 492
+        Load index expanded[3]=0.289474, Rpm index high[1]=500, Cam angle index high[1]=0: 867 -> 810
+    Cam angle low           table2d    260/400    max         -9  mean     -1.325
+        Cam angle load index[8]=0.855263, Cam angle low rpm index[1]=550: 10 -> 5
+        Cam angle load index[9]=0.967105, Cam angle low rpm index[1]=550: 10 -> 5
+        Cam angle load index[10]=1.026316, Cam angle low rpm index[1]=550: 10 -> 5
+    Cam angle high          table2d    260/400    max        +14  mean      -0.15
+        Cam angle load index[8]=0.855263, Cam angle high rpm index[1]=1250: 45 -> 32
+        Cam angle load index[9]=0.967105, Cam angle high rpm index[1]=1250: 45 -> 32
+        Cam angle load index[10]=1.026316, Cam angle high rpm index[1]=1250: 45 -> 32
+    VTEC window pressure    table1d      3/5      max       -0.7  mean  -0.223333
+        AXIS SHIFTED: VTEC rpm window index (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 3/5 points differ, max -0.7, mean -0.233333
+          VTEC rpm window index[1]=3600: base-equivalent 0.93 -> 0.95
+          VTEC rpm window index[2]=4000: base-equivalent 0.95 -> 0.93
+          VTEC rpm window index[5]=7200: base-equivalent 0.7 -> 0
+        VTEC rpm window index[1]=3600: 0.9 -> 0.95   (base axes: VTEC rpm window index[1]=3000)
+        VTEC rpm window index[2]=4000: 0.95 -> 0.93
+        VTEC rpm window index[5]=7200: 0.7 -> 0
+    Overrun fuel cut delay  table1d      5/5      max        -20  mean        -20
+        Fuel cut delay gear index[1]=1: 20 -> 0
+        Fuel cut delay gear index[2]=2: 20 -> 0
+        Fuel cut delay gear index[3]=3: 20 -> 0
+
+  NOTE: axis tables changed (VTEC rpm window index). Cell coordinates in tables that use them may
+        now map to different RPM/load/cam values, so compare those tables with care.

@@ -1,0 +1,153 @@
+
+=== factory  ->  supercharger ===
+  tables changed: 32  (scalars 6, tables 26)
+
+  Scalar changes
+    VTEC rpm window                                        6000 -> 3500
+    Rev limiter                                            7300 -> 7600
+    Rev limiter recover                                    6800 -> 7500
+    Speed limiter speed                                    228 -> 483
+    Use MAP to determine WOT                               0 -> 1
+    Use second coolant temperature sensor for fan control  1 -> 0
+
+  Table changes (cells changed / total, max delta, mean delta)
+    Cam angle index low                     index        3/5      max        +10  mean   +8.33333
+        (3,): 20 -> 25
+        (4,): 30 -> 40
+        (5,): 40 -> 50
+    Cam angle index high                    index        3/5      max        +10  mean   +8.33333
+        (3,): 20 -> 25
+        (4,): 30 -> 40
+        (5,): 40 -> 50
+    VTEC rpm window index                   index        4/5      max      +3550  mean      +2150
+        (1,): 50 -> 3600
+        (2,): 2450 -> 4000
+        (3,): 2500 -> 4500
+    Ignition low                            table3d   1164/2000   max        -20  mean   -6.73883
+        AXIS SHIFTED: Cam angle index low (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 1240/2000 points differ, max -20, mean -6.41855
+          Load index expanded[1]=0.118421, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 15 -> 15.5
+          Load index expanded[2]=0.203947, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 15 -> 20
+          Load index expanded[3]=0.289474, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 15 -> 20
+        Load index expanded[1]=0.118421, Rpm index low[1]=550, Cam angle index low[1]=0: 15 -> 15.5
+        Load index expanded[2]=0.203947, Rpm index low[1]=550, Cam angle index low[1]=0: 15 -> 20
+        Load index expanded[3]=0.289474, Rpm index low[1]=550, Cam angle index low[1]=0: 15 -> 20
+    Ignition high                           table3d   1083/2000   max         -3  mean  -0.532318
+        AXIS SHIFTED: Cam angle index high (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 1083/2000 points differ, max -3, mean -0.532318
+          Load index expanded[7]=0.743421, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 27 -> 26
+          Load index expanded[8]=0.855263, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 26 -> 25
+          Load index expanded[9]=0.967105, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 25 -> 24
+        Load index expanded[7]=0.743421, Rpm index high[1]=500, Cam angle index high[1]=0: 27 -> 26
+        Load index expanded[8]=0.855263, Rpm index high[1]=500, Cam angle index high[1]=0: 26 -> 25
+        Load index expanded[9]=0.967105, Rpm index high[1]=500, Cam angle index high[1]=0: 25 -> 24
+    Fuel low                                table3d   1999/2000   max      +5014  mean   +392.208
+        AXIS SHIFTED: Cam angle index low (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 1999/2000 points differ, max +5014, mean +392.208
+          Load index expanded[1]=0.118421, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 105 -> 90
+          Load index expanded[2]=0.203947, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 426 -> 394
+          Load index expanded[3]=0.289474, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent 765 -> 699
+        Load index expanded[1]=0.118421, Rpm index low[1]=550, Cam angle index low[1]=0: 105 -> 90
+        Load index expanded[2]=0.203947, Rpm index low[1]=550, Cam angle index low[1]=0: 426 -> 394
+        Load index expanded[3]=0.289474, Rpm index low[1]=550, Cam angle index low[1]=0: 765 -> 699
+    Fuel high                               table3d   2000/2000   max      +4361  mean   +473.913
+        AXIS SHIFTED: Cam angle index high (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 2000/2000 points differ, max +4361, mean +473.913
+          Load index expanded[1]=0.118421, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 367 -> 154
+          Load index expanded[2]=0.203947, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 698 -> 376
+          Load index expanded[3]=0.289474, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent 1012 -> 620
+        Load index expanded[1]=0.118421, Rpm index high[1]=500, Cam angle index high[1]=0: 367 -> 154
+        Load index expanded[2]=0.203947, Rpm index high[1]=500, Cam angle index high[1]=0: 698 -> 376
+        Load index expanded[3]=0.289474, Rpm index high[1]=500, Cam angle index high[1]=0: 1012 -> 620
+    Knock ignition limit low                table3d   1199/2000   max      +17.5  mean   +5.61301
+        AXIS SHIFTED: Cam angle index low (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 1258/2000 points differ, max +17.5, mean +5.43919
+          Load index expanded[9]=0.967105, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent -15.8 -> -7.5
+          Load index expanded[10]=1.026316, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent -15.5 -> -7.5
+          Load index expanded[11]=1.148947, Rpm index low[1]=550, Cam angle index low[1]=0: base-equivalent -15.5 -> -7.5
+        Load index expanded[9]=0.967105, Rpm index low[1]=550, Cam angle index low[1]=0: -15.8 -> -7.5
+        Load index expanded[10]=1.026316, Rpm index low[1]=550, Cam angle index low[1]=0: -15.5 -> -7.5
+        Load index expanded[11]=1.148947, Rpm index low[1]=550, Cam angle index low[1]=0: -15.5 -> -7.5
+    Knock ignition limit high               table3d    830/2000   max        +10  mean    +5.6741
+        AXIS SHIFTED: Cam angle index high (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 830/2000 points differ, max +10, mean +5.6741
+          Load index expanded[8]=0.855263, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent -0.5 -> 2.5
+          Load index expanded[9]=0.967105, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent -3 -> 2
+          Load index expanded[10]=1.026316, Rpm index high[1]=500, Cam angle index high[1]=0: base-equivalent -4 -> 1
+        Load index expanded[8]=0.855263, Rpm index high[1]=500, Cam angle index high[1]=0: -0.5 -> 2.5
+        Load index expanded[9]=0.967105, Rpm index high[1]=500, Cam angle index high[1]=0: -3 -> 2
+        Load index expanded[10]=1.026316, Rpm index high[1]=500, Cam angle index high[1]=0: -4 -> 1
+    Knock retard low                        table2d    156/400    max         -4  mean         -4
+        Load index expanded[9]=0.967105, Rpm index low[8]=2000: 9.6 -> 5.6
+        Load index expanded[10]=1.026316, Rpm index low[8]=2000: 8.2 -> 4.2
+        Load index expanded[11]=1.148947, Rpm index low[8]=2000: 8.2 -> 4.2
+    Knock retard high                       table2d    244/400    max         -4  mean   -2.56557
+        Load index expanded[8]=0.855263, Rpm index high[1]=500: 10 -> 8
+        Load index expanded[9]=0.967105, Rpm index high[1]=500: 10 -> 7
+        Load index expanded[10]=1.026316, Rpm index high[1]=500: 10 -> 6
+    WOT lambda adjustment low               table2d    192/400    max  +0.044151  mean +0.00538629
+        Load index expanded[1]=0.118421, Rpm index low[1]=550: 0.907801 -> 0.920863
+        Load index expanded[2]=0.203947, Rpm index low[1]=550: 0.907801 -> 0.920863
+        Load index expanded[3]=0.289474, Rpm index low[1]=550: 0.907801 -> 0.920863
+    Cam angle low                           table2d    252/400    max        +25  mean   +10.4913
+        Cam angle load index[8]=0.855263, Cam angle low rpm index[1]=550: 15 -> 10
+        Cam angle load index[9]=0.967105, Cam angle low rpm index[1]=550: 20 -> 5
+        Cam angle load index[10]=1.026316, Cam angle low rpm index[1]=550: 20 -> 5
+    Cam angle high                          table2d    287/400    max        +45  mean   +34.2334
+        Cam angle load index[8]=0.855263, Cam angle high rpm index[1]=1250: 0 -> 45
+        Cam angle load index[9]=0.967105, Cam angle high rpm index[1]=1250: 0 -> 45
+        Cam angle load index[10]=1.026316, Cam angle high rpm index[1]=1250: 0 -> 45
+    MAP WOT determination pressure          table1d      6/7      max   +0.10079  mean   +0.10057
+        MAP WOT rpm index[2]=2000: 0.802632 -> 0.903421
+        MAP WOT rpm index[3]=2500: 0.723684 -> 0.824474
+        MAP WOT rpm index[4]=3000: 0.697368 -> 0.798026
+    VTEC window pressure                    table1d      5/5      max  +0.981579  mean  +0.981579
+        AXIS SHIFTED: VTEC rpm window index (same cell = different physical point)
+        PHYSICAL (base resampled onto tuned axes): 5/5 points differ, max +0.981579, mean +0.981579
+          VTEC rpm window index[1]=3600: base-equivalent 0.118421 -> 1.1
+          VTEC rpm window index[2]=4000: base-equivalent 0.118421 -> 1.1
+          VTEC rpm window index[3]=4500: base-equivalent 0.118421 -> 1.1
+        VTEC rpm window index[1]=3600: 0.118421 -> 1.1   (base axes: VTEC rpm window index[1]=50)
+        VTEC rpm window index[2]=4000: 0.118421 -> 1.1   (base axes: VTEC rpm window index[2]=2450)
+        VTEC rpm window index[3]=4500: 0.118421 -> 1.1   (base axes: VTEC rpm window index[3]=2500)
+    Overrun fuel cut delay                  table1d      5/5      max       -100  mean        -96
+        Fuel cut delay gear index[1]=1: 120 -> 20
+        Fuel cut delay gear index[2]=2: 120 -> 20
+        Fuel cut delay gear index[3]=3: 120 -> 20
+    Injector opening time                   table1d      5/5      max       +442  mean     +319.6
+        Injector opening time voltage index[1]=6: 3262 -> 3704
+        Injector opening time voltage index[2]=8: 2080 -> 2384
+        Injector opening time voltage index[3]=10: 1442 -> 1758
+    Target throttle plate                   table2d    195/225    max   -18.3433  mean   -4.65709
+        Target throttle plate pedal index[2]=2, Target throttle plate rpm index[1]=0: 1.9988 -> 1.20048
+        Target throttle plate pedal index[3]=5, Target throttle plate rpm index[1]=0: 5 -> 3.601441
+        Target throttle plate pedal index[4]=7.5, Target throttle plate rpm index[1]=0: 7.503001 -> 6.602641
+    Knock sensitivity low                   table2d    180/400    max        +20  mean   +15.7333
+        Knock amplifier gain load index[9]=1.313158, Knock amplifier gain rpm low index[4]=1500: 27.2 -> 31.2
+        Knock amplifier gain load index[10]=1.314474, Knock amplifier gain rpm low index[4]=1500: 27.2 -> 31.2
+        Knock amplifier gain load index[11]=1.35, Knock amplifier gain rpm low index[4]=1500: 27.2 -> 31.2
+    Knock sensitivity high                  table2d    178/400    max        +22  mean   +14.5393
+        Knock amplifier gain load index[4]=0.513158, Knock amplifier gain rpm high index[1]=1000: 20.8 -> 27.8
+        Knock amplifier gain load index[5]=0.631579, Knock amplifier gain rpm high index[1]=1000: 20.8 -> 27.8
+        Knock amplifier gain load index[6]=0.743421, Knock amplifier gain rpm high index[1]=1000: 20.8 -> 27.8
+    Idle speed (normal)                     table1d      4/8      max       -150  mean        -60
+        Idle speed ECT index (normal)[5]=65: 900 -> 750
+        Idle speed ECT index (normal)[6]=75: 780 -> 750
+        Idle speed ECT index (normal)[7]=80: 780 -> 750
+    Overrun injector restart rpm (cut)      table1d      2/5      max       -200  mean       -200
+        Overrun injector restart rpm (cut) index[4]=75: 1450 -> 1250
+        Overrun injector restart rpm (cut) index[5]=80: 1450 -> 1250
+    Overrun injector restart rpm (recover)  table1d      2/5      max       -200  mean       -200
+        Overrun injector restart rpm (recover) index[4]=75: 1200 -> 1000
+        Overrun injector restart rpm (recover) index[5]=80: 1200 -> 1000
+    Overrun cutoff MAP low cam (cut)        table1d      4/4      max      -0.05  mean      -0.05
+        Overrun cutoff MAP low cam (cut) rpm index[1]=1800: 0.177632 -> 0.127632
+        Overrun cutoff MAP low cam (cut) rpm index[2]=3000: 0.190789 -> 0.140789
+        Overrun cutoff MAP low cam (cut) rpm index[3]=5000: 0.171053 -> 0.121053
+    Overrun cutoff MAP low cam (recover)    table1d      4/4      max      -0.05  mean      -0.05
+        Overrun cutoff MAP low cam (recover) index[1]=1800: 0.243421 -> 0.193421
+        Overrun cutoff MAP low cam (recover) index[2]=3000: 0.256579 -> 0.206579
+        Overrun cutoff MAP low cam (recover) index[3]=5000: 0.25 -> 0.2
+
+  NOTE: axis tables changed (Cam angle index low, Cam angle index high, VTEC rpm window index). Cell coordinates in tables that use them may
+        now map to different RPM/load/cam values, so compare those tables with care.

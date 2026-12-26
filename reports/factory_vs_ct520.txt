@@ -1,0 +1,9 @@
+
+=== factory  ->  ct520 ===
+  tables changed: 1  (scalars 0, tables 1)
+
+  Table changes (cells changed / total, max delta, mean delta)
+    Injector opening time  table1d      5/5      max       +442  mean     +319.6
+        Injector opening time voltage index[1]=6: 3262 -> 3704
+        Injector opening time voltage index[2]=8: 2080 -> 2384
+        Injector opening time voltage index[3]=10: 1442 -> 1758

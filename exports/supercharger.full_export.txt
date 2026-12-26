@@ -1,0 +1,1586 @@
+=== FLASHPRO FULL CALIBRATION EXPORT (DIFF-READY) v2 ===
+file: supercharger.fpcal
+tables: 187
+
+[001] VTEC rpm window | kind=0(parameter) len=1 size=2 readonly=true type=9 unit= | cells=1 hash=dd246fd4
+  value: 3500
+
+[002] Rev limiter | kind=0(parameter) len=1 size=2 readonly=true type=9 unit= | cells=1 hash=dd264511
+  value: 7600
+
+[003] Rev limiter recover | kind=0(parameter) len=1 size=2 readonly=true type=9 unit= | cells=1 hash=dd264150
+  value: 7500
+
+[004] Launch rpm | kind=0(parameter) len=1 size=2 readonly=true type=9 unit= | cells=1 hash=dd24e433
+  value: 4500
+
+[005] Launch recover rpm | kind=0(parameter) len=1 size=2 readonly=true type=9 unit= | cells=1 hash=dd24d8f0
+  value: 4200
+
+[006] Speed limiter speed | kind=0(parameter) len=1 size=2 readonly=true type=5 unit= | cells=1 hash=727d0ffd
+  value: 483
+
+[007] Injector size | kind=0(parameter) len=1 size=4 readonly=true type=20 unit= | cells=1 hash=727d0b60
+  value: 310
+
+[008] Cranking fuel trim | kind=0(parameter) len=1 size=4 readonly=true type=7 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[009] Overall fuel trim | kind=0(parameter) len=1 size=4 readonly=true type=7 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[010] Fuel Pressure | kind=0(parameter) len=1 size=4 readonly=true type=8 unit= | cells=1 hash=727d0b41
+  value: 300
+
+[011] Boost cut enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[012] Boost cut pressure | kind=0(parameter) len=1 size=2 readonly=true type=8 unit= | cells=1 hash=dd236d91
+  value: 1.68
+
+[013] Closed loop target lambda | kind=0(parameter) len=1 size=2 readonly=true type=0 unit= | cells=1 hash=3904fb94
+  value: 0.996109
+
+[014] Short term fuel trim maximum | kind=0(parameter) len=1 size=2 readonly=true type=7 unit= | cells=1 hash=a15e8f0e
+  value: 47.08252
+
+[015] Short term fuel trim minimum | kind=0(parameter) len=1 size=2 readonly=true type=7 unit= | cells=1 hash=2cf27af5
+  value: -30.999756
+
+[016] Second ECT sensor enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[017] Secondary oxygen sensor enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[018] Primary oxygen sensor enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[019] VTEC oil pressure switch enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[020] EVAP VSV error check enabled (P0498 P0499) | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[021] Use MAP to determine WOT | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[022] MAP sensor type | kind=0(parameter) len=1 size=4 readonly=true type=6 unit= | cells=1 hash=b11cce16
+  value: -1
+
+[023] Wideband input | kind=0(parameter) len=1 size=1 readonly=true type=12 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[024] Wideband voltage offset | kind=0(parameter) len=1 size=2 readonly=true type=12 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[025] Boost control type | kind=0(parameter) len=1 size=1 readonly=true type=6 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[026] Boost control frequency | kind=0(parameter) len=1 size=2 readonly=true type=27 unit= | cells=1 hash=b11ccf6a
+  value: 80
+
+[027] Boost control fixed duty | kind=0(parameter) len=1 size=2 readonly=true type=7 unit= | cells=1 hash=b11cceee
+  value: 40
+
+[028] Boost control solenoid is normally open | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[029] Boost control enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[030] Boost control activation pressure | kind=0(parameter) len=1 size=2 readonly=true type=8 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[031] Radiator fan on | kind=0(parameter) len=1 size=2 readonly=true type=10 unit= | cells=1 hash=b11ccf8c
+  value: 93
+
+[032] Radiator fan off | kind=0(parameter) len=1 size=2 readonly=true type=10 unit= | cells=1 hash=b11ccf89
+  value: 90
+
+[033] Use second coolant temperature sensor for fan control | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[034] VSA enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[035] VTC enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[036] EVAP leak detection enabled (P0455 P0456 P0457) | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[037] Coolant thermostat temperature check enabled (P0128) | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[038] PA vs MAP error enabled (P2227) | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[039] EVAP FTP enabled (P0451 P0452 P0453 P1454) | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[040] Long term fuel trim maximum | kind=0(parameter) len=1 size=2 readonly=true type=7 unit= | cells=1 hash=9753d788
+  value: 25.390625
+
+[041] Long term fuel trim minimum | kind=0(parameter) len=1 size=2 readonly=true type=7 unit= | cells=1 hash=95330992
+  value: -20.782471
+
+[042] Traction control input | kind=0(parameter) len=1 size=1 readonly=true type=12 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[043] Traction control voltage offset | kind=0(parameter) len=1 size=2 readonly=true type=12 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[044] Traction control minimum rpm | kind=0(parameter) len=1 size=2 readonly=true type=9 unit= | cells=1 hash=dd23e8b0
+  value: 2000
+
+[045] Speed adjustment (dash) | kind=0(parameter) len=1 size=4 readonly=true type=7 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[046] 1st gear throttle dampening enabled | kind=0(parameter) len=1 size=2 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[047] Injector flow for fuel economy calc | kind=0(parameter) len=1 size=2 readonly=true type=18 unit= | cells=1 hash=c77816e0
+  value: 46015
+
+[048] Injector flow for fuel economy calc index | kind=0(parameter) len=1 size=2 readonly=true type=18 unit= | cells=1 hash=c793e486
+  value: 65535
+
+[049] Misfire detection | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[050] Injector flow for dash | kind=0(parameter) len=1 size=2 readonly=true type=11 unit= | cells=1 hash=c7683147
+  value: 321.5
+
+[051] Overrun throttle opening (rev hang) enabled | kind=0(parameter) len=1 size=2 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[052] VTC decel fuel cut angle | kind=0(parameter) len=1 size=2 readonly=true type=1 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[053] Zero VTC upon decel fuel cut | kind=0(parameter) len=1 size=2 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[054] Use VTC tables upon decel fuel cut | kind=0(parameter) len=1 size=2 readonly=true type=2 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[055] Ethanol input enabled | kind=0(parameter) len=1 size=1 readonly=true type=12 unit= | cells=1 hash=68cf617e
+  value: 0
+
+[056] AF learned value maximum | kind=0(parameter) len=1 size=2 readonly=true type=7 unit= | cells=1 hash=acd4c070
+  value: 19.998169
+
+[057] AF learned value minimum | kind=0(parameter) len=1 size=2 readonly=true type=7 unit= | cells=1 hash=727cf4fe
+  value: -25
+
+[058] Purge/EVAP enabled | kind=0(parameter) len=1 size=1 readonly=true type=2 unit= | cells=1 hash=68cf617f
+  value: 1
+
+[059] Rpm index low | kind=1(index) len=20 size=80 readonly=true type=9 unit=RPM | cells=20 hash=b3eafa7c
+  shape=1d(20)
+  vals: 550, 650, 720, 1000, 1250, 1500, 1750, 2000, 2250, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000, 6500, 7000, 7500
+
+[060] Rpm index high | kind=1(index) len=20 size=80 readonly=true type=9 unit=RPM | cells=20 hash=e1833ba2
+  shape=1d(20)
+  vals: 500, 750, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000, 6500, 6800, 6900, 7000, 7100, 7500, 8000
+
+[061] Cam angle index low | kind=1(index) len=5 size=20 readonly=true type=1 unit=CAM | cells=5 hash=9742c279
+  shape=1d(5)
+  vals: 0, 10, 25, 40, 50
+
+[062] Cam angle index high | kind=1(index) len=5 size=20 readonly=true type=1 unit=CAM | cells=5 hash=9742c279
+  shape=1d(5)
+  vals: 0, 10, 25, 40, 50
+
+[063] Cam angle low rpm index | kind=1(index) len=20 size=80 readonly=true type=9 unit=RPM | cells=20 hash=5a47fd81
+  shape=1d(20)
+  vals: 550, 650, 720, 1000, 1250, 1500, 1750, 2000, 2250, 2500, 3000, 3500, 4000, 4500, 4750, 5000, 5500, 6000, 6500, 7500
+
+[064] Cam angle high rpm index | kind=1(index) len=20 size=80 readonly=true type=9 unit=RPM | cells=20 hash=45fbcff8
+  shape=1d(20)
+  vals: 1250, 1500, 1750, 2000, 2250, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000, 6500, 7000, 7100, 7200, 7300, 7500, 8000
+
+[065] Cam angle load index | kind=1(index) len=20 size=80 readonly=true type=8 unit=MAP | cells=20 hash=7d95fadf
+  shape=1d(20)
+  vals: 0.118421, 0.203947, 0.289474, 0.401316, 0.513158, 0.631579, 0.743421, 0.855263, 0.967105, 1.026316, 1.148947, 1.285, 1.420921, 1.557895, 1.693947, 1.83, 1.965921, 2.101974, 2.237895, 2.373947
+
+[066] MAP WOT rpm index | kind=1(index) len=7 size=28 readonly=true type=9 unit=RPM | cells=7 hash=8a653ab2
+  shape=1d(7)
+  vals: 1500, 2000, 2500, 3000, 4000, 5500, 7500
+
+[067] TPS WOT rpm low index | kind=1(index) len=6 size=24 readonly=true type=9 unit=RPM | cells=6 hash=f78e0e0b
+  shape=1d(6)
+  vals: 1000, 2000, 3000, 4000, 6000, 8000
+
+[068] TPS WOT rpm high index | kind=1(index) len=6 size=24 readonly=true type=9 unit=RPM | cells=6 hash=f78e0e0b
+  shape=1d(6)
+  vals: 1000, 2000, 3000, 4000, 6000, 8000
+
+[069] Cranking rpm index | kind=1(index) len=5 size=20 readonly=true type=9 unit=RPM | cells=5 hash=9eebe7d1
+  shape=1d(5)
+  vals: 0, 400, 1000, 1200, 1600
+
+[070] Cranking load index | kind=1(index) len=5 size=20 readonly=true type=8 unit=MAP | cells=5 hash=1409d1b6
+  shape=1d(5)
+  vals: 0.118421, 0.197368, 0.368421, 0.605263, 1
+
+[071] Ignition retard gear compensation index | kind=1(index) len=7 size=7 readonly=true type=6 unit=Gear | cells=7 hash=ddeb4c55
+  shape=1d(7)
+  vals: 0, 1, 2, 3, 4, 5, 6
+
+[072] VTEC rpm window index | kind=1(index) len=5 size=20 readonly=true type=9 unit=RPM | cells=5 hash=e43cc0e6
+  shape=1d(5)
+  vals: 3600, 4000, 4500, 5000, 7200
+
+[073] Fuel cut delay gear index | kind=1(index) len=5 size=5 readonly=true type=6 unit=Gear | cells=5 hash=77be5bb3
+  shape=1d(5)
+  vals: 1, 2, 3, 4, 5
+
+[074] Injector opening time voltage index | kind=1(index) len=5 size=20 readonly=true type=12 unit=BAT | cells=5 hash=deaf3c0f
+  shape=1d(5)
+  vals: 6, 8, 10, 12, 16
+
+[075] Target throttle plate pedal index | kind=1(index) len=15 size=60 readonly=true type=7 unit=TPedal | cells=15 hash=01a6443e
+  shape=1d(15)
+  vals: 0, 2, 5, 7.5, 10, 15, 20, 30, 40, 50, 60, 70, 80, 90, 100
+
+[076] Target throttle plate rpm index | kind=1(index) len=15 size=60 readonly=true type=9 unit=RPM | cells=15 hash=97d724cb
+  shape=1d(15)
+  vals: 0, 500, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000, 6500, 7000
+
+[077] Knock amplifier gain rpm low index | kind=1(index) len=20 size=80 readonly=true type=9 unit=RPM | cells=20 hash=dbbd5401
+  shape=1d(20)
+  vals: 500, 1000, 1250, 1500, 1750, 2000, 2250, 2500, 2750, 3000, 3500, 4000, 4250, 4500, 5000, 5500, 5501, 6000, 6500, 7000
+
+[078] Knock amplifier gain rpm high index | kind=1(index) len=20 size=80 readonly=true type=9 unit=RPM | cells=20 hash=49041170
+  shape=1d(20)
+  vals: 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5250, 5500, 5750, 6000, 6250, 6500, 6501, 7000, 7250, 7500, 8000
+
+[079] Knock amplifier gain load index | kind=1(index) len=20 size=80 readonly=true type=8 unit=MAP | cells=20 hash=da5fdc26
+  shape=1d(20)
+  vals: 0.203947, 0.289474, 0.401316, 0.513158, 0.631579, 0.743421, 0.855263, 0.967105, 1.313158, 1.314474, 1.35, 1.38, 1.420921, 1.557895, 1.693947, 1.83, 1.965921, 2.101974, 2.237895, 2.373947
+
+[080] Idle speed ECT index (normal) | kind=1(index) len=8 size=32 readonly=true type=10 unit=ECT | cells=8 hash=2593901e
+  shape=1d(8)
+  vals: -25, -15, 0, 40, 65, 75, 80, 90
+
+[081] Idle speed ECT index (after start) | kind=1(index) len=8 size=32 readonly=true type=10 unit=ECT | cells=8 hash=2593901e
+  shape=1d(8)
+  vals: -25, -15, 0, 40, 65, 75, 80, 90
+
+[082] Water temperature ignition compensation hot low ECT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=ECT | cells=5 hash=52bb752e
+  shape=1d(5)
+  vals: 85, 95, 105, 115, 130
+
+[083] Water temperature ignition compensation hot high ECT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=ECT | cells=5 hash=52bb752e
+  shape=1d(5)
+  vals: 85, 95, 105, 115, 130
+
+[084] Water temperature ignition compensation cold low ECT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=ECT | cells=5 hash=53d6ca21
+  shape=1d(5)
+  vals: -30, 0, 10, 40, 80
+
+[085] Water temperature ignition compensation cold high ECT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=ECT | cells=5 hash=53d6ca21
+  shape=1d(5)
+  vals: -30, 0, 10, 40, 80
+
+[086] LAF voltage index | kind=1(index) len=15 size=60 readonly=true type=12 unit=Knock Control | cells=15 hash=38b40cac
+  shape=1d(15)
+  vals: 40.2, 54.6, 66.6, 81.8, 90.2, 94.8, 98.8, 102.4, 105.8, 110, 115, 119, 122.6, 131.6, 137.4
+
+[087] Cylinder index | kind=1(index) len=4 size=4 readonly=true type=6 unit=RPM | cells=4 hash=75a8dc6f
+  shape=1d(4)
+  vals: 1, 2, 3, 4
+
+[088] Air temperature fuel compensation low IAT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=IAT | cells=5 hash=2464b26e
+  shape=1d(5)
+  vals: -30, 0, 30, 80, 100
+
+[089] Air temperature fuel compensation mid IAT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=IAT | cells=5 hash=2464b26e
+  shape=1d(5)
+  vals: -30, 0, 30, 80, 100
+
+[090] Air temperature fuel compensation high IAT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=IAT | cells=5 hash=2464b26e
+  shape=1d(5)
+  vals: -30, 0, 30, 80, 100
+
+[091] Air temperature fuel compensation cranking IAT index | kind=1(index) len=9 size=36 readonly=true type=10 unit=IAT | cells=9 hash=cfe0a343
+  shape=1d(9)
+  vals: -35, -20, 0, 10, 20, 25, 35, 45, 116
+
+[092] Water temperature fuel compensation low ECT index | kind=1(index) len=8 size=32 readonly=true type=10 unit=ECT | cells=8 hash=2c341938
+  shape=1d(8)
+  vals: -30, -15, -5, 5, 20, 35, 50, 80
+
+[093] Water temperature fuel compensation high ECT index | kind=1(index) len=8 size=32 readonly=true type=10 unit=ECT | cells=8 hash=2c341938
+  shape=1d(8)
+  vals: -30, -15, -5, 5, 20, 35, 50, 80
+
+[094] Water temperature fuel compensation cranking ECT index | kind=1(index) len=9 size=36 readonly=true type=10 unit=ECT | cells=9 hash=72081df9
+  shape=1d(9)
+  vals: -30, -20, 0, 10, 20, 25, 40, 60, 80
+
+[095] Air temperature ignition compensation low IAT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=IAT | cells=5 hash=2bc4997b
+  shape=1d(5)
+  vals: 30, 55, 80, 100, 120
+
+[096] Air temperature ignition compensation high IAT index | kind=1(index) len=5 size=20 readonly=true type=10 unit=IAT | cells=5 hash=2bc4997b
+  shape=1d(5)
+  vals: 30, 55, 80, 100, 120
+
+[097] Closed loop target lambda low load ECT index | kind=1(index) len=8 size=32 readonly=true type=10 unit=ECT | cells=8 hash=111bf0e2
+  shape=1d(8)
+  vals: -30, -15, 0, 10, 20, 25, 60, 80
+
+[098] Closed loop target lambda high load ECT index | kind=1(index) len=8 size=32 readonly=true type=10 unit=ECT | cells=8 hash=111bf0e2
+  shape=1d(8)
+  vals: -30, -15, 0, 10, 20, 25, 60, 80
+
+[099] Closed loop target lambda limit index | kind=1(index) len=8 size=32 readonly=true type=10 unit=ECT | cells=8 hash=2850ddc0
+  shape=1d(8)
+  vals: -30, -10, 0, 10, 20, 40, 60, 80
+
+[100] Water temperature ignition retard RPM Index | kind=1(index) len=4 size=16 readonly=true type=9 unit=RPM | cells=4 hash=ab836eb3
+  shape=1d(4)
+  vals: 900, 1100, 3000, 3500
+
+[101] Water temperature ignition retard ECT Index | kind=1(index) len=5 size=20 readonly=true type=10 unit=ECT | cells=5 hash=651d1fd7
+  shape=1d(5)
+  vals: 0, 20, 45, 60, 75
+
+[102] Overrun injector restart rpm (cut) index | kind=1(index) len=5 size=20 readonly=true type=10 unit=ECT | cells=5 hash=da183a77
+  shape=1d(5)
+  vals: 0, 35, 65, 75, 80
+
+[103] Overrun injector restart rpm (recover) index | kind=1(index) len=5 size=20 readonly=true type=10 unit=ECT | cells=5 hash=da183a77
+  shape=1d(5)
+  vals: 0, 35, 65, 75, 80
+
+[104] Wideband voltage index | kind=1(index) len=2 size=8 readonly=true type=12 unit=Wideband voltage | cells=2 hash=f5ecef7d
+  shape=1d(2)
+  vals: 0, 4.995117
+
+[105] Gear ignition compensation index | kind=1(index) len=6 size=6 readonly=true type=6 unit=Gear | cells=6 hash=b30b1fce
+  shape=1d(6)
+  vals: 1, 2, 3, 4, 5, 6
+
+[106] Boost control duty lookup gear index | kind=1(index) len=6 size=24 readonly=true type=6 unit=Gear | cells=6 hash=b30b1fce
+  shape=1d(6)
+  vals: 1, 2, 3, 4, 5, 6
+
+[107] Boost control duty lookup rpm index | kind=1(index) len=10 size=40 readonly=true type=9 unit=RPM | cells=10 hash=04e8f289
+  shape=1d(10)
+  vals: 0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000
+
+[108] Boost control air temperature compensation index | kind=1(index) len=10 size=40 readonly=true type=10 unit=IAT | cells=10 hash=163dd819
+  shape=1d(10)
+  vals: -20, 0, 20, 30, 40, 50, 60, 80, 100, 120
+
+[109] Ignition retard rpm compensation index | kind=1(index) len=5 size=20 readonly=true type=9 unit=RPM | cells=5 hash=d7358d2c
+  shape=1d(5)
+  vals: 1400, 2000, 2500, 3000, 5000
+
+[110] Ignition retard throttle compensation index | kind=1(index) len=4 size=16 readonly=true type=7 unit=TPedal | cells=4 hash=40f399ed
+  shape=1d(4)
+  vals: 5, 10, 20, 22
+
+[111] Tip in fuel ECT compensation index | kind=1(index) len=3 size=12 readonly=true type=10 unit=ECT | cells=3 hash=f7d1ace0
+  shape=1d(3)
+  vals: -30, 0, 80
+
+[112] Tip in fuel throttle compensation index | kind=1(index) len=3 size=12 readonly=true type=7 unit=TPedal | cells=3 hash=95795be5
+  shape=1d(3)
+  vals: 0, 16.385, 65.535
+
+[113] Overrun cutoff MAP low cam (cut) rpm index | kind=1(index) len=4 size=16 readonly=true type=9 unit=RPM | cells=4 hash=80be6775
+  shape=1d(4)
+  vals: 1800, 3000, 5000, 7000
+
+[114] Overrun cutoff MAP low cam (recover) index | kind=1(index) len=4 size=16 readonly=true type=9 unit=RPM | cells=4 hash=80be6775
+  shape=1d(4)
+  vals: 1800, 3000, 5000, 7000
+
+[115] Overrun cutoff MAP high cam (cut) index | kind=1(index) len=4 size=16 readonly=true type=9 unit=RPM | cells=4 hash=941a23d5
+  shape=1d(4)
+  vals: 5000, 5500, 6500, 7500
+
+[116] Overrun cutoff MAP high cam (recover) index | kind=1(index) len=4 size=16 readonly=true type=9 unit=RPM | cells=4 hash=941a23d5
+  shape=1d(4)
+  vals: 5000, 5500, 6500, 7500
+
+[117] Load index expanded | kind=1(index) len=20 size=80 readonly=true type=8 unit=MAP | cells=20 hash=7d95fadf
+  shape=1d(20)
+  vals: 0.118421, 0.203947, 0.289474, 0.401316, 0.513158, 0.631579, 0.743421, 0.855263, 0.967105, 1.026316, 1.148947, 1.285, 1.420921, 1.557895, 1.693947, 1.83, 1.965921, 2.101974, 2.237895, 2.373947
+
+[118] Boost control quick spool index | kind=1(index) len=6 size=6 readonly=true type=6 unit=Gear | cells=6 hash=b30b1fce
+  shape=1d(6)
+  vals: 1, 2, 3, 4, 5, 6
+
+[119] Traction control over slip index | kind=1(index) len=6 size=24 readonly=true type=7 unit=TC.ECUSlip | cells=6 hash=ca2afecf
+  shape=1d(6)
+  vals: -0.039063, 1.962891, 4.990234, 9.970703, 19.980469, 29.990234
+
+[120] Ethanol voltage index | kind=1(index) len=2 size=8 readonly=true type=12 unit=? | cells=2 hash=f5ecef7d
+  shape=1d(2)
+  vals: 0, 4.995117
+
+[121] Ethanol percentage index | kind=1(index) len=6 size=24 readonly=true type=7 unit=Ethanol | cells=6 hash=e7d4d270
+  shape=1d(6)
+  vals: 0, 20, 40, 60, 80, 100
+
+[122] Ignition low | kind=4(table3d) len=400 size=800 readonly=true type=1 unit=Ignition | cells=2000 hash=43b9cbf1
+  axes: arg1=Load index expanded(20); arg2=Rpm index low(20); arg3=Cam angle index low(5)
+  shape=3d(20x20x5) [arg1=load_col, arg2=rpm_row, arg3=cam_idx]
+  -- slice k=1
+    r01: 15.5, 20, 20, 20, 20, 20, 20, 20, 13.5, 12, 4, 0, -0.5, -0.5, 0, 0, 0, 0, 0, 0
+    r02: 15, 20, 20, 20, 20, 20, 20, 20, 13.5, 12, 4, 0, -0.5, -0.5, 0, 0, 0, 0, 0, 0
+    r03: 15, 20, 20, 20, 20, 20, 20, 20, 13.5, 12, 4, 0, -0.5, -0.5, 0, 0, 0, 0, 0, 0
+    r04: 15, 20, 20, 20, 20, 20, 20, 20, 15.5, 16, 8, 0, -0.5, 0.5, 0, 0, 0, 0, 0, 0
+    r05: 40, 35, 32, 31, 27, 23, 20, 19, 17.5, 18, 10, 2, 0.5, 1.5, 0, 0, 0, 0, 0, 0
+    r06: 40, 40, 40, 34, 30, 27, 25, 22, 19.5, 20, 12, 4, 2, 2, 0, 0, 0, 0, 0, 0
+    r07: 40, 40, 40, 37, 33, 29, 27, 24, 20.5, 21, 13, 6.5, 4.5, 4.5, 0, 0, 0, 0, 0, 0
+    r08: 40, 40, 40, 40, 35, 31, 29, 26, 22.5, 22, 14.5, 8, 5.5, 5.5, 0, 0, 0, 0, 0, 0
+    r09: 40, 40, 40, 40, 37, 34, 31, 28, 24.5, 22, 16.5, 10.5, 8, 8, 0, 0, 0, 0, 0, 0
+    r10: 40, 40, 40, 40, 39, 36, 34, 30, 25.5, 23, 17.5, 12.5, 9.5, 9, 0, 0, 0, 0, 0, 0
+    r11: 40, 40, 40, 40, 40, 37, 35, 32, 26, 23, 19.5, 12.6, 11.5, 11, 0, 0, 0, 0, 0, 0
+    r12: 40, 40, 40, 40, 39, 37, 34, 31, 27, 25, 22, 16, 14.5, 12.4, 7, -0.5, 0, 0, 0, 0
+    r13: 40, 40, 40, 36, 35, 34, 32, 29, 28, 27, 25.5, 19, 16.5, 13.6, 11, -0.5, 0, 0, 0, 0
+    r14: 40, 40, 40, 35, 33, 30, 28, 27, 27, 26.5, 25, 21, 18, 14.1, 11.5, 0, 0, 0, 0, 0
+    r15: 40, 40, 40, 36, 33, 31, 29, 28, 28, 27, 26, 22, 20.5, 16, 14.5, 5.5, 4, 2.5, 1, -0.5
+    r16: 40, 40, 40, 38, 33, 31, 29, 28, 28, 27.5, 27, 23, 21.5, 18, 16, 5.5, 4, 2.5, 1, -0.5
+    r17: 40, 40, 40, 38, 34, 31, 29, 28, 28, 27.5, 27, 23, 21.5, 18, 16, 5.5, 4, 2.5, 1, -0.5
+    r18: 40, 40, 40, 38, 34, 31, 29, 28, 28, 27.5, 27, 23, 21.5, 18, 16, 5.5, 4, 2.5, 1, -0.5
+    r19: 40, 40, 40, 38, 34, 31, 29, 28, 28, 27.5, 27, 23, 21.5, 18, 16, 5.5, 4, 2.5, 1, -0.5
+    r20: 40, 40, 40, 38, 34, 31, 29, 28, 28, 27.5, 27, 23, 21.5, 18, 16, 5.5, 4, 2.5, 1, -0.5
+  -- slice k=2
+    r01: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 0.5, 0, 0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r02: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 0.5, 0, 0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r03: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 0.5, 0, 0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r04: 15, 15, 15, 15, 15, 15, 15, 15, 14, 14.5, 8.5, 0.5, 0, 1, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r05: 40, 38, 33, 30, 26, 23, 20, 18, 16, 16.5, 10.5, 2.5, 1, 2, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r06: 40, 40, 40, 35, 30, 28, 26, 23, 19, 18.5, 12.5, 4.5, 2.5, 2.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r07: 40, 40, 40, 37, 32, 29, 27, 25, 20, 19.5, 13.5, 7, 5, 5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r08: 40, 40, 40, 40, 34, 30, 28, 26, 21, 20.5, 15, 8.5, 6, 6, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r09: 40, 40, 40, 40, 36, 33, 30, 27, 22, 20.5, 17, 11, 8.5, 8.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r10: 40, 40, 40, 40, 39, 37, 34, 30, 24, 21.5, 18, 13, 10, 9.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r11: 40, 40, 40, 40, 40, 38, 35, 32, 26, 23, 20, 13.1, 12, 11.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r12: 40, 40, 40, 40, 40, 37, 34, 31, 27, 25, 22.5, 16.5, 15, 12.9, 7.5, 0, 0.5, 0.5, 0.5, 0.5
+    r13: 40, 40, 40, 37, 35, 33, 32, 30, 28, 27, 26, 19.5, 17, 13.6, 11.5, 0, 0.5, 0.5, 0.5, 0.5
+    r14: 40, 40, 40, 37, 34, 32, 30, 29, 28, 26.5, 25.5, 21.5, 18.5, 14.1, 12, 0.5, 0.5, 0.5, 0.5, 0.5
+    r15: 40, 40, 40, 38, 34, 32, 30, 29, 29, 27, 26.5, 22.5, 19.5, 14.5, 13, 6, 4.5, 3, 1.5, 0
+    r16: 40, 40, 40, 40, 34, 32, 30, 29, 29, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+    r17: 40, 40, 40, 40, 35, 32, 30, 29, 29, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+    r18: 40, 40, 40, 40, 35, 32, 30, 29, 29, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+    r19: 40, 40, 40, 40, 35, 32, 30, 29, 29, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+    r20: 40, 40, 40, 40, 35, 32, 30, 29, 29, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+  -- slice k=3
+    r01: 15, 15, 15, 15, 15, 15, 15, 15, 11, 9, 4.5, 0.5, 0, 0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r02: 15, 15, 15, 15, 15, 15, 15, 15, 11, 9, 4.5, 0.5, 0, 0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r03: 15, 15, 15, 15, 15, 15, 15, 15, 11, 9, 4.5, 0.5, 0, 0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r04: 15, 15, 15, 15, 15, 15, 15, 15, 14, 13, 8.5, 0.5, 0, 1, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r05: 40, 38, 35, 32, 29, 25, 22, 19, 17, 15, 10.5, 2.5, 1, 2, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r06: 40, 40, 40, 40, 38, 31, 27, 24, 19, 17, 12.5, 4.5, 2.5, 2.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r07: 40, 40, 40, 40, 38, 32, 29, 25, 20, 18, 13.5, 7, 5, 5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r08: 40, 40, 40, 40, 37, 32, 30, 26, 21, 19.5, 15, 8.5, 6, 6, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r09: 40, 40, 40, 40, 38, 34, 32, 28, 22, 20.5, 17, 11, 8.5, 8.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r10: 40, 40, 40, 40, 40, 37, 35, 31, 24.5, 23, 18, 13, 10, 9.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r11: 40, 40, 40, 40, 40, 38, 36, 33, 26, 23.5, 20, 13.1, 12, 11.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r12: 40, 40, 40, 40, 40, 38, 35, 32, 28, 25, 22.5, 16.5, 15, 12.9, 7.5, 0, 0.5, 0.5, 0.5, 0.5
+    r13: 40, 40, 40, 39, 37, 35, 33, 30, 29, 26.5, 26, 19.5, 17, 13.6, 11.5, 0, 0.5, 0.5, 0.5, 0.5
+    r14: 40, 40, 40, 37, 35, 33, 31, 30, 29, 26, 25.5, 21.5, 18.5, 14.1, 12, 0.5, 0.5, 0.5, 0.5, 0.5
+    r15: 40, 40, 40, 39, 36, 33, 32, 31, 30, 27, 26.5, 22.5, 19.5, 14.5, 13, 6, 4.5, 3, 1.5, 0
+    r16: 40, 40, 40, 40, 38, 34, 32, 31, 30, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+    r17: 40, 40, 40, 40, 38, 34, 32, 31, 30, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+    r18: 40, 40, 40, 40, 38, 34, 32, 31, 30, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+    r19: 40, 40, 40, 40, 38, 34, 32, 31, 30, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+    r20: 40, 40, 40, 40, 38, 34, 32, 31, 30, 28, 27.5, 23.5, 20.5, 16.5, 14.5, 6, 4.5, 3, 1.5, 0
+  -- slice k=4
+    r01: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 1.5, 1.5, 1.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r02: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 1.5, 1.5, 1.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r03: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 1.5, 1.5, 1.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r04: 15, 15, 15, 15, 15, 15, 15, 15, 14, 14.5, 8.5, 1.5, 1.5, 2.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r05: 40, 40, 38, 34, 30, 26, 22, 19, 16, 16.5, 10.5, 3.5, 2.5, 3.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r06: 40, 40, 40, 40, 40, 35, 30, 26, 20, 18.5, 12.5, 5.5, 4, 4, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r07: 40, 40, 40, 40, 40, 36, 31, 27, 21, 19.5, 13.5, 8, 6.5, 6.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r08: 40, 40, 40, 40, 39, 37, 32, 28, 22, 20.5, 15, 9.5, 7.5, 7.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r09: 40, 40, 40, 40, 39, 37, 34, 30, 23, 20.5, 17, 11, 9, 10, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r10: 40, 40, 40, 40, 40, 37, 36, 32, 25, 21.5, 18, 13, 10.5, 11, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r11: 40, 40, 40, 40, 40, 40, 38, 34, 26, 23, 20, 13.1, 12.5, 13, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r12: 40, 40, 40, 40, 40, 40, 37, 32, 28, 25, 22.5, 17, 16, 14.4, 9, 0, 0.5, 0.5, 0.5, 0.5
+    r13: 40, 40, 40, 40, 40, 38, 35, 31, 30, 27, 26, 20.5, 18.5, 15.1, 13, 0, 0.5, 0.5, 0.5, 0.5
+    r14: 40, 40, 40, 40, 37, 34, 32, 30, 29, 26.5, 25.5, 22.5, 20, 15.6, 13.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r15: 40, 40, 40, 40, 37, 34, 33, 32, 31, 27, 26.5, 23.5, 21, 16, 14.5, 6, 4.5, 3, 1.5, 0
+    r16: 40, 40, 40, 40, 38, 35, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+    r17: 40, 40, 40, 40, 39, 36, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+    r18: 40, 40, 40, 40, 39, 36, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+    r19: 40, 40, 40, 40, 39, 36, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+    r20: 40, 40, 40, 40, 39, 36, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+  -- slice k=5
+    r01: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 1.5, 1.5, 1.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r02: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 1.5, 1.5, 1.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r03: 15, 15, 15, 15, 15, 15, 15, 15, 11, 10.5, 4.5, 1.5, 1.5, 1.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r04: 15, 15, 15, 15, 15, 15, 15, 15, 14, 14.5, 8.5, 1.5, 1.5, 2.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r05: 40, 40, 38, 34, 30, 26, 22, 19, 16, 16.5, 10.5, 3.5, 2.5, 3.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r06: 40, 40, 40, 40, 40, 35, 30, 26, 20, 18.5, 12.5, 5.5, 4, 4, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r07: 40, 40, 40, 40, 40, 36, 31, 27, 21, 19.5, 13.5, 8, 6.5, 6.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r08: 40, 40, 40, 40, 39, 37, 32, 28, 22, 20.5, 15, 9.5, 7.5, 7.5, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r09: 40, 40, 40, 40, 39, 37, 34, 30, 23, 20.5, 17, 11, 9, 10, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r10: 40, 40, 40, 40, 40, 37, 36, 32, 25, 21.5, 18, 13, 10.5, 11, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r11: 40, 40, 40, 40, 40, 40, 38, 34, 26, 23, 20, 13.1, 12.5, 13, 2, 0.5, 0.5, 0.5, 0.5, 0.5
+    r12: 40, 40, 40, 40, 40, 40, 37, 32, 28, 25, 22.5, 17, 16, 14.4, 9, 0, 0.5, 0.5, 0.5, 0.5
+    r13: 40, 40, 40, 40, 40, 38, 35, 31, 30, 27, 26, 20.5, 18.5, 15.1, 13, 0, 0.5, 0.5, 0.5, 0.5
+    r14: 40, 40, 40, 40, 37, 34, 32, 30, 29, 26.5, 25.5, 22.5, 20, 15.6, 13.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r15: 40, 40, 40, 40, 37, 34, 33, 32, 31, 27, 26.5, 23.5, 21, 16, 14.5, 6, 4.5, 3, 1.5, 0
+    r16: 40, 40, 40, 40, 38, 35, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+    r17: 40, 40, 40, 40, 39, 36, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+    r18: 40, 40, 40, 40, 39, 36, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+    r19: 40, 40, 40, 40, 39, 36, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+    r20: 40, 40, 40, 40, 39, 36, 34, 33, 32, 28, 27.5, 24.5, 22, 18, 16, 6, 4.5, 3, 1.5, 0
+
+[123] Ignition high | kind=4(table3d) len=400 size=800 readonly=true type=1 unit=Ignition | cells=2000 hash=59a1631c
+  axes: arg1=Load index expanded(20); arg2=Rpm index high(20); arg3=Cam angle index high(5)
+  shape=3d(20x20x5) [arg1=load_col, arg2=rpm_row, arg3=cam_idx]
+  -- slice k=1
+    r01: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r02: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r03: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r04: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r05: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r06: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r07: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r08: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r09: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r10: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r11: 40, 40, 40, 38.5, 33.5, 28.5, 26, 25, 24, 23, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r12: 40, 40, 40, 34, 29.5, 27.5, 26, 24.5, 23.5, 22.5, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r13: 40, 40, 40, 33, 29.5, 28, 25.5, 23.5, 22.5, 21.5, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r14: 40, 40, 40, 32.5, 29.5, 29.5, 27.5, 26, 25, 24, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r15: 40, 40, 40, 32.5, 29.5, 29.5, 27.5, 26.5, 25, 24, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r16: 40, 40, 40, 33, 30, 29.5, 27.5, 26.5, 25, 24, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r17: 40, 40, 40, 33.5, 30, 29.5, 27.5, 26.5, 25, 24, 22, 20.5, 19, 17.5, 16, 14.5, 13, 11.5, 10, 8.5
+    r18: 40, 40, 40, 33.5, 30, 29.5, 27.5, 26.5, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r19: 40, 40, 40, 33.5, 30, 29.5, 27.5, 26.5, 25.5, 24.5, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r20: 40, 40, 40, 33.5, 30, 29.5, 27.5, 26.5, 25.5, 24.5, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+  -- slice k=2
+    r01: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r02: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r03: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r04: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r05: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r06: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r07: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r08: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r09: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r10: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r11: 40, 40, 40, 37, 32.5, 28, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r12: 40, 40, 40, 35, 30.5, 27.5, 25.5, 24, 23, 22, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r13: 40, 40, 40, 33, 30, 28.5, 25.5, 23.5, 22.5, 21.5, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r14: 40, 40, 40, 33.5, 30.5, 29, 27.5, 26, 24.5, 23.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r15: 40, 40, 40, 34.5, 31, 29, 27.5, 26, 24.5, 23.5, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r16: 40, 40, 40, 35, 31.5, 29, 27.5, 26.5, 25, 24, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r17: 40, 40, 40, 35.5, 31.5, 29.5, 27.5, 26.5, 25.5, 24.5, 22, 20.5, 19, 17.5, 16, 14.5, 13, 11.5, 10, 8.5
+    r18: 40, 40, 40, 35.5, 31.5, 29.5, 28, 27, 25.5, 24.5, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r19: 40, 40, 40, 35.5, 31.5, 29.5, 28, 27, 25.5, 24.5, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r20: 40, 40, 40, 35.5, 31.5, 29.5, 28, 27, 25.5, 24.5, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+  -- slice k=3
+    r01: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r02: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r03: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r04: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r05: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r06: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r07: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r08: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r09: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r10: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r11: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r12: 40, 40, 40, 35, 31.5, 27, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r13: 40, 40, 40, 33, 30.5, 28, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r14: 40, 40, 40, 34.5, 31, 28, 26.5, 25, 23.5, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r15: 40, 40, 40, 36, 32, 28.5, 27, 25.5, 24, 23, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r16: 40, 40, 40, 37, 32.5, 28.5, 27, 25.5, 24, 23, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r17: 40, 40, 40, 37.5, 33, 29, 27.5, 26, 24.5, 23.5, 22, 20.5, 19, 17.5, 16, 14.5, 13, 11.5, 10, 8.5
+    r18: 40, 40, 40, 37.5, 33.5, 29.5, 28, 26.5, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r19: 40, 40, 40, 37.5, 33.5, 30, 28.5, 27, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r20: 40, 40, 40, 37.5, 33.5, 30, 28.5, 27, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+  -- slice k=4
+    r01: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r02: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r03: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r04: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r05: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r06: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r07: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r08: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r09: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r10: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r11: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r12: 40, 40, 40, 35, 31.5, 27, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r13: 40, 40, 40, 33, 30.5, 28, 25, 23, 22, 21.5, 20, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r14: 40, 40, 40, 34.5, 31, 28, 26.5, 25, 23.5, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r15: 40, 40, 40, 36, 32, 28.5, 27, 25.5, 24, 23, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r16: 40, 40, 40, 37, 32.5, 28.5, 27, 25.5, 24, 23, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r17: 40, 40, 40, 37.5, 33, 29, 27.5, 26, 24.5, 23.5, 22, 20.5, 19, 17.5, 16, 14.5, 13, 11.5, 10, 8.5
+    r18: 40, 40, 40, 37.5, 33.5, 29.5, 28, 26.5, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r19: 40, 40, 40, 37.5, 33.5, 30, 28.5, 27, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r20: 40, 40, 40, 37.5, 33.5, 30, 28.5, 27, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+  -- slice k=5
+    r01: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r02: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r03: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r04: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r05: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r06: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r07: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r08: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r09: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r10: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r11: 40, 40, 40, 35.5, 31.5, 27.5, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r12: 40, 40, 40, 35, 31.5, 27, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r13: 40, 40, 40, 33, 30.5, 28, 25, 23, 22, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5, 6
+    r14: 40, 40, 40, 34.5, 31, 28, 26.5, 25, 23.5, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9, 7.5
+    r15: 40, 40, 40, 36, 32, 28.5, 27, 25.5, 24, 23, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r16: 40, 40, 40, 37, 32.5, 28.5, 27, 25.5, 24, 23, 21.5, 20, 18.5, 17, 15.5, 14, 12.5, 11, 9.5, 8
+    r17: 40, 40, 40, 37.5, 33, 29, 27.5, 26, 24.5, 23.5, 22, 20.5, 19, 17.5, 16, 14.5, 13, 11.5, 10, 8.5
+    r18: 40, 40, 40, 37.5, 33.5, 29.5, 28, 26.5, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r19: 40, 40, 40, 37.5, 33.5, 30, 28.5, 27, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+    r20: 40, 40, 40, 37.5, 33.5, 30, 28.5, 27, 25, 24, 22.5, 21, 19.5, 18, 16.5, 15, 13.5, 12, 10.5, 9
+
+[124] Fuel low | kind=4(table3d) len=400 size=800 readonly=true type=6 unit=Fuel | cells=2000 hash=709c76f0
+  axes: arg1=Load index expanded(20); arg2=Rpm index low(20); arg3=Cam angle index low(5)
+  shape=3d(20x20x5) [arg1=load_col, arg2=rpm_row, arg3=cam_idx]
+  -- slice k=1
+    r01: 90, 394, 699, 922, 1357, 1707, 2116, 2483, 2939, 3340, 4158, 4814, 5339, 5867, 6355, 6881, 7407, 7896, 8424, 8912
+    r02: 96, 422, 743, 983, 1402, 1820, 2169, 2534, 2999, 3409, 4244, 4912, 5448, 5987, 6485, 7023, 7560, 8058, 8595, 9095
+    r03: 108, 462, 820, 1084, 1475, 1873, 2222, 2568, 3040, 3455, 4302, 4978, 5525, 6067, 6573, 7117, 7662, 8167, 8712, 9217
+    r04: 120, 487, 899, 1187, 1616, 2051, 2417, 2771, 3281, 3730, 4643, 5375, 5962, 6549, 7097, 7683, 8270, 8816, 9403, 9952
+    r05: 140, 540, 943, 1247, 1736, 2121, 2558, 2872, 3400, 3864, 4810, 5566, 6176, 6786, 7352, 7961, 8570, 9135, 9744, 10307
+    r06: 152, 564, 1034, 1300, 1807, 2183, 2604, 2953, 3603, 4018, 5003, 5790, 6425, 7058, 7646, 8278, 8912, 9498, 10133, 10720
+    r07: 158, 553, 1041, 1323, 1854, 2218, 2692, 3045, 3642, 4175, 5130, 5939, 6588, 7239, 7841, 8490, 9141, 9744, 10393, 11000
+    r08: 170, 557, 1033, 1380, 1901, 2243, 2766, 3077, 3790, 4222, 5258, 6084, 6751, 7414, 8033, 8698, 9364, 9981, 10643, 11264
+    r09: 182, 578, 1022, 1407, 1945, 2258, 2786, 3208, 3872, 4317, 5375, 6222, 6901, 7582, 8215, 8894, 9575, 10207, 10892, 11519
+    r10: 200, 607, 1055, 1453, 1971, 2268, 2870, 3252, 3928, 4420, 5501, 6370, 7067, 7763, 8410, 9107, 9803, 10449, 11147, 11795
+    r11: 210, 612, 1054, 1515, 2001, 2358, 2875, 3356, 4094, 4607, 5677, 6573, 7292, 8012, 8679, 9397, 10116, 10789, 11503, 12171
+    r12: 220, 593, 1061, 1573, 1984, 2413, 2915, 3403, 4149, 4622, 5755, 6661, 7390, 8119, 8795, 9524, 10256, 10928, 11657, 12334
+    r13: 202, 580, 1018, 1560, 1986, 2479, 2952, 3437, 4068, 4623, 5872, 6797, 7540, 8284, 8973, 9716, 10464, 11149, 11893, 12583
+    r14: 183, 532, 958, 1492, 1978, 2448, 2889, 3374, 4023, 4439, 5868, 6789, 7534, 8274, 8964, 9706, 10449, 11138, 11877, 12569
+    r15: 149, 471, 880, 1383, 1715, 2238, 2773, 3195, 3708, 4213, 5850, 6774, 7513, 8255, 8944, 9685, 10423, 11117, 11852, 12544
+    r16: 133, 414, 802, 1276, 1566, 2011, 2468, 2863, 3323, 3777, 5849, 6770, 7513, 8254, 8944, 9684, 10422, 11117, 11851, 12543
+    r17: 92, 376, 721, 1167, 1500, 1893, 2297, 2687, 3118, 3542, 5829, 6749, 7482, 8221, 8905, 9644, 10384, 11063, 11808, 12487
+    r18: 65, 337, 641, 1058, 1449, 1855, 2253, 2576, 2987, 3395, 5587, 6466, 7173, 7878, 8537, 9245, 9954, 10605, 11311, 11970
+    r19: 43, 296, 562, 950, 1289, 1677, 2045, 2321, 2693, 3060, 5037, 5829, 6466, 7102, 7694, 8330, 8971, 9562, 10199, 10792
+    r20: 12, 245, 485, 842, 1129, 1496, 1836, 2066, 2398, 2724, 4483, 5189, 5757, 6322, 6848, 7415, 7986, 8510, 9079, 9606
+  -- slice k=2
+    r01: 76, 342, 608, 917, 1350, 1709, 2158, 2716, 3312, 3995, 4925, 5700, 6324, 6947, 7526, 8150, 8773, 9352, 9976, 10555
+    r02: 83, 364, 646, 980, 1418, 1782, 2213, 2771, 3382, 4079, 5028, 5820, 6457, 7093, 7684, 8321, 8957, 9549, 10185, 10776
+    r03: 97, 406, 714, 1023, 1465, 1822, 2266, 2809, 3426, 4133, 5094, 5897, 6542, 7187, 7785, 8430, 9075, 9674, 10319, 10918
+    r04: 111, 426, 780, 1172, 1619, 2004, 2465, 3031, 3700, 4461, 5499, 6366, 7062, 7758, 8405, 9101, 9797, 10444, 11140, 11787
+    r05: 125, 471, 822, 1244, 1716, 2092, 2548, 3141, 3830, 4619, 5694, 6592, 7313, 8033, 8703, 9424, 10145, 10814, 11535, 12205
+    r06: 130, 468, 855, 1293, 1783, 2178, 2716, 3328, 4057, 4897, 6035, 6985, 7749, 8513, 9223, 9987, 10751, 11460, 12224, 12934
+    r07: 134, 465, 870, 1251, 1919, 2375, 2886, 3461, 4313, 5204, 6164, 7136, 7917, 8697, 9423, 10203, 10984, 11709, 12489, 13214
+    r08: 140, 461, 854, 1249, 1930, 2423, 2913, 3513, 4283, 5166, 6243, 7226, 8016, 8807, 9541, 10331, 11122, 11854, 12646, 13379
+    r09: 158, 515, 890, 1282, 1940, 2475, 2971, 3583, 4370, 5272, 6307, 7301, 8099, 8898, 9641, 10436, 11236, 11978, 12777, 13519
+    r10: 168, 519, 865, 1287, 1970, 2587, 3004, 3563, 4345, 5242, 6397, 7405, 8216, 9025, 9777, 10589, 11398, 12149, 12960, 13712
+    r11: 192, 548, 910, 1319, 1949, 2631, 3092, 3658, 4460, 5381, 6502, 7527, 8350, 9173, 9938, 10759, 11584, 12348, 13172, 13937
+    r12: 210, 557, 951, 1340, 1912, 2503, 2994, 3599, 4388, 5294, 6526, 7554, 8381, 9206, 9975, 10803, 11627, 12395, 13221, 13987
+    r13: 212, 556, 944, 1364, 1860, 2458, 2968, 3642, 4441, 5358, 6473, 7493, 8314, 9133, 9893, 10714, 11534, 12295, 13115, 13874
+    r14: 195, 553, 900, 1281, 1731, 2173, 2778, 3550, 4329, 5222, 6372, 7376, 8183, 8990, 9740, 10543, 11352, 12102, 12909, 13658
+    r15: 160, 507, 826, 1198, 1600, 2006, 2587, 3132, 3819, 4608, 6213, 7189, 7975, 8763, 9492, 10281, 11062, 11800, 12582, 13314
+    r16: 138, 442, 794, 1143, 1535, 1894, 2420, 2950, 3598, 4340, 6086, 7047, 7817, 8589, 9305, 10076, 10843, 11566, 12332, 13049
+    r17: 102, 402, 746, 1088, 1470, 1783, 2251, 2768, 3376, 4073, 5945, 6881, 7635, 8387, 9085, 9839, 10594, 11288, 12046, 12740
+    r18: 61, 362, 657, 1002, 1421, 1748, 2209, 2652, 3235, 3902, 5697, 6592, 7315, 8037, 8707, 9425, 10151, 10817, 11537, 12205
+    r19: 55, 315, 590, 896, 1263, 1580, 2005, 2391, 2915, 3516, 5393, 6245, 6927, 7612, 8246, 8929, 9610, 10247, 10928, 11568
+    r20: 14, 265, 521, 786, 1107, 1409, 1800, 2129, 2596, 3131, 4804, 5561, 6172, 6776, 7342, 7950, 8558, 9124, 9731, 10295
+  -- slice k=3
+    r01: 75, 292, 564, 838, 1175, 1562, 2033, 2483, 2881, 3210, 4732, 5426, 6017, 6611, 7162, 7756, 8347, 8900, 9493, 10046
+    r02: 75, 311, 604, 896, 1234, 1630, 2085, 2534, 2940, 3276, 4828, 5535, 6138, 6745, 7306, 7912, 8518, 9079, 9685, 10249
+    r03: 88, 354, 646, 935, 1274, 1665, 2135, 2568, 2980, 3320, 4896, 5609, 6227, 6837, 7407, 8020, 8634, 9202, 9816, 10388
+    r04: 110, 396, 734, 1072, 1408, 1832, 2323, 2771, 3216, 3582, 5280, 6054, 6714, 7376, 7993, 8655, 9316, 9931, 10594, 11211
+    r05: 124, 433, 751, 1138, 1493, 1912, 2401, 2872, 3332, 3712, 5475, 6270, 6959, 7646, 8284, 8966, 9656, 10292, 10975, 11611
+    r06: 129, 451, 797, 1182, 1539, 1972, 2479, 2944, 3416, 3805, 5609, 6429, 7134, 7838, 8490, 9192, 9895, 10547, 11251, 11911
+    r07: 143, 475, 825, 1187, 1586, 2034, 2578, 2997, 3478, 3874, 5711, 6547, 7262, 7977, 8643, 9359, 10076, 10737, 11458, 12117
+    r08: 158, 506, 847, 1190, 1629, 2030, 2604, 3100, 3598, 4008, 5791, 6640, 7364, 8092, 8767, 9492, 10217, 10896, 11617, 12295
+    r09: 157, 515, 839, 1181, 1624, 2028, 2614, 3091, 3586, 3995, 5889, 6752, 7489, 8225, 8915, 9654, 10389, 11073, 11816, 12498
+    r10: 152, 474, 789, 1160, 1531, 1991, 2564, 3056, 3545, 3950, 5942, 6808, 7553, 8298, 8990, 9736, 10481, 11168, 11920, 12604
+    r11: 178, 480, 794, 1136, 1588, 2012, 2591, 3092, 3587, 3996, 6068, 6958, 7719, 8477, 9187, 9950, 10707, 11411, 12176, 12881
+    r12: 182, 486, 828, 1171, 1597, 2038, 2613, 3061, 3552, 3958, 6072, 7030, 7799, 8568, 9281, 10053, 10819, 11530, 12302, 13016
+    r13: 202, 510, 822, 1185, 1551, 2053, 2614, 3070, 3563, 3970, 6091, 7050, 7821, 8593, 9308, 10080, 10848, 11571, 12335, 13055
+    r14: 213, 554, 900, 1313, 1649, 2150, 2731, 3261, 3785, 4217, 6155, 7126, 7904, 8684, 9409, 10189, 10964, 11693, 12467, 13194
+    r15: 200, 590, 952, 1408, 1750, 2274, 2886, 3467, 4023, 4482, 6225, 7206, 7995, 8782, 9514, 10302, 11091, 11823, 12611, 13343
+    r16: 189, 583, 1030, 1477, 1973, 2531, 3152, 3740, 4341, 4836, 6264, 7252, 8046, 8839, 9575, 10371, 11159, 11898, 12691, 13427
+    r17: 141, 550, 1025, 1497, 2021, 2578, 3253, 3807, 4416, 4921, 6311, 7306, 8105, 8904, 9648, 10444, 11245, 11989, 12786, 13528
+    r18: 85, 477, 905, 1378, 1850, 2528, 3191, 3597, 4173, 4649, 6330, 7327, 8128, 8930, 9674, 10478, 11275, 12024, 12822, 13567
+    r19: 44, 462, 890, 1350, 1768, 2508, 3184, 3573, 4146, 4618, 6350, 7352, 8156, 8960, 9705, 10509, 11311, 12060, 12865, 13611
+    r20: 14, 364, 716, 1080, 1522, 2037, 2602, 3075, 3568, 3975, 6287, 7275, 8068, 8865, 9602, 10398, 11192, 11935, 12726, 13467
+  -- slice k=4
+    r01: 75, 292, 564, 838, 1175, 1562, 2033, 2483, 2881, 3210, 5023, 5759, 6387, 7017, 7603, 8234, 8860, 9449, 10078, 10663
+    r02: 75, 311, 604, 896, 1234, 1630, 2085, 2534, 2940, 3276, 5125, 5875, 6516, 7159, 7756, 8399, 9043, 9638, 10282, 10881
+    r03: 88, 354, 646, 935, 1274, 1665, 2135, 2568, 2980, 3320, 5196, 5954, 6610, 7257, 7863, 8513, 9165, 9769, 10419, 11027
+    r04: 110, 396, 734, 1072, 1408, 1832, 2323, 2771, 3216, 3582, 5604, 6427, 7127, 7831, 8485, 9187, 9889, 10540, 11245, 11901
+    r05: 124, 433, 751, 1138, 1493, 1912, 2401, 2872, 3332, 3712, 5812, 6656, 7387, 8116, 8794, 9517, 10253, 10925, 11650, 12325
+    r06: 129, 451, 797, 1182, 1539, 1972, 2479, 2944, 3416, 3805, 5954, 6825, 7573, 8320, 9012, 9759, 10504, 11197, 11944, 12644
+    r07: 143, 475, 825, 1187, 1586, 2034, 2578, 2997, 3478, 3874, 6002, 6880, 7633, 8384, 9083, 9836, 10591, 11285, 12043, 12735
+    r08: 158, 506, 847, 1190, 1564, 2080, 2612, 3059, 3598, 4008, 6026, 6909, 7663, 8421, 9123, 9878, 10631, 11338, 12089, 12794
+    r09: 157, 515, 839, 1181, 1624, 2118, 2669, 3141, 3586, 3995, 6067, 6957, 7716, 8474, 9185, 9947, 10704, 11409, 12174, 12876
+    r10: 152, 474, 789, 1160, 1696, 2107, 2652, 3141, 3545, 3950, 6061, 6945, 7705, 8465, 9171, 9931, 10692, 11393, 12159, 12857
+    r11: 178, 480, 794, 1136, 1588, 2012, 2591, 3092, 3587, 3996, 6068, 6958, 7719, 8477, 9187, 9950, 10707, 11411, 12176, 12881
+    r12: 182, 486, 828, 1171, 1597, 2038, 2613, 3061, 3552, 3958, 6072, 7030, 7799, 8568, 9281, 10053, 10819, 11530, 12302, 13016
+    r13: 202, 510, 822, 1185, 1551, 2053, 2614, 3070, 3563, 3970, 6091, 7050, 7821, 8593, 9308, 10080, 10848, 11571, 12335, 13055
+    r14: 213, 554, 900, 1313, 1649, 2150, 2731, 3261, 3785, 4217, 6034, 6985, 7749, 8513, 9224, 9988, 10748, 11462, 12222, 12934
+    r15: 200, 590, 952, 1408, 1750, 2274, 2886, 3467, 4023, 4482, 5982, 6925, 7683, 8440, 9144, 9900, 10657, 11361, 12119, 12822
+    r16: 189, 583, 1030, 1477, 1973, 2531, 3152, 3740, 4341, 4836, 5960, 6900, 7655, 8409, 9110, 9866, 10619, 11321, 12075, 12775
+    r17: 141, 550, 1025, 1497, 2021, 2578, 3253, 3807, 4416, 4921, 5946, 6882, 7636, 8388, 9087, 9841, 10594, 11294, 12045, 12744
+    r18: 85, 477, 905, 1378, 1850, 2528, 3191, 3597, 4173, 4649, 5904, 6834, 7581, 8329, 9023, 9771, 10517, 11215, 11959, 12654
+    r19: 44, 462, 890, 1350, 1768, 2508, 3184, 3573, 4146, 4618, 5864, 6789, 7532, 8274, 8963, 9705, 10445, 11138, 11881, 12569
+    r20: 14, 364, 716, 1080, 1522, 2037, 2602, 3075, 3568, 3975, 5806, 6718, 7450, 8186, 8868, 9602, 10336, 11022, 11751, 12437
+  -- slice k=5
+    r01: 75, 292, 564, 838, 1175, 1562, 2033, 2483, 2881, 3210, 5023, 5759, 6387, 7017, 7603, 8234, 8860, 9449, 10078, 10663
+    r02: 75, 311, 604, 896, 1234, 1630, 2085, 2534, 2940, 3276, 5125, 5875, 6516, 7159, 7756, 8399, 9043, 9638, 10282, 10881
+    r03: 88, 354, 646, 935, 1274, 1665, 2135, 2568, 2980, 3320, 5196, 5954, 6610, 7257, 7863, 8513, 9165, 9769, 10419, 11027
+    r04: 110, 396, 734, 1072, 1408, 1832, 2323, 2771, 3216, 3582, 5604, 6427, 7127, 7831, 8485, 9187, 9889, 10540, 11245, 11901
+    r05: 124, 433, 751, 1138, 1493, 1912, 2401, 2872, 3332, 3712, 5812, 6656, 7387, 8116, 8794, 9517, 10253, 10925, 11650, 12325
+    r06: 129, 451, 797, 1182, 1539, 1972, 2479, 2944, 3416, 3805, 5954, 6825, 7573, 8320, 9012, 9759, 10504, 11197, 11944, 12644
+    r07: 143, 475, 825, 1187, 1586, 2034, 2578, 2997, 3478, 3874, 6002, 6880, 7633, 8384, 9083, 9836, 10591, 11285, 12043, 12735
+    r08: 158, 506, 847, 1190, 1629, 2030, 2604, 3100, 3598, 4008, 6026, 6909, 7663, 8421, 9123, 9878, 10631, 11338, 12089, 12794
+    r09: 157, 515, 839, 1181, 1624, 2028, 2614, 3091, 3586, 3995, 6067, 6957, 7716, 8474, 9185, 9947, 10704, 11409, 12174, 12876
+    r10: 152, 474, 789, 1160, 1531, 1991, 2564, 3056, 3545, 3950, 6061, 6945, 7705, 8465, 9171, 9931, 10692, 11393, 12159, 12857
+    r11: 178, 480, 794, 1136, 1588, 2012, 2591, 3092, 3587, 3996, 6068, 6958, 7719, 8477, 9187, 9950, 10707, 11411, 12176, 12881
+    r12: 182, 486, 828, 1171, 1597, 2038, 2613, 3061, 3552, 3958, 6072, 7030, 7799, 8568, 9281, 10053, 10819, 11530, 12302, 13016
+    r13: 202, 510, 822, 1185, 1551, 2053, 2614, 3070, 3563, 3970, 6091, 7050, 7821, 8593, 9308, 10080, 10848, 11571, 12335, 13055
+    r14: 213, 554, 900, 1313, 1649, 2150, 2731, 3261, 3785, 4217, 6034, 6985, 7749, 8513, 9224, 9988, 10748, 11462, 12222, 12934
+    r15: 200, 590, 952, 1408, 1750, 2274, 2886, 3467, 4023, 4482, 5982, 6925, 7683, 8440, 9144, 9900, 10657, 11361, 12119, 12822
+    r16: 189, 583, 1030, 1477, 1973, 2531, 3152, 3740, 4341, 4836, 5960, 6900, 7655, 8409, 9110, 9866, 10619, 11321, 12075, 12775
+    r17: 141, 550, 1025, 1497, 2021, 2578, 3253, 3807, 4416, 4921, 5946, 6882, 7636, 8388, 9087, 9841, 10594, 11294, 12045, 12744
+    r18: 85, 477, 905, 1378, 1850, 2528, 3191, 3597, 4173, 4649, 5904, 6834, 7581, 8329, 9023, 9771, 10517, 11215, 11959, 12654
+    r19: 44, 462, 890, 1350, 1768, 2508, 3184, 3573, 4146, 4618, 5864, 6789, 7532, 8274, 8963, 9705, 10445, 11138, 11881, 12569
+    r20: 14, 364, 716, 1080, 1522, 2037, 2602, 3075, 3568, 3975, 5806, 6718, 7450, 8186, 8868, 9602, 10336, 11022, 11751, 12437
+
+[125] Fuel high | kind=4(table3d) len=400 size=800 readonly=true type=6 unit=Fuel | cells=2000 hash=746cbd97
+  axes: arg1=Load index expanded(20); arg2=Rpm index high(20); arg3=Cam angle index high(5)
+  shape=3d(20x20x5) [arg1=load_col, arg2=rpm_row, arg3=cam_idx]
+  -- slice k=1
+    r01: 154, 376, 620, 970, 1298, 1644, 1997, 2324, 2663, 2823, 4935, 5710, 6334, 6960, 7539, 8163, 8790, 9368, 9990, 10572
+    r02: 154, 376, 620, 970, 1298, 1644, 1997, 2324, 2663, 2823, 4935, 5710, 6334, 6960, 7539, 8163, 8790, 9368, 9990, 10572
+    r03: 154, 376, 620, 970, 1298, 1644, 1997, 2324, 2663, 2823, 4935, 5710, 6334, 6960, 7539, 8163, 8790, 9368, 9990, 10572
+    r04: 154, 376, 620, 970, 1298, 1644, 1997, 2324, 2663, 2823, 4935, 5710, 6334, 6960, 7539, 8163, 8790, 9368, 9990, 10572
+    r05: 154, 376, 620, 970, 1298, 1644, 2011, 2324, 2663, 2823, 4935, 5710, 6334, 6960, 7539, 8163, 8790, 9368, 9990, 10572
+    r06: 164, 396, 650, 951, 1246, 1641, 2038, 2335, 2659, 2819, 4948, 5726, 6355, 6981, 7563, 8192, 8818, 9395, 10025, 10606
+    r07: 166, 400, 656, 954, 1263, 1657, 2051, 2315, 2640, 2798, 5025, 5819, 6454, 7090, 7682, 8317, 8954, 9548, 10183, 10773
+    r08: 152, 378, 622, 975, 1366, 1749, 2138, 2384, 2765, 2931, 5105, 5911, 6558, 7206, 7805, 8453, 9095, 9701, 10345, 10946
+    r09: 158, 389, 641, 1000, 1428, 1828, 2209, 2459, 2840, 3010, 5152, 5961, 6616, 7267, 7873, 8528, 9180, 9784, 10437, 11041
+    r10: 157, 382, 632, 1021, 1522, 1894, 2245, 2494, 2906, 3080, 5366, 6213, 6892, 7573, 8202, 8882, 9559, 10194, 10871, 11502
+    r11: 179, 426, 708, 1109, 1508, 1971, 2299, 2592, 2997, 3177, 5561, 6435, 7141, 7846, 8497, 9198, 9908, 10560, 11262, 11920
+    r12: 217, 436, 709, 1095, 1517, 1957, 2340, 2617, 3062, 3246, 5617, 6502, 7214, 7924, 8583, 9292, 10006, 10666, 11377, 12041
+    r13: 215, 408, 701, 1095, 1521, 1947, 2363, 2707, 3173, 3363, 5874, 6800, 7545, 8286, 8977, 9724, 10465, 11156, 11905, 12588
+    r14: 161, 384, 668, 1092, 1493, 1951, 2365, 2767, 3230, 3424, 6044, 6994, 7759, 8525, 9238, 10001, 10764, 11473, 12235, 12950
+    r15: 147, 367, 674, 1066, 1526, 1975, 2428, 2799, 3269, 3465, 6113, 7075, 7850, 8624, 9346, 10119, 10891, 11608, 12388, 13100
+    r16: 142, 360, 676, 1053, 1533, 1972, 2450, 2796, 3252, 3447, 6084, 7046, 7816, 8586, 9299, 10071, 10843, 11560, 12327, 13044
+    r17: 139, 360, 674, 1049, 1549, 1989, 2472, 2833, 3290, 3487, 6032, 6983, 7748, 8510, 9221, 9984, 10747, 11456, 12219, 12928
+    r18: 137, 364, 676, 1039, 1559, 1988, 2472, 2819, 3301, 3499, 5931, 6865, 7617, 8367, 9067, 9817, 10566, 11262, 12020, 12712
+    r19: 125, 364, 675, 1049, 1549, 1999, 2489, 2865, 3325, 3525, 5803, 6714, 7450, 8183, 8865, 9599, 10335, 11017, 11748, 12431
+    r20: 125, 364, 675, 1049, 1549, 1999, 2489, 2865, 3325, 3525, 5633, 6517, 7231, 7943, 8604, 9317, 10032, 10693, 11403, 12065
+  -- slice k=2
+    r01: 172, 412, 677, 1061, 1419, 1798, 2184, 2541, 2913, 3088, 5729, 6629, 7354, 8080, 8752, 9477, 10204, 10876, 11598, 12274
+    r02: 172, 412, 677, 1061, 1419, 1798, 2184, 2541, 2913, 3088, 5729, 6629, 7354, 8080, 8752, 9477, 10204, 10876, 11598, 12274
+    r03: 172, 412, 677, 1061, 1419, 1798, 2184, 2541, 2913, 3088, 5729, 6629, 7354, 8080, 8752, 9477, 10204, 10876, 11598, 12274
+    r04: 172, 412, 677, 1061, 1419, 1798, 2184, 2541, 2913, 3088, 5729, 6629, 7354, 8080, 8752, 9477, 10204, 10876, 11598, 12274
+    r05: 172, 412, 677, 1061, 1419, 1798, 2133, 2541, 2913, 3088, 5729, 6629, 7354, 8080, 8752, 9477, 10204, 10876, 11598, 12274
+    r06: 194, 457, 754, 1106, 1432, 1858, 2166, 2570, 2963, 3116, 5744, 6648, 7378, 8105, 8780, 9511, 10236, 10910, 11637, 12313
+    r07: 192, 452, 747, 1087, 1432, 1840, 2224, 2555, 2984, 3163, 5834, 6756, 7493, 8232, 8919, 9657, 10395, 11081, 11822, 12507
+    r08: 170, 414, 680, 1066, 1544, 2004, 2427, 2700, 3175, 3366, 5928, 6863, 7614, 8367, 9062, 9813, 10562, 11262, 12011, 12709
+    r09: 194, 463, 767, 1195, 1708, 2270, 2905, 3272, 3607, 3823, 5981, 6922, 7680, 8437, 9142, 9900, 10657, 11359, 12117, 12819
+    r10: 213, 505, 835, 1349, 1938, 2487, 2974, 3357, 3840, 4100, 6230, 7213, 8001, 8791, 9523, 10311, 11100, 11834, 12622, 13353
+    r11: 235, 562, 935, 1465, 1993, 2606, 3036, 3426, 3958, 4195, 6456, 7471, 8290, 9108, 9866, 10683, 11502, 12261, 13075, 13839
+    r12: 284, 576, 936, 1446, 2004, 2587, 3092, 3458, 4049, 4292, 6521, 7549, 8375, 9199, 9966, 10792, 11616, 12384, 13208, 13979
+    r13: 281, 537, 926, 1446, 2010, 2572, 3123, 3576, 4192, 4444, 6821, 7894, 8758, 9620, 10421, 11287, 12150, 12952, 13821, 14614
+    r14: 217, 507, 883, 1442, 1973, 2580, 3125, 3656, 4268, 4524, 7016, 8121, 9008, 9897, 10723, 11610, 12498, 13320, 14205, 15033
+    r15: 200, 486, 891, 1410, 2017, 2610, 3209, 3700, 4319, 4578, 7098, 8214, 9113, 10011, 10846, 11746, 12644, 13476, 14381, 15209
+    r16: 190, 477, 893, 1393, 2025, 2607, 3239, 3695, 4300, 4558, 7064, 8180, 9074, 9969, 10799, 11693, 12589, 13421, 14311, 15143
+    r17: 184, 477, 891, 1386, 2046, 2629, 3266, 3744, 4348, 4609, 7003, 8107, 8994, 9880, 10705, 11592, 12478, 13301, 14185, 15010
+    r18: 180, 482, 893, 1372, 2060, 2628, 3266, 3724, 4360, 4622, 6886, 7970, 8843, 9714, 10525, 11396, 12267, 13075, 13953, 14758
+    r19: 156, 482, 892, 1386, 2046, 2641, 3288, 3786, 4394, 4658, 6737, 7794, 8650, 9500, 10292, 11144, 11998, 12790, 13638, 14432
+    r20: 156, 482, 892, 1386, 2046, 2641, 3288, 3786, 4394, 4658, 6539, 7565, 8395, 9221, 9989, 10817, 11645, 12414, 13237, 14008
+  -- slice k=3
+    r01: 192, 452, 747, 1172, 1599, 1986, 2412, 2807, 3218, 3416, 6020, 6967, 7730, 8492, 9198, 9962, 10724, 11431, 12189, 12900
+    r02: 192, 452, 747, 1172, 1599, 1986, 2412, 2807, 3218, 3416, 6020, 6967, 7730, 8492, 9198, 9962, 10724, 11431, 12189, 12900
+    r03: 192, 452, 747, 1172, 1599, 1986, 2412, 2807, 3218, 3416, 6020, 6967, 7730, 8492, 9198, 9962, 10724, 11431, 12189, 12900
+    r04: 192, 452, 747, 1172, 1599, 1986, 2412, 2807, 3218, 3416, 6020, 6967, 7730, 8492, 9198, 9962, 10724, 11431, 12189, 12900
+    r05: 192, 452, 747, 1172, 1599, 1986, 2412, 2807, 3218, 3416, 6020, 6967, 7730, 8492, 9198, 9962, 10724, 11431, 12189, 12900
+    r06: 194, 457, 754, 1184, 1615, 1983, 2430, 2829, 3228, 3427, 6037, 6986, 7755, 8519, 9228, 9995, 10757, 11466, 12231, 12941
+    r07: 192, 452, 747, 1172, 1631, 1978, 2433, 2889, 3280, 3481, 6132, 7101, 7875, 8652, 9374, 10152, 10925, 11646, 12425, 13145
+    r08: 190, 454, 750, 1178, 1590, 2016, 2449, 2937, 3332, 3537, 6230, 7213, 8002, 8794, 9524, 10313, 11102, 11836, 12624, 13357
+    r09: 194, 463, 767, 1195, 1627, 2087, 2534, 2958, 3361, 3568, 6286, 7275, 8072, 8867, 9607, 10405, 11202, 11939, 12735, 13472
+    r10: 193, 454, 755, 1221, 1650, 2135, 2606, 3014, 3502, 3717, 6548, 7581, 8409, 9240, 10008, 10836, 11666, 12438, 13264, 14035
+    r11: 205, 484, 805, 1261, 1716, 2244, 2619, 3101, 3583, 3851, 6786, 7852, 8713, 9573, 10371, 11228, 12089, 12887, 13742, 14545
+    r12: 243, 497, 807, 1245, 1726, 2228, 2663, 3101, 3664, 3890, 6854, 7934, 8802, 9669, 10476, 11342, 12208, 13016, 13881, 14692
+    r13: 241, 462, 797, 1245, 1731, 2215, 2690, 3238, 3795, 4028, 7169, 8297, 9204, 10110, 10951, 11862, 12770, 13613, 14525, 15360
+    r14: 187, 436, 760, 1242, 1699, 2222, 2692, 3311, 3864, 4102, 7374, 8536, 9468, 10402, 11269, 12202, 13135, 14000, 14929, 15799
+    r15: 170, 419, 767, 1214, 1737, 2248, 2764, 3349, 3910, 4150, 7460, 8633, 9578, 10521, 11400, 12345, 13288, 14163, 15115, 15985
+    r16: 160, 412, 769, 1200, 1744, 2245, 2790, 3345, 3892, 4132, 7425, 8597, 9538, 10479, 11349, 12289, 13231, 14106, 15041, 15915
+    r17: 153, 412, 767, 1194, 1762, 2263, 2813, 3389, 3936, 4178, 7434, 8606, 9549, 10489, 11363, 12304, 13246, 14119, 15058, 15934
+    r18: 150, 416, 769, 1182, 1775, 2262, 2814, 3371, 3948, 4190, 7383, 8546, 9480, 10414, 11284, 12217, 13152, 14018, 14960, 15824
+    r19: 138, 416, 768, 1194, 1762, 2275, 2832, 3428, 3977, 4222, 7295, 8441, 9367, 10288, 11144, 12067, 12992, 13849, 14768, 15628
+    r20: 138, 416, 768, 1194, 1762, 2275, 2832, 3428, 3977, 4222, 7080, 8192, 9091, 9985, 10817, 11713, 12610, 13442, 14334, 15168
+  -- slice k=4
+    r01: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2971, 3149, 6784, 7851, 8710, 9570, 10368, 11228, 12083, 12881, 13735, 14537
+    r02: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2971, 3149, 6784, 7851, 8710, 9570, 10368, 11228, 12083, 12881, 13735, 14537
+    r03: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2971, 3149, 6784, 7851, 8710, 9570, 10368, 11228, 12083, 12881, 13735, 14537
+    r04: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2971, 3149, 6784, 7851, 8710, 9570, 10368, 11228, 12083, 12881, 13735, 14537
+    r05: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2942, 3119, 6784, 7851, 8710, 9570, 10368, 11228, 12083, 12881, 13735, 14537
+    r06: 146, 352, 584, 914, 1247, 1532, 1713, 2352, 2945, 3122, 6802, 7872, 8740, 9599, 10398, 11262, 12122, 12921, 13782, 14582
+    r07: 146, 352, 584, 914, 1272, 1542, 1855, 2562, 3092, 3278, 6909, 8001, 8874, 9751, 10568, 11442, 12310, 13123, 14001, 14812
+    r08: 152, 378, 622, 975, 1316, 1694, 2246, 2835, 3257, 3452, 7020, 8128, 9017, 9909, 10730, 11620, 12510, 13337, 14225, 15052
+    r09: 168, 409, 674, 1050, 1430, 2006, 2435, 2988, 3443, 3650, 7082, 8197, 9096, 9991, 10825, 11724, 12623, 13453, 14351, 15180
+    r10: 187, 442, 734, 1186, 1636, 2162, 2638, 3057, 3542, 3755, 7161, 8291, 9197, 10104, 10944, 11851, 12759, 13603, 14507, 15350
+    r11: 211, 500, 830, 1300, 1768, 2261, 2755, 3175, 3661, 3881, 7349, 8503, 9436, 10369, 11231, 12158, 13091, 13954, 14880, 15749
+    r12: 254, 522, 847, 1310, 1814, 2342, 2799, 3224, 3775, 4002, 7422, 8591, 9532, 10473, 11344, 12282, 13220, 14094, 15031, 15909
+    r13: 254, 492, 846, 1323, 1837, 2352, 2879, 3336, 3910, 4145, 7535, 8720, 9674, 10625, 11511, 12467, 13422, 14307, 15266, 16144
+    r14: 201, 467, 816, 1332, 1822, 2382, 2886, 3411, 3981, 4220, 7750, 8971, 9953, 10932, 11844, 12824, 13805, 14714, 15690, 16605
+    r15: 184, 447, 823, 1302, 1862, 2410, 2963, 3450, 4028, 4270, 7841, 9073, 10068, 11056, 11981, 12974, 13966, 14885, 15886, 16800
+    r16: 174, 440, 825, 1286, 1870, 2407, 2991, 3446, 4010, 4251, 7882, 9126, 10123, 11124, 12047, 13045, 14045, 14973, 15966, 16894
+    r17: 168, 440, 823, 1280, 1890, 2427, 3016, 3492, 4055, 4298, 7813, 9046, 10034, 11024, 11943, 12932, 13921, 14839, 15827, 16747
+    r18: 164, 444, 825, 1267, 1903, 2426, 3017, 3473, 4067, 4311, 7838, 9071, 10065, 11053, 11978, 12968, 13962, 14880, 15881, 16797
+    r19: 145, 444, 824, 1280, 1890, 2439, 3036, 3532, 4098, 4344, 7821, 9050, 10043, 11030, 11948, 12938, 13930, 14848, 15834, 16755
+    r20: 145, 444, 824, 1280, 1890, 2439, 3036, 3532, 4098, 4344, 7744, 8960, 9944, 10921, 11830, 12810, 13792, 14701, 15677, 16589
+  -- slice k=5
+    r01: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2971, 3149, 7347, 8502, 9432, 10366, 11228, 12158, 13084, 13948, 14873, 15741
+    r02: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2971, 3149, 7347, 8502, 9432, 10366, 11228, 12158, 13084, 13948, 14873, 15741
+    r03: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2971, 3149, 7347, 8502, 9432, 10366, 11228, 12158, 13084, 13948, 14873, 15741
+    r04: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2971, 3149, 7347, 8502, 9432, 10366, 11228, 12158, 13084, 13948, 14873, 15741
+    r05: 143, 343, 566, 887, 1211, 1504, 1754, 2324, 2942, 3119, 7347, 8502, 9432, 10366, 11228, 12158, 13084, 13948, 14873, 15741
+    r06: 146, 352, 584, 914, 1247, 1532, 1713, 2352, 2945, 3122, 7365, 8525, 9464, 10395, 11258, 12196, 13126, 13992, 14924, 15790
+    r07: 146, 352, 584, 914, 1272, 1542, 1855, 2562, 3092, 3278, 7407, 8578, 9514, 10452, 11331, 12267, 13198, 14070, 15011, 15881
+    r08: 152, 378, 622, 975, 1316, 1694, 2246, 2835, 3257, 3452, 7378, 8543, 9477, 10414, 11277, 12213, 13148, 14017, 14951, 15821
+    r09: 168, 409, 674, 1050, 1430, 2006, 2435, 2988, 3443, 3650, 7370, 8530, 9466, 10397, 11264, 12200, 13135, 14000, 14934, 15796
+    r10: 187, 442, 734, 1186, 1636, 2162, 2638, 3057, 3542, 3755, 7378, 8543, 9476, 10410, 11276, 12211, 13146, 14015, 14947, 15816
+    r11: 211, 500, 830, 1300, 1768, 2261, 2755, 3175, 3661, 3881, 7422, 8588, 9530, 10473, 11343, 12280, 13222, 14094, 15029, 15906
+    r12: 254, 522, 847, 1310, 1814, 2342, 2799, 3224, 3775, 4002, 7422, 8591, 9532, 10473, 11344, 12282, 13220, 14094, 15031, 15909
+    r13: 254, 492, 846, 1323, 1837, 2352, 2879, 3336, 3910, 4145, 7535, 8720, 9674, 10625, 11511, 12467, 13422, 14307, 15266, 16144
+    r14: 201, 467, 816, 1332, 1822, 2382, 2886, 3411, 3981, 4220, 7750, 8971, 9953, 10932, 11844, 12824, 13805, 14714, 15690, 16605
+    r15: 184, 447, 823, 1302, 1862, 2410, 2963, 3450, 4028, 4270, 7841, 9073, 10068, 11056, 11981, 12974, 13966, 14885, 15886, 16800
+    r16: 174, 440, 825, 1286, 1870, 2407, 2991, 3446, 4010, 4251, 7882, 9126, 10123, 11124, 12047, 13045, 14045, 14973, 15966, 16894
+    r17: 168, 440, 823, 1280, 1890, 2427, 3016, 3492, 4055, 4298, 7813, 9046, 10034, 11024, 11943, 12932, 13921, 14839, 15827, 16747
+    r18: 164, 444, 825, 1267, 1903, 2426, 3017, 3473, 4067, 4311, 7838, 9071, 10065, 11053, 11978, 12968, 13962, 14880, 15881, 16797
+    r19: 145, 444, 824, 1280, 1890, 2439, 3036, 3532, 4098, 4344, 7821, 9050, 10043, 11030, 11948, 12938, 13930, 14848, 15834, 16755
+    r20: 145, 444, 824, 1280, 1890, 2439, 3036, 3532, 4098, 4344, 7744, 8960, 9944, 10921, 11830, 12810, 13792, 14701, 15677, 16589
+
+[126] Knock ignition limit low | kind=4(table3d) len=400 size=800 readonly=true type=1 unit=Knock | cells=2000 hash=7df9d211
+  axes: arg1=Load index expanded(20); arg2=Rpm index low(20); arg3=Cam angle index low(5)
+  shape=3d(20x20x5) [arg1=load_col, arg2=rpm_row, arg3=cam_idx]
+  -- slice k=1
+    r01: 60, 60, 50.5, 31.5, 16.9, 3.2, -6.7, -13.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r02: 60, 60, 50.5, 31.5, 17.4, 4.7, -4.2, -11.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r03: 60, 60, 50.5, 31.5, 17.4, 5.2, -2.7, -9.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r04: 60, 60, 59.5, 42.5, 28.4, 15.2, 5.3, -1.4, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, 0, 0, 0, 0, 0
+    r05: 60, 60, 44.5, 28.5, 19.5, 11.6, 4.6, -1.7, -4, -4, -4, -4, -4, -4, -4, 0, 0, 0, 0, 0
+    r06: 60, 60, 37.5, 26.5, 18.5, 11.1, 3.9, -0.4, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, 0, 0, 0, 0, 0
+    r07: 60, 60, 39.5, 24.5, 15.5, 9.5, 3.9, 0.2, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, 0, 0, 0, 0, 0
+    r08: 60, 60, 60, 24.5, 16.4, 10.1, 4.1, 1.3, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, 0, 0, 0, 0, 0
+    r09: 60, 60, 60, 29.5, 17.4, 9.3, 4.4, 0.8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r10: 60, 60, 60, 31.5, 17.4, 8.9, 2.8, -0.7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r11: 60, 60, 60, 34.3, 20.5, 11.8, 4.4, -0.5, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r12: 60, 60, 60, 34.1, 21.3, 11.6, 6.2, 3.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r13: 60, 60, 60, 34.8, 20.1, 9.5, 4.1, 2.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r14: 60, 60, 60, 33.9, 21, 12.2, 4.7, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r15: 60, 60, 60, 32, 19.9, 9.9, 3.2, -2.3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r16: 60, 60, 39.2, 25.2, 15.3, 6.6, 1.2, -2.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r17: 60, 60, 38.4, 24.4, 12.8, 5.4, 0.2, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r18: 60, 60, 39.4, 26.4, 14.8, 7.4, 2.2, -1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r19: 60, 60, 60, 28.4, 17.3, 9.4, 4.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r20: 60, 60, 60, 28.4, 17.3, 9.4, 4.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  -- slice k=2
+    r01: 60, 60, 55.5, 31.5, 15.4, 3.2, -5.7, -12.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r02: 60, 60, 55.5, 32.5, 16.4, 4.2, -4.7, -11.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r03: 60, 60, 55.5, 34.5, 18.4, 6.2, -2.7, -9.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r04: 60, 60, 59.5, 38.5, 24.4, 12.2, 4.3, -2.4, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, 0, 0, 0, 0, 0
+    r05: 60, 60, 43.5, 27, 17.5, 7.6, 1.6, -2.2, -4, -4, -4, -4, -4, -4, -4, 0, 0, 0, 0, 0
+    r06: 60, 60, 38, 23.5, 16.5, 6.1, -1.6, -4.9, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, 0, 0, 0, 0, 0
+    r07: 60, 60, 38.5, 22.5, 15.5, 6.5, 0.4, -2.8, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, 0, 0, 0, 0, 0
+    r08: 60, 60, 60, 21.5, 14.4, 6.1, 1.1, -2.7, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, 0, 0, 0, 0, 0
+    r09: 60, 60, 60, 24.5, 14.4, 6.3, 1.4, -1.7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r10: 60, 60, 60, 28.5, 13.4, 3.4, -2.2, -4.7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r11: 60, 60, 60, 30.3, 15.5, 5.8, -0.6, -4.5, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r12: 60, 60, 60, 32.1, 18.3, 8.6, 3.2, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r13: 60, 60, 60, 33.8, 20.1, 10.5, 2.1, -2.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r14: 60, 60, 60, 30.9, 19, 8.2, 2.7, -1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r15: 60, 60, 60, 26, 15.9, 6.9, 2.2, -1.8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r16: 60, 60, 38.2, 23.2, 15.3, 6.6, 2.7, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r17: 60, 60, 38.4, 22.4, 14.8, 7.4, 3.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r18: 60, 60, 39.4, 23.4, 15.8, 9.4, 4.7, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r19: 60, 60, 60, 25.4, 17.8, 11.4, 5.2, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r20: 60, 60, 60, 25.4, 17.8, 11.4, 5.2, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  -- slice k=3
+    r01: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r02: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r03: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r04: 60, 60, 60, 45.5, 29.4, 15.2, 5.3, -1.9, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, 0, 0, 0, 0, 0
+    r05: 60, 60, 60, 32.5, 19.5, 8.6, 1.1, -3.2, -4, -4, -4, -4, -4, -4, -4, 0, 0, 0, 0, 0
+    r06: 60, 60, 60, 25.5, 11.5, 6.1, -0.1, -5.4, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, 0, 0, 0, 0, 0
+    r07: 60, 60, 60, 26.5, 13.5, 6.5, 0.4, -3.3, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, 0, 0, 0, 0, 0
+    r08: 60, 60, 60, 27.5, 14.4, 6.1, -0.9, -3.7, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, 0, 0, 0, 0, 0
+    r09: 60, 60, 60, 27.5, 13.4, 5.3, -1.6, -4.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r10: 60, 60, 60, 30.5, 13.4, 3.4, -3.7, -6.7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r11: 60, 60, 60, 35.3, 19.5, 7.8, -0.6, -5.5, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r12: 60, 60, 60, 60, 23.3, 11.6, 4.2, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r13: 60, 60, 60, 34.8, 21.1, 10.5, 3.1, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r14: 60, 60, 60, 31.9, 20, 10.2, 3.7, -1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r15: 60, 60, 60, 31, 19.9, 10.9, 3.2, -2.3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r16: 60, 60, 60, 33.2, 20.3, 12.1, 5.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r17: 60, 60, 60, 32.4, 20.8, 13.4, 6.2, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r18: 60, 60, 60, 32.4, 20.8, 13.4, 6.2, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r19: 60, 60, 60, 32.4, 20.8, 13.4, 6.2, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r20: 60, 60, 60, 32.4, 20.8, 13.4, 6.2, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  -- slice k=4
+    r01: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r02: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r03: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r04: 60, 60, 60, 45.5, 29.4, 15.2, 5.3, -1.9, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, 0, 0, 0, 0, 0
+    r05: 60, 60, 60, 30.5, 18.5, 7.6, 1.1, -3.2, -4, -4, -4, -4, -4, -4, -4, 0, 0, 0, 0, 0
+    r06: 60, 60, 60, 25.5, 9.5, 2.1, -3.1, -7.4, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, 0, 0, 0, 0, 0
+    r07: 60, 60, 60, 26.5, 11.5, 2.5, -1.6, -5.3, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, 0, 0, 0, 0, 0
+    r08: 60, 60, 60, 27.5, 12.4, 1.1, -2.9, -5.7, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, 0, 0, 0, 0, 0
+    r09: 60, 60, 60, 27.5, 12.4, 2.3, -3.6, -6.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r10: 60, 60, 60, 30.5, 13.4, 3.4, -4.7, -7.7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r11: 60, 60, 60, 35.3, 19.5, 5.8, -2.6, -6.5, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r12: 60, 60, 60, 60, 23.3, 9.6, 2.2, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r13: 60, 60, 60, 33.8, 18.1, 7.5, 1.1, -1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r14: 60, 60, 60, 28.9, 18, 9.2, 2.7, -1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r15: 60, 60, 60, 30, 18.9, 9.9, 2.2, -3.3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r16: 60, 60, 60, 33.2, 20.3, 11.1, 3.2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r17: 60, 60, 60, 32.4, 19.8, 11.4, 4.2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r18: 60, 60, 60, 32.4, 19.8, 11.4, 4.2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r19: 60, 60, 60, 32.4, 19.8, 11.4, 4.2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r20: 60, 60, 60, 32.4, 19.8, 11.4, 4.2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  -- slice k=5
+    r01: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r02: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r03: 60, 60, 60, 45.5, 26.4, 10.2, -0.7, -7.4, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, -7.5, 0, 0, 0, 0, 0
+    r04: 60, 60, 60, 45.5, 29.4, 15.2, 5.3, -1.9, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, -4.5, 0, 0, 0, 0, 0
+    r05: 60, 60, 60, 30.5, 18.5, 7.6, 1.1, -3.2, -4, -4, -4, -4, -4, -4, -4, 0, 0, 0, 0, 0
+    r06: 60, 60, 60, 25.5, 9.5, 2.1, -3.1, -7.4, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, -4.3, 0, 0, 0, 0, 0
+    r07: 60, 60, 60, 26.5, 11.5, 2.5, -1.6, -5.3, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, -1.7, 0, 0, 0, 0, 0
+    r08: 60, 60, 60, 27.5, 12.4, 1.1, -2.9, -5.7, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, -1.9, 0, 0, 0, 0, 0
+    r09: 60, 60, 60, 27.5, 12.4, 2.3, -3.6, -6.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r10: 60, 60, 60, 30.5, 13.4, 3.4, -4.7, -7.7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r11: 60, 60, 60, 35.3, 19.5, 5.8, -2.6, -6.5, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r12: 60, 60, 60, 60, 23.3, 9.6, 2.2, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r13: 60, 60, 60, 33.8, 18.1, 7.5, 1.1, -1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r14: 60, 60, 60, 28.9, 18, 9.2, 2.7, -1.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r15: 60, 60, 60, 30, 18.9, 9.9, 2.2, -3.3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r16: 60, 60, 60, 33.2, 20.3, 11.1, 3.2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r17: 60, 60, 60, 32.4, 19.8, 11.4, 4.2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r18: 60, 60, 60, 32.4, 19.8, 11.4, 4.2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r19: 60, 60, 60, 32.4, 19.8, 11.4, 4.2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r20: 60, 60, 60, 32.4, 19.8, 11.4, 4.2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+
+[127] Knock ignition limit high | kind=4(table3d) len=400 size=800 readonly=true type=1 unit=Knock | cells=2000 hash=70dd47e9
+  axes: arg1=Load index expanded(20); arg2=Rpm index high(20); arg3=Cam angle index high(5)
+  shape=3d(20x20x5) [arg1=load_col, arg2=rpm_row, arg3=cam_idx]
+  -- slice k=1
+    r01: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r02: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r03: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r04: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r05: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r06: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r07: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r08: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r09: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r10: 60, 60, 60, 26.5, 16.5, 10.5, 4, 2.5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    r11: 60, 60, 60, 26.5, 16.5, 10.5, 4, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r12: 60, 60, 35, 23, 12.5, 8, 2.5, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r13: 60, 60, 33, 23, 12.5, 6.5, 0, -2, -2.5, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r14: 60, 60, 36, 26.5, 15.5, 8, 2, -1.5, -3.5, -4, -4, -4, -4, -4, -4, -4, -4, -4, -4, -4
+    r15: 60, 60, 39, 31.5, 18.5, 10, 4.5, -1, -2.5, -3, -3, -3, -3, -3, -3, -3, -3, -3, -3, -3
+    r16: 60, 60, 39, 31, 19, 11, 5, 0, -2, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5
+    r17: 60, 60, 39, 30.5, 20, 12, 6, 1, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r18: 60, 60, 39, 30.5, 20, 12, 6, 1, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r19: 60, 60, 39, 30.5, 20, 12, 6, 1, -1.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5
+    r20: 60, 60, 39, 30.5, 20, 12, 6, 1, -1.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5, -2.5
+  -- slice k=2
+    r01: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r02: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r03: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r04: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r05: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r06: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r07: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r08: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r09: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r10: 60, 60, 60, 28, 18.5, 11, 3, 1.5, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    r11: 60, 60, 36, 22, 12.5, 8, 2.5, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r12: 60, 60, 34, 22, 12.5, 8, 3, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5
+    r13: 60, 60, 35, 23, 12, 5, 0, -3, -2.5, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r14: 60, 60, 38, 26.5, 14.5, 7.5, 1, -2.5, -3.5, -3.5, -3.5, -3.5, -3.5, -3.5, -3.5, -3.5, -3.5, -3.5, -3.5, -3.5
+    r15: 60, 60, 60, 29.5, 18, 10.5, 5.5, 1.5, -1, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5
+    r16: 60, 60, 60, 29, 18.5, 12.5, 7, 2, -0.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5, -1.5
+    r17: 60, 60, 60, 28.5, 18.5, 12, 7, 3, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5
+    r18: 60, 60, 60, 28.5, 18.5, 12, 6.5, 2.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5
+    r19: 60, 60, 60, 28.5, 18.5, 12, 6.5, 2.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5
+    r20: 60, 60, 60, 28.5, 18.5, 12, 6.5, 2.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5
+  -- slice k=3
+    r01: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r02: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r03: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r04: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r05: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r06: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r07: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r08: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r09: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r10: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r11: 60, 60, 38, 24.5, 14.5, 9.5, 4, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r12: 60, 60, 36, 22, 11.5, 7.5, 2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r13: 60, 60, 35, 22, 9.5, 5, 2.5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r14: 60, 60, 60, 29.5, 19, 13, 7.5, 4, 1.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r15: 60, 60, 60, 30.5, 22, 16.5, 10.5, 6.5, 4.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5
+    r16: 60, 60, 60, 29.5, 21.5, 16.5, 10.5, 6.5, 4.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5
+    r17: 60, 60, 60, 29, 21, 16, 10, 6, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r18: 60, 60, 60, 29, 20.5, 15.5, 9.5, 5.5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+    r19: 60, 60, 60, 29, 20.5, 15, 9, 5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+    r20: 60, 60, 60, 29, 20.5, 15, 9, 5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+  -- slice k=4
+    r01: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r02: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r03: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r04: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r05: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r06: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r07: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r08: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r09: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r10: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r11: 60, 60, 38, 24.5, 14.5, 9.5, 4, 0.5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r12: 60, 60, 36, 22, 11.5, 7.5, 2, -0.5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r13: 60, 60, 35, 22, 9.5, 5, 2.5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r14: 60, 60, 60, 29.5, 19, 13, 7.5, 4, 1.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r15: 60, 60, 60, 30.5, 22, 16.5, 10.5, 6.5, 4.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5
+    r16: 60, 60, 60, 29.5, 21.5, 16.5, 10.5, 6.5, 4.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5
+    r17: 60, 60, 60, 29, 21, 16, 10, 6, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r18: 60, 60, 60, 29, 20.5, 15.5, 9.5, 5.5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+    r19: 60, 60, 60, 29, 20.5, 15, 9, 5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+    r20: 60, 60, 60, 29, 20.5, 15, 9, 5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+  -- slice k=5
+    r01: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r02: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r03: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r04: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r05: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r06: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r07: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r08: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r09: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r10: 60, 60, 31, 21.5, 12.5, 6.5, 0, 0, -1, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2
+    r11: 60, 60, 38, 24.5, 14.5, 9.5, 4, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r12: 60, 60, 36, 22, 11.5, 7.5, 2, -0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r13: 60, 60, 35, 22, 9.5, 5, 2.5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    r14: 60, 60, 60, 29.5, 19, 13, 7.5, 4, 1.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+    r15: 60, 60, 60, 30.5, 22, 16.5, 10.5, 6.5, 4.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5
+    r16: 60, 60, 60, 29.5, 21.5, 16.5, 10.5, 6.5, 4.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5
+    r17: 60, 60, 60, 29, 21, 16, 10, 6, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3
+    r18: 60, 60, 60, 29, 20.5, 15.5, 9.5, 5.5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+    r19: 60, 60, 60, 29, 20.5, 15, 9, 5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+    r20: 60, 60, 60, 29, 20.5, 15, 9, 5, 3.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5
+
+[128] Knock retard low | kind=3(table2d) len=400 size=400 readonly=true type=1 unit=Retard | cells=400 hash=453e2bfb
+  axes: arg1=Load index expanded(20); arg2=Rpm index low(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 25, 25, 25, 25, 24.8, 20.4, 16.6, 13.2, 10.4, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9
+  r02: 25, 25, 25, 25, 24.8, 20.4, 16.6, 13.2, 10.4, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9
+  r03: 25, 25, 25, 25, 24.8, 20.4, 16.6, 13.2, 10.4, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9
+  r04: 25, 25, 25, 25, 24.8, 20.4, 16.6, 13.2, 10.4, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9
+  r05: 25, 25, 25, 25, 25, 21.2, 17.2, 13.6, 10.6, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9
+  r06: 25, 25, 25, 25, 25, 22.2, 17.8, 14.2, 10.8, 9.4, 9.4, 9.4, 9.4, 9.4, 9.4, 9.4, 9.4, 9.4, 9.4, 9.4
+  r07: 25, 25, 25, 25, 25, 21, 16.8, 13.4, 10.2, 8.6, 8.6, 8.6, 8.6, 8.6, 8.6, 8.6, 8.6, 8.6, 8.6, 8.6
+  r08: 25, 25, 25, 25, 24.8, 20.2, 16.2, 12.6, 5.6, 4.2, 4.2, 4.2, 4.2, 4.2, 4.2, 4.2, 4.2, 4.2, 4.2, 4.2
+  r09: 25, 25, 25, 25, 22.8, 18.6, 14.8, 11.6, 4.8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r10: 25, 25, 25, 25, 20.8, 16.8, 13.6, 10.6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r11: 20.6, 20.6, 20.6, 20.6, 17, 13.6, 10.8, 9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r12: 20.2, 20.2, 20.2, 20.2, 16.6, 13.2, 10.4, 9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r13: 19.6, 19.6, 19.6, 19.6, 16.2, 13, 10.2, 9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r14: 21.8, 21.8, 21.8, 21.8, 18, 14.4, 11.4, 9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r15: 24, 24, 24, 24, 19.8, 15.8, 12.4, 9.4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r16: 20.4, 20.4, 20.4, 20.4, 16.6, 13.2, 10.4, 9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r17: 16.8, 16.8, 16.8, 16.8, 13.6, 10.8, 8.4, 8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r18: 16.8, 16.8, 16.8, 16.8, 13.6, 10.8, 8.4, 8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r19: 16.8, 16.8, 16.8, 16.8, 13.6, 10.8, 8.4, 8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+  r20: 16.8, 16.8, 16.8, 16.8, 13.6, 10.8, 8.4, 8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4
+
+[129] Knock retard high | kind=3(table2d) len=400 size=400 readonly=true type=1 unit=Retard | cells=400 hash=ae0842c0
+  axes: arg1=Load index expanded(20); arg2=Rpm index high(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r02: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r03: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r04: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r05: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r06: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r07: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r08: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r09: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r10: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r11: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r12: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r13: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r14: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r15: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r16: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r17: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r18: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r19: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+  r20: 20, 20, 20, 16, 14, 12, 10, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+
+[130] WOT lambda adjustment low | kind=3(table2d) len=400 size=400 readonly=true type=0 unit=Lambda | cells=400 hash=2542518e
+  axes: arg1=Load index expanded(20); arg2=Rpm index low(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r02: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r03: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r04: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r05: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r06: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r07: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r08: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r09: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r10: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r11: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r12: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r13: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r14: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r15: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r16: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r17: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r18: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r19: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r20: 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.920863, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+
+[131] WOT lambda adjustment high | kind=3(table2d) len=400 size=400 readonly=true type=0 unit=Lambda | cells=400 hash=c41c7db6
+  axes: arg1=Load index expanded(20); arg2=Rpm index high(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r02: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r03: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r04: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r05: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r06: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r07: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r08: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r09: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r10: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r11: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.876712, 0.876712, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r12: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r13: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r14: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r15: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r16: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r17: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r18: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r19: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+  r20: 0.907801, 0.907801, 0.907801, 0.907801, 0.907801, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682, 0.847682
+
+[132] Cam angle low | kind=3(table2d) len=400 size=800 readonly=true type=1 unit=Cam angle | cells=400 hash=69ac324a
+  axes: arg1=Cam angle load index(20); arg2=Cam angle low rpm index(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 0, 0, 0, 6, 6, 6, 10, 10, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5
+  r02: 0, 0, 0, 6, 6, 6, 10, 10, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5
+  r03: 0, 0, 0, 6, 6, 6, 10, 10, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5
+  r04: 0, 0, 0, 6, 6, 6, 10, 10, 5, 5, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10
+  r05: 0, 0, 0, 6, 6, 6, 10, 10, 15, 15, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30
+  r06: 0, 0, 0, 6, 6, 6, 10, 10, 33, 33, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r07: 0, 0, 0, 6, 6, 6, 10, 10, 33, 33, 42.5, 42.5, 42.5, 42.5, 42.5, 42.5, 42.5, 42.5, 42.5, 42.5
+  r08: 0, 0, 0, 6, 6, 6, 10, 10, 31, 31, 39, 39, 39, 39, 39, 39, 39, 39, 39, 39
+  r09: 0, 0, 0, 6, 6, 6, 10, 10, 28.5, 28.5, 35.5, 35.5, 35.5, 35.5, 35.5, 35.5, 35.5, 35.5, 35.5, 35.5
+  r10: 0, 0, 0, 6, 10, 10, 10, 10, 25, 25, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33
+  r11: 0, 0, 0, 6, 10, 10, 10, 10, 22.3, 22.3, 29.5, 29.5, 29.5, 29.5, 29.5, 29.5, 29.5, 29.5, 29.5, 29.5
+  r12: 0, 0, 0, 6, 10, 10, 10, 10, 20.6, 20.6, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26
+  r13: 0, 0, 0, 5, 10, 10, 10, 10, 19, 19, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25
+  r14: 0, 0, 0, 0, 0, 0, 0, 0, 17.3, 17.3, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25
+  r15: 0, 0, 0, 0, 0, 0, 0, 0, 15.7, 15.7, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25
+  r16: 0, 0, 0, 0, 0, 0, 0, 0, 14, 14, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25
+  r17: 0, 0, 0, 0, 0, 0, 0, 0, 11.7, 11.7, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25
+  r18: 0, 0, 0, 0, 0, 0, 0, 0, 8.3, 8.3, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25
+  r19: 0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25
+  r20: 0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25
+
+[133] Cam angle high | kind=3(table2d) len=400 size=800 readonly=true type=1 unit=Cam angle | cells=400 hash=1fe49392
+  axes: arg1=Cam angle load index(20); arg2=Cam angle high rpm index(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r02: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r03: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r04: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r05: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r06: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r07: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r08: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r09: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r10: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r11: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r12: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r13: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r14: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r15: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r16: 0, 0, 0, 0, 0, 0, 0, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45, 45
+  r17: 0, 0, 0, 0, 0, 0, 0, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44
+  r18: 0, 0, 0, 0, 0, 0, 0, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41
+  r19: 0, 0, 0, 0, 0, 0, 0, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40
+  r20: 0, 0, 0, 0, 0, 0, 0, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35
+
+[134] MAP WOT determination pressure | kind=2(table1d) len=7 size=14 readonly=true type=8 unit=MAP | cells=7 hash=922d5564
+  axes: arg1=MAP WOT rpm index(7)
+  shape=1d(7)
+  vals: 0.960526, 0.903421, 0.824474, 0.798026, 0.574211, 0.521447, 0.416053
+
+[135] TPS WOT determination low | kind=2(table1d) len=6 size=12 readonly=true type=7 unit=TPS | cells=6 hash=60736dd5
+  axes: arg1=TPS WOT rpm low index(6)
+  shape=1d(6)
+  vals: 69, 69, 69, 69, 69, 69
+
+[136] TPS WOT determination high | kind=2(table1d) len=6 size=12 readonly=true type=7 unit=TPS | cells=6 hash=0a106a5f
+  axes: arg1=TPS WOT rpm high index(6)
+  shape=1d(6)
+  vals: 74, 74, 74, 74, 74, 74
+
+[137] Cranking fuel | kind=3(table2d) len=25 size=50 readonly=true type=6 unit=Fuel | cells=25 hash=a891b13e
+  axes: arg1=Cranking load index(5); arg2=Cranking rpm index(5)
+  shape=2d(5x5) [arg1=col, arg2=row]
+  r01: 639, 1127, 2190, 3656, 6103
+  r02: 639, 1127, 2190, 3656, 6103
+  r03: 627, 1131, 2195, 3649, 7310
+  r04: 630, 1131, 2195, 3649, 7920
+  r05: 639, 1131, 2195, 3649, 7920
+
+[138] Ignition retard gear compensation | kind=2(table1d) len=7 size=14 readonly=true type=7 unit=Trim | cells=7 hash=06283bb7
+  axes: arg1=Ignition retard gear compensation index(7)
+  shape=1d(7)
+  vals: -100, 0, 0, 0, 0, -25, -100
+
+[139] VTEC window pressure | kind=2(table1d) len=5 size=10 readonly=true type=8 unit=MAP | cells=5 hash=3bfdde86
+  axes: arg1=VTEC rpm window index(5)
+  shape=1d(5)
+  vals: 1.1, 1.1, 1.1, 1.1, 1.1
+
+[140] Overrun fuel cut delay | kind=2(table1d) len=5 size=10 readonly=true type=11 unit=Time | cells=5 hash=05597423
+  axes: arg1=Fuel cut delay gear index(5)
+  shape=1d(5)
+  vals: 20, 20, 20, 20, 20
+
+[141] Injector opening time | kind=2(table1d) len=5 size=10 readonly=true type=11 unit=Time | cells=5 hash=698c6113
+  axes: arg1=Injector opening time voltage index(5)
+  shape=1d(5)
+  vals: 3704, 2384, 1758, 1364, 944
+
+[142] Target throttle plate | kind=3(table2d) len=225 size=450 readonly=true type=7 unit=TPS | cells=225 hash=1d1b5ece
+  axes: arg1=Target throttle plate pedal index(15); arg2=Target throttle plate rpm index(15)
+  shape=2d(15x15) [arg1=col, arg2=row]
+  r01: 0, 1.20048, 3.601441, 6.602641, 9.603842, 13.085234, 17.046819, 21.608643, 28.211285, 34.57383, 41.776711, 58.703481, 75.270108, 90.27611, 100
+  r02: 0, 1.20048, 3.601441, 6.602641, 9.603842, 13.565426, 17.406963, 21.608643, 27.85114, 34.693878, 41.656663, 58.703481, 75.270108, 90.27611, 100
+  r03: 0, 1.20048, 3.601441, 6.602641, 9.603842, 13.565426, 17.166867, 21.608643, 27.971188, 34.813926, 41.656663, 58.583433, 75.390156, 90.27611, 100
+  r04: 0, 1.20048, 3.601441, 6.602641, 9.603842, 13.32533, 17.286915, 21.368547, 28.451381, 34.933974, 41.656663, 58.343337, 75.510204, 90.27611, 100
+  r05: 0, 1.20048, 3.601441, 6.602641, 10.32413, 14.405762, 18.127251, 22.689076, 29.171669, 36.014406, 42.977191, 60.02401, 75.630252, 90.27611, 100
+  r06: 0, 1.20048, 3.601441, 6.962785, 10.684274, 15.366146, 19.447779, 24.009604, 30.372149, 37.334934, 44.177671, 61.104442, 75.870348, 90.27611, 100
+  r07: 0, 1.20048, 3.601441, 6.962785, 10.684274, 15.366146, 19.447779, 24.009604, 30.372149, 37.334934, 44.177671, 61.104442, 75.870348, 90.27611, 100
+  r08: 0, 1.20048, 3.601441, 6.962785, 10.684274, 15.366146, 19.447779, 24.009604, 30.372149, 37.334934, 44.177671, 61.104442, 75.870348, 90.27611, 100
+  r09: 0, 1.20048, 3.601441, 6.962785, 10.684274, 15.366146, 19.447779, 24.009604, 30.372149, 37.334934, 44.177671, 61.104442, 75.870348, 90.27611, 100
+  r10: 0, 1.20048, 3.601441, 6.962785, 10.684274, 15.366146, 19.447779, 24.009604, 30.372149, 37.334934, 44.177671, 61.104442, 75.870348, 90.27611, 100
+  r11: 0, 1.20048, 3.601441, 6.962785, 10.684274, 15.366146, 19.447779, 24.009604, 30.372149, 37.334934, 44.177671, 61.104442, 75.870348, 90.27611, 100
+  r12: 0, 1.20048, 3.601441, 6.962785, 10.684274, 15.366146, 19.447779, 24.009604, 30.372149, 37.334934, 44.177671, 61.104442, 75.870348, 90.27611, 100
+  r13: 0, 1.20048, 3.961585, 7.202881, 10.804322, 15.486194, 20.288115, 25.210084, 32.172869, 38.295318, 45.618247, 61.82473, 76.230492, 90.27611, 100
+  r14: 0, 1.20048, 4.201681, 7.683073, 10.804322, 16.206483, 21.368547, 26.410564, 33.373349, 40.57623, 47.539016, 62.785114, 76.470588, 90.27611, 100
+  r15: 0, 1.20048, 4.441777, 8.043217, 11.284514, 17.406963, 23.409364, 29.531813, 36.37455, 42.977191, 50.060024, 63.505402, 76.710684, 90.27611, 100
+
+[143] Knock sensitivity low | kind=3(table2d) len=400 size=800 readonly=true type=6 unit=Threshold | cells=400 hash=b233176f
+  axes: arg1=Knock amplifier gain load index(20); arg2=Knock amplifier gain rpm low index(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 204, 204, 204, 22.4, 22.4, 22.4, 27.2, 27.2, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4
+  r02: 204, 204, 204, 22.4, 22.4, 22.4, 27.2, 27.2, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4, 22.4
+  r03: 204, 204, 204, 24, 24, 24, 30.4, 30.4, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24
+  r04: 204, 204, 204, 27.2, 27.2, 27.2, 35.2, 35.2, 31.2, 31.2, 31.2, 31.2, 31.2, 31.2, 31.2, 31.2, 31.2, 31.2, 31.2, 31.2
+  r05: 204, 204, 204, 28.8, 28.8, 28.8, 40, 40, 44.8, 44.8, 44.8, 44.8, 44.8, 44.8, 44.8, 44.8, 44.8, 44.8, 44.8, 44.8
+  r06: 204, 204, 204, 32, 32, 32, 44.8, 44.8, 51, 51, 51, 51, 51, 51, 51, 51, 51, 51, 51, 51
+  r07: 204, 204, 204, 38.4, 38.4, 38.4, 49.6, 49.6, 58.4, 58.4, 58.4, 58.4, 58.4, 58.4, 58.4, 58.4, 58.4, 58.4, 58.4, 58.4
+  r08: 204, 204, 204, 41.6, 41.6, 41.6, 57.6, 57.6, 61.6, 61.6, 61.6, 61.6, 61.6, 61.6, 61.6, 61.6, 61.6, 61.6, 61.6, 61.6
+  r09: 204, 204, 204, 44.8, 44.8, 44.8, 60.8, 60.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8
+  r10: 204, 204, 204, 44.8, 44.8, 44.8, 59.2, 59.2, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8, 64.8
+  r11: 204, 204, 204, 52.8, 52.8, 52.8, 64, 64, 69.8, 69.8, 69.8, 69.8, 69.8, 69.8, 69.8, 69.8, 69.8, 69.8, 69.8, 69.8
+  r12: 204, 204, 204, 51.2, 51.2, 51.2, 57.6, 57.6, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2
+  r13: 204, 204, 204, 49.6, 49.6, 49.6, 52.8, 52.8, 66.6, 66.6, 66.6, 66.6, 66.6, 66.6, 66.6, 66.6, 66.6, 66.6, 66.6, 66.6
+  r14: 204, 204, 204, 51.2, 51.2, 51.2, 51.2, 51.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2
+  r15: 204, 204, 204, 48, 48, 48, 48, 48, 65, 65, 65, 65, 65, 65, 65, 65, 65, 65, 65, 65
+  r16: 204, 204, 204, 57.6, 57.6, 57.6, 57.6, 57.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6
+  r17: 204, 204, 204, 57.6, 57.6, 57.6, 57.6, 57.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6, 71.6
+  r18: 204, 204, 204, 67.2, 67.2, 67.2, 67.2, 67.2, 71.2, 71.2, 71.2, 71.2, 71.2, 71.2, 71.2, 71.2, 71.2, 71.2, 71.2, 71.2
+  r19: 204, 204, 204, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80
+  r20: 204, 204, 204, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4, 94.4
+
+[144] Knock sensitivity high | kind=3(table2d) len=400 size=800 readonly=true type=6 unit=Threshold | cells=400 hash=2a2af360
+  axes: arg1=Knock amplifier gain load index(20); arg2=Knock amplifier gain rpm high index(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 204, 204, 204, 27.8, 27.8, 27.8, 27.8, 27.8, 27.8, 37.8, 37.8, 37.8, 37.8, 37.8, 37.8, 37.8, 37.8, 37.8, 37.8, 37.8
+  r02: 204, 204, 204, 34.2, 34.2, 34.2, 34.2, 34.2, 34.2, 44.2, 44.2, 44.2, 44.2, 44.2, 44.2, 44.2, 44.2, 44.2, 44.2, 44.2
+  r03: 204, 204, 204, 42.2, 42.2, 42.2, 42.2, 42.2, 42.2, 52.2, 52.2, 52.2, 52.2, 52.2, 52.2, 52.2, 52.2, 52.2, 52.2, 52.2
+  r04: 204, 204, 204, 51.8, 51.8, 51.8, 51.8, 51.8, 51.8, 61.8, 61.8, 61.8, 61.8, 61.8, 61.8, 61.8, 61.8, 61.8, 61.8, 61.8
+  r05: 204, 204, 204, 51.2, 51.2, 51.2, 51.2, 51.2, 51.2, 61.2, 61.2, 61.2, 61.2, 61.2, 61.2, 61.2, 61.2, 61.2, 61.2, 61.2
+  r06: 204, 204, 204, 64, 64, 64, 64, 64, 64, 74, 74, 74, 74, 74, 74, 74, 74, 74, 74, 74
+  r07: 204, 204, 204, 57.6, 57.6, 57.6, 57.6, 57.6, 57.6, 74.6, 74.6, 74.6, 74.6, 74.6, 74.6, 74.6, 74.6, 74.6, 74.6, 74.6
+  r08: 204, 204, 204, 51.2, 51.2, 51.2, 51.2, 51.2, 51.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2
+  r09: 204, 204, 204, 48, 48, 48, 48, 48, 48, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70
+  r10: 204, 204, 204, 48, 48, 48, 48, 48, 48, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70
+  r11: 204, 204, 204, 51.2, 51.2, 51.2, 51.2, 51.2, 51.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2, 68.2
+  r12: 204, 204, 204, 56, 56, 56, 56, 56, 56, 73, 73, 73, 73, 73, 73, 73, 73, 73, 73, 73
+  r13: 204, 204, 204, 65.6, 65.6, 65.6, 65.6, 65.6, 65.6, 75.6, 75.6, 75.6, 75.6, 75.6, 75.6, 75.6, 75.6, 75.6, 75.6, 75.6
+  r14: 204, 204, 204, 75.2, 75.2, 75.2, 75.2, 75.2, 75.2, 85.2, 85.2, 85.2, 85.2, 85.2, 85.2, 85.2, 85.2, 85.2, 85.2, 85.2
+  r15: 204, 204, 204, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6
+  r16: 204, 204, 204, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6, 89.6
+  r17: 204, 204, 204, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4, 110.4
+  r18: 204, 204, 204, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2
+  r19: 204, 204, 204, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2
+  r20: 204, 204, 204, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2, 115.2
+
+[145] Idle speed (normal) | kind=2(table1d) len=8 size=16 readonly=true type=9 unit=Rpm | cells=8 hash=fd9ab51a
+  axes: arg1=Idle speed ECT index (normal)(8)
+  shape=1d(8)
+  vals: 1500, 1500, 1500, 1500, 750, 750, 750, 750
+
+[146] Idle speed (after start) | kind=2(table1d) len=8 size=16 readonly=true type=9 unit=Rpm | cells=8 hash=76bf0c1d
+  axes: arg1=Idle speed ECT index (after start)(8)
+  shape=1d(8)
+  vals: 1500, 1500, 1500, 1500, 900, 900, 900, 900
+
+[147] Water temperature ignition compensation hot low | kind=2(table1d) len=5 size=10 readonly=true type=1 unit=Retard | cells=5 hash=191997e1
+  axes: arg1=Water temperature ignition compensation hot low ECT index(5)
+  shape=1d(5)
+  vals: 0, 3, 6, 9, 14
+
+[148] Water temperature ignition compensation hot high | kind=2(table1d) len=5 size=10 readonly=true type=1 unit=Retard | cells=5 hash=a002ff87
+  axes: arg1=Water temperature ignition compensation hot high ECT index(5)
+  shape=1d(5)
+  vals: 0, 1.5, 3, 4.5, 7
+
+[149] Water temperature ignition compensation cold low | kind=2(table1d) len=5 size=10 readonly=true type=1 unit=Advance | cells=5 hash=7d37d06c
+  axes: arg1=Water temperature ignition compensation cold low ECT index(5)
+  shape=1d(5)
+  vals: 10, 10, 5, 0, 0
+
+[150] Water temperature ignition compensation cold high | kind=2(table1d) len=5 size=10 readonly=true type=1 unit=Advance | cells=5 hash=8a46da1a
+  axes: arg1=Water temperature ignition compensation cold high ECT index(5)
+  shape=1d(5)
+  vals: 10, 10, 5, 0, 0
+
+[151] LAF voltage to lambda | kind=2(table1d) len=15 size=30 readonly=true type=0 unit=Lambda | cells=15 hash=80ae1e17
+  axes: arg1=LAF voltage index(15)
+  shape=1d(15)
+  vals: 0.689649, 0.758729, 0.827809, 0.931094, 1, 1.069522, 1.137659, 1.206258, 1.275516, 1.379299, 1.517459, 1.655618, 1.79207, 2.277928, 2.762435
+
+[152] Individual cylinder ignition trim | kind=2(table1d) len=4 size=8 readonly=true type=1 unit=Advance | cells=4 hash=2e06cf2f
+  axes: arg1=Cylinder index(4)
+  shape=1d(4)
+  vals: 0, 0, 0, 0
+
+[153] Individual cylinder fuel trim | kind=2(table1d) len=4 size=8 readonly=true type=7 unit=Trim | cells=4 hash=2e06cf2f
+  axes: arg1=Cylinder index(4)
+  shape=1d(4)
+  vals: 0, 0, 0, 0
+
+[154] Air temperature fuel compensation low flow | kind=2(table1d) len=5 size=10 readonly=true type=7 unit=Trim | cells=5 hash=5c15a6f7
+  axes: arg1=Air temperature fuel compensation low IAT index(5)
+  shape=1d(5)
+  vals: 2.999878, 0, 0, 0, 0
+
+[155] Air temperature fuel compensation medium flow | kind=2(table1d) len=5 size=10 readonly=true type=7 unit=Trim | cells=5 hash=8b6a1707
+  axes: arg1=Air temperature fuel compensation mid IAT index(5)
+  shape=1d(5)
+  vals: 5.999756, 1.501465, 0, 0, 0
+
+[156] Air temperature fuel compensation high flow | kind=2(table1d) len=5 size=10 readonly=true type=7 unit=Trim | cells=5 hash=989d1ee7
+  axes: arg1=Air temperature fuel compensation high IAT index(5)
+  shape=1d(5)
+  vals: 7.998657, 4.000854, 0, 0, 0
+
+[157] Air temperature fuel compensation cranking | kind=2(table1d) len=9 size=18 readonly=true type=7 unit=Trim | cells=9 hash=49b6bd7f
+  axes: arg1=Air temperature fuel compensation cranking IAT index(9)
+  shape=1d(9)
+  vals: 0, 0, 0, 0, 0, 0, -3.900146, -7.000732, -14.99939
+
+[158] Water temperature fuel compensation low | kind=2(table1d) len=8 size=16 readonly=true type=7 unit=Trim | cells=8 hash=f8993726
+  axes: arg1=Water temperature fuel compensation low ECT index(8)
+  shape=1d(8)
+  vals: 29.998779, 23.999023, 20.001221, 16.000366, 10.00061, 4.998779, 0, 0
+
+[159] Water temperature fuel compensation high | kind=2(table1d) len=8 size=16 readonly=true type=7 unit=Trim | cells=8 hash=2949b8ed
+  axes: arg1=Water temperature fuel compensation high ECT index(8)
+  shape=1d(8)
+  vals: 39.099121, 31.399536, 25.698853, 20.800781, 13.500977, 7.998657, 1.998901, 0
+
+[160] Water temperature fuel compensation cranking | kind=2(table1d) len=9 size=18 readonly=true type=7 unit=Trim | cells=9 hash=9d730e84
+  axes: arg1=Water temperature fuel compensation cranking ECT index(9)
+  shape=1d(9)
+  vals: -48.303223, -55.53894, -64.706421, -69.113159, -73.077393, -75, -78.726196, -80.151367, -80.700684
+
+[161] Air temperature ignition compensation low (MAP<40 kPa) | kind=2(table1d) len=5 size=10 readonly=true type=1 unit=Retard | cells=5 hash=886cebf0
+  axes: arg1=Air temperature ignition compensation low IAT index(5)
+  shape=1d(5)
+  vals: 0, 4, 8, 8, 8
+
+[162] Air temperature ignition compensation high (MAP>40 kPa) | kind=2(table1d) len=5 size=10 readonly=true type=1 unit=Retard | cells=5 hash=91b64174
+  axes: arg1=Air temperature ignition compensation high IAT index(5)
+  shape=1d(5)
+  vals: 0, 4, 8, 8, 8
+
+[163] Closed loop target lambda low load | kind=2(table1d) len=8 size=16 readonly=true type=0 unit=Lambda | cells=8 hash=9b6f6d06
+  axes: arg1=Closed loop target lambda low load ECT index(8)
+  shape=1d(8)
+  vals: 0.836815, 0.852179, 0.86957, 0.892861, 0.925937, 0.945167, 1, 1
+
+[164] Closed loop target lambda high load | kind=2(table1d) len=8 size=16 readonly=true type=0 unit=Lambda | cells=8 hash=c53853dc
+  axes: arg1=Closed loop target lambda high load ECT index(8)
+  shape=1d(8)
+  vals: 0.833346, 0.833346, 0.833346, 0.845299, 0.896869, 0.910753, 1, 1
+
+[165] Closed loop target lambda limit | kind=2(table1d) len=8 size=16 readonly=true type=0 unit=Lambda | cells=8 hash=1804afa1
+  axes: arg1=Closed loop target lambda limit index(8)
+  shape=1d(8)
+  vals: 0.900913, 0.900913, 0.925937, 0.952392, 1, 1, 1, 1
+
+[166] Water temperature ignition retard | kind=3(table2d) len=20 size=40 readonly=true type=1 unit=Retard | cells=20 hash=f7a666df
+  axes: arg1=Water temperature ignition retard ECT Index(5); arg2=Water temperature ignition retard RPM Index(4)
+  shape=2d(5x4) [arg1=col, arg2=row]
+  r01: 0, 0, 0, 0, 0
+  r02: 0, 15, 15, 7, 0
+  r03: 0, 15, 15, 7, 0
+  r04: 0, 0, 0, 0, 0
+
+[167] Overrun injector restart rpm (cut) | kind=2(table1d) len=5 size=10 readonly=true type=9 unit=Rpm | cells=5 hash=66960ba3
+  axes: arg1=Overrun injector restart rpm (cut) index(5)
+  shape=1d(5)
+  vals: 2500, 2500, 1450, 1250, 1250
+
+[168] Overrun injector restart rpm (recover) | kind=2(table1d) len=5 size=10 readonly=true type=9 unit=Rpm | cells=5 hash=c19ff2e4
+  axes: arg1=Overrun injector restart rpm (recover) index(5)
+  shape=1d(5)
+  vals: 2200, 2200, 1200, 1000, 1000
+
+[169] Wideband lambda | kind=2(table1d) len=2 size=4 readonly=true type=0 unit=Lambda | cells=2 hash=324eb371
+  axes: arg1=Wideband voltage index(2)
+  shape=1d(2)
+  vals: 0.680267, 1.360535
+
+[170] Gear ignition compensation | kind=2(table1d) len=6 size=12 readonly=true type=1 unit=Advance | cells=6 hash=6ccf2435
+  axes: arg1=Gear ignition compensation index(6)
+  shape=1d(6)
+  vals: 0, 0, 0, 0, 0, 0
+
+[171] Boost control duty lookup | kind=3(table2d) len=60 size=120 readonly=true type=7 unit=Duty | cells=60 hash=2e8b9a8c
+  axes: arg1=Boost control duty lookup gear index(6); arg2=Boost control duty lookup rpm index(10)
+  shape=2d(6x10) [arg1=col, arg2=row]
+  r01: 25, 25, 25, 25, 25, 25
+  r02: 25, 25, 25, 25, 25, 25
+  r03: 25, 25, 25, 25, 25, 25
+  r04: 25, 25, 25, 25, 25, 25
+  r05: 25, 25, 25, 25, 25, 25
+  r06: 25, 25, 25, 25, 25, 25
+  r07: 25, 25, 25, 25, 25, 25
+  r08: 25, 25, 25, 25, 25, 25
+  r09: 25, 25, 25, 25, 25, 25
+  r10: 25, 25, 25, 25, 25, 25
+
+[172] Boost control air temperature compensation | kind=2(table1d) len=10 size=20 readonly=true type=7 unit=Duty | cells=10 hash=8a0e8dd7
+  axes: arg1=Boost control air temperature compensation index(10)
+  shape=1d(10)
+  vals: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+
+[173] Ignition retard rpm compensation | kind=2(table1d) len=5 size=10 readonly=true type=1 unit=Retard | cells=5 hash=43cc5c20
+  axes: arg1=Ignition retard rpm compensation index(5)
+  shape=1d(5)
+  vals: 6, 8, 8, 8, 5
+
+[174] Ignition retard throttle compensation | kind=2(table1d) len=4 size=8 readonly=true type=7 unit=Trim | cells=4 hash=4cd030ca
+  axes: arg1=Ignition retard throttle compensation index(4)
+  shape=1d(4)
+  vals: 0, 0, 0, 0
+
+[175] Tip in fuel ECT compensation | kind=2(table1d) len=3 size=6 readonly=true type=7 unit=Trim | cells=3 hash=41bc14be
+  axes: arg1=Tip in fuel ECT compensation index(3)
+  shape=1d(3)
+  vals: 50, 50, 50
+
+[176] Tip in fuel throttle compensation | kind=2(table1d) len=3 size=6 readonly=true type=7 unit=Trim | cells=3 hash=263f6625
+  axes: arg1=Tip in fuel throttle compensation index(3)
+  shape=1d(3)
+  vals: 2.999878, 4.000854, 4.998779
+
+[177] Overrun cutoff MAP low cam (cut) | kind=2(table1d) len=4 size=8 readonly=true type=8 unit=MAP | cells=4 hash=65c47f23
+  axes: arg1=Overrun cutoff MAP low cam (cut) rpm index(4)
+  shape=1d(4)
+  vals: 0.127632, 0.140789, 0.121053, 0.186842
+
+[178] Overrun cutoff MAP low cam (recover) | kind=2(table1d) len=4 size=8 readonly=true type=8 unit=MAP | cells=4 hash=e794d733
+  axes: arg1=Overrun cutoff MAP low cam (recover) index(4)
+  shape=1d(4)
+  vals: 0.193421, 0.206579, 0.2, 0.265789
+
+[179] Overrun cutoff MAP high cam (cut) | kind=2(table1d) len=4 size=8 readonly=true type=8 unit=MAP | cells=4 hash=8fb7733e
+  axes: arg1=Overrun cutoff MAP high cam (cut) index(4)
+  shape=1d(4)
+  vals: 0.184211, 0.171053, 0.184211, 0.197368
+
+[180] Overrun cutoff MAP high cam (recover) | kind=2(table1d) len=4 size=8 readonly=true type=8 unit=MAP | cells=4 hash=8f37f535
+  axes: arg1=Overrun cutoff MAP high cam (recover) index(4)
+  shape=1d(4)
+  vals: 0.25, 0.236842, 0.25, 0.263158
+
+[181] Boost control quick spool | kind=2(table1d) len=6 size=12 readonly=true type=8 unit=MAP | cells=6 hash=4321a5d1
+  axes: arg1=Boost control quick spool index(6)
+  shape=1d(6)
+  vals: 1.1, 1.1, 1.1, 1.1, 1.1, 1.1
+
+[182] Traction control ignition retard | kind=2(table1d) len=6 size=12 readonly=true type=1 unit=Retard | cells=6 hash=eb6f9fc1
+  axes: arg1=Traction control over slip index(6)
+  shape=1d(6)
+  vals: 0, 5, 10, 20, 30, 40
+
+[183] Ethanol percentage | kind=2(table1d) len=2 size=4 readonly=true type=7 unit=Percent | cells=2 hash=95b76d97
+  axes: arg1=Ethanol voltage index(2)
+  shape=1d(2)
+  vals: 0, 100
+
+[184] Ethanol fuel compensation | kind=2(table1d) len=6 size=12 readonly=true type=7 unit=Trim | cells=6 hash=1673f8ff
+  axes: arg1=Ethanol percentage index(6)
+  shape=1d(6)
+  vals: 0, 4.980469, 13.989258, 23.999023, 33.984375, 39.990234
+
+[185] Ethanol ignition multiplier | kind=2(table1d) len=6 size=12 readonly=true type=6 unit=Percent | cells=6 hash=a99be4da
+  axes: arg1=Ethanol percentage index(6)
+  shape=1d(6)
+  vals: 0, 9.997559, 39.99939, 54.998779, 100, 100
+
+[186] Ethanol ignition compensation | kind=3(table2d) len=400 size=800 readonly=true type=1 unit=Ignition | cells=400 hash=6f75554e
+  axes: arg1=Load index expanded(20); arg2=Rpm index high(20)
+  shape=2d(20x20) [arg1=col, arg2=row]
+  r01: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r02: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r03: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r04: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r05: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r06: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r07: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r08: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r09: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r10: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r11: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r12: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r13: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r14: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r15: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r16: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r17: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r18: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r19: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+  r20: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+
+[187] Ethanol ECT cranking compensation | kind=2(table1d) len=8 size=16 readonly=true type=7 unit=Trim | cells=8 hash=08d0838e
+  axes: arg1=Water temperature fuel compensation low ECT index(8)
+  shape=1d(8)
+  vals: 0, 0, 0, 0, 0, 0, 0, 0
+
+=== EXPORT COMPLETE | tables=187 | cells=16777 | errors=0 | warnings=0 ===
